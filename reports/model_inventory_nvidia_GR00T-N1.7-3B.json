@@ -1,0 +1,121 @@
+{
+  "files": [
+    {
+      "size": 1578,
+      "name": ".gitattributes"
+    },
+    {
+      "size": 2540,
+      "name": "EXPLAINABILITY.md"
+    },
+    {
+      "size": 10350,
+      "name": "LICENSE"
+    },
+    {
+      "size": 91,
+      "name": "NOTICE"
+    },
+    {
+      "size": 551,
+      "name": "PRIVACY.md"
+    },
+    {
+      "size": 13417,
+      "name": "README.md"
+    },
+    {
+      "size": 1102,
+      "name": "SAFETY_and_SECURITY.md"
+    },
+    {
+      "size": 0,
+      "name": "SUCCESS"
+    },
+    {
+      "size": 2071,
+      "name": "config.json"
+    },
+    {
+      "size": 2145,
+      "name": "embodiment_id.json"
+    },
+    {
+      "size": 31159,
+      "name": "experiment_cfg/conf.yaml"
+    },
+    {
+      "size": 34988,
+      "name": "experiment_cfg/config.yaml"
+    },
+    {
+      "size": 4293095,
+      "name": "experiment_cfg/dataset_statistics.json"
+    },
+    {
+      "size": 1523,
+      "name": "experiment_cfg/final_model_config.json"
+    },
+    {
+      "size": 43389,
+      "name": "experiment_cfg/final_processor_config.json"
+    },
+    {
+      "size": 1564431,
+      "name": "experiment_cfg/initial_actions.npz"
+    },
+    {
+      "size": 17,
+      "name": "latest"
+    },
+    {
+      "size": 4990519232,
+      "name": "model-00001-of-00002.safetensors"
+    },
+    {
+      "size": 1919980184,
+      "name": "model-00002-of-00002.safetensors"
+    },
+    {
+      "size": 3184280,
+      "name": "model-architecture.png"
+    },
+    {
+      "size": 104985,
+      "name": "model.safetensors.index.json"
+    },
+    {
+      "size": 21137,
+      "name": "processor_config.json"
+    },
+    {
+      "size": 1263,
+      "name": "scheduler.pt"
+    },
+    {
+      "size": 4293096,
+      "name": "statistics.json"
+    },
+    {
+      "size": 3228995,
+      "name": "trainer_state.json"
+    },
+    {
+      "size": 8259,
+      "name": "training_args.bin"
+    },
+    {
+      "size": 200,
+      "name": "wandb_config.json"
+    },
+    {
+      "size": 33270,
+      "name": "zero_to_fp32.py"
+    }
+  ],
+  "sha": "373d34e2723d928870157d07dc216a19a624b5bb",
+  "private": false,
+  "gated": false,
+  "total_bytes": 6927377348.0,
+  "model": "nvidia/GR00T-N1.7-3B"
+}

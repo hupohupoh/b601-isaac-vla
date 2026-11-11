@@ -1,0 +1,17 @@
+{
+  "time_utc": "2026-11-11T04:08:11.130992+00:00",
+  "host_platform": "Windows-11-10.0.26200-SP0",
+  "isaac_probe": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "executable": "F:\\isaacsim\\env_isaacsim\\Scripts\\python.exe",
+    "distributions": {
+      "isaacsim": "6.0.1.0",
+      "isaaclab": "10.0.0",
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0"
+    }
+  },
+  "gpu_inventory_csv": "NVIDIA GeForce RTX 3050 Laptop GPU, GPU-97d0ef24-a72c-f71b-8adb-3958801f29bd, 610.74, 4096, 932, 10",
+  "isaaclab_root_version": "3.0.0",
+  "scope": "read-only environment discovery; no CUDA compute launched"
+}

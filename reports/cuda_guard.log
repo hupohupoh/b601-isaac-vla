@@ -1,0 +1,32 @@
+{
+  "status": "passed_cuda_smoke",
+  "gpu_uuid": "GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26",
+  "gpu_name": "NVIDIA A800 80GB PCIe",
+  "device_capability": [
+    8,
+    0
+  ],
+  "torch": "2.9.0+cu128",
+  "torch_cuda": "12.8",
+  "visible_device_count": 1,
+  "results": {
+    "float32": {
+      "shape": [
+        512,
+        512
+      ],
+      "all_values_equal_512": true
+    },
+    "bfloat16": {
+      "shape": [
+        512,
+        512
+      ],
+      "all_values_equal_512": true
+    }
+  },
+  "peak_allocated_bytes": 11141120,
+  "peak_reserved_bytes": 25165824,
+  "elapsed_s": 4.514,
+  "scope": "CUDA FP32/BF16 runtime only; no VLA weights, training, or task success"
+}

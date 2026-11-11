@@ -1,0 +1,21 @@
+{
+  "repo_id": "nvidia/Cosmos-Reason2-2B",
+  "revision": "9ce19a195e423419c349abfc86fd07178b230561",
+  "pid": 2467608,
+  "source": "official temporary CDN URL via SSH stdin; no HF permanent token",
+  "expected_bytes": 4877470304,
+  "expected_sha256": "fa5a6e6ef4fce40216b185cc48a3b24d31637ac3e2ba69c107ed1f389c1e6ede",
+  "connections": 1,
+  "gpu_used": false,
+  "model_code_executed": false,
+  "credential_values_recorded": false,
+  "range_probe": {
+    "status": 206,
+    "bytes": 1048576,
+    "host": "us.aws.cdn.hf.co"
+  },
+  "status": "complete_verified",
+  "actual_bytes": 4877470304,
+  "actual_sha256": "fa5a6e6ef4fce40216b185cc48a3b24d31637ac3e2ba69c107ed1f389c1e6ede",
+  "elapsed_s": 521.068
+}

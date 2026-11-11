@@ -1,0 +1,34 @@
+{
+  "recorded_on": "2026-11-11",
+  "scope": "P0 source pins; not a claim that the complete combination is runtime validated",
+  "sources": {
+    "b601_dm_assets": {
+      "repository": "https://github.com/Seeed-Projects/reBot-Isaacsim",
+      "revision": "51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf",
+      "status": "minimal DM USD subset downloaded and statically inspected",
+      "file_hash_manifest": "reports/b601_asset_static.json"
+    },
+    "groot": {
+      "repository": "https://github.com/NVIDIA/Isaac-GR00T",
+      "revision": "3b49067943eb1ab2eb2203b93d461c4390c78da3",
+      "status": "isolated P0 inference subset and one native DROID synthetic forward verified; B601 adaptation and training unverified"
+    },
+    "lerobot": {
+      "repository": "https://github.com/huggingface/lerobot",
+      "revision": "45a0756dfda4010eef6c0bfb2a95c5dd23c03fc6",
+      "status": "isolated SmolVLA environment and one native synthetic forward verified; B601 adaptation unverified"
+    },
+    "leisaac": {
+      "repository": "https://github.com/LightwheelAI/leisaac",
+      "planned_tag": "v0.4.0",
+      "revision": null,
+      "status": "not installed; simulation version compatibility remains to be validated"
+    }
+  },
+  "models": {
+    "lerobot/smolvla_base": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "HuggingFaceTB/SmolVLM2-500M-Video-Instruct": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "nvidia/GR00T-N1.7-3B": "373d34e2723d928870157d07dc216a19a624b5bb",
+    "nvidia/Cosmos-Reason2-2B": "9ce19a195e423419c349abfc86fd07178b230561"
+  }
+}

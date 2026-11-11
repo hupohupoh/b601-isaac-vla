@@ -1,0 +1,182 @@
+import importlib.util
+import io
+import json
+from pathlib import Path
+import signal
+import tempfile
+import unittest
+from unittest import mock
+
+
+PATH = Path(__file__).resolve().parents[1] / 'scripts' / 'gpu_guard.py'
+spec = importlib.util.spec_from_file_location('gpu_guard', PATH)
+guard = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(guard)
+
+
+class GPUSelectionTests(unittest.TestCase):
+    def setUp(self):
+        self.rows = guard.parse_inventory(
+            '0, GPU-busy, A800, 81920, 60000, 90\n'
+            '2, GPU-idle, A800, 81920, 17, 0\n'
+        )
+
+    def test_idle_selection_requires_no_foreign_compute_process(self):
+        self.assertEqual(guard.choose_idle(self.rows, set())['uuid'], 'GPU-idle')
+        with self.assertRaises(guard.NoIdleGPU):
+            guard.choose_idle(self.rows, {'GPU-idle'})
+
+    def test_low_utilization_with_high_memory_is_not_idle(self):
+        rows = guard.parse_inventory('0, GPU-shared, A800, 81920, 5000, 0')
+        with self.assertRaises(guard.NoIdleGPU):
+            guard.choose_idle(rows, set())
+
+    def test_busy_preferred_gpu_does_not_fall_back_to_other_card(self):
+        with self.assertRaises(guard.NoIdleGPU):
+            guard.choose_idle(self.rows, set(), preferred_uuid='GPU-busy')
+
+    def test_unknown_or_unreadable_occupancy_fails_closed(self):
+        with self.assertRaises(ValueError):
+            guard.parse_inventory('0, GPU-a, A800, 81920, N/A, 0')
+        with self.assertRaises(ValueError):
+            guard.parse_inventory('')
+
+    def test_uuid_process_filter_is_exact(self):
+        rows = guard.parse_processes('GPU-a, 12\nGPU-a2, 13\n')
+        self.assertEqual(guard.foreign_processes(rows, 'GPU-a', {12}), set())
+        self.assertEqual(guard.foreign_processes(rows, 'GPU-a', {14}), {12})
+
+    def test_tie_breaker_prefers_lower_usage(self):
+        rows = guard.parse_inventory('1, GPU-b, A800, 81920, 100, 1\n2, GPU-a, A800, 81920, 17, 0')
+        self.assertEqual(guard.choose_idle(rows, set())['uuid'], 'GPU-a')
+
+
+class GPUGuardLifecycleTests(unittest.TestCase):
+    """No GPU or subprocess is used; exercise the launch/abort boundary itself."""
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.report = Path(self.temp.name) / 'run.json'
+        self.rows = guard.parse_inventory('0, GPU-idle, A800, 81920, 17, 0')
+        self.idle = (self.rows, [])
+        self.child = mock.Mock(pid=1234, returncode=None)
+        self.child.poll.return_value = None
+
+    def run_main(self, snapshots, *, extra=(), sleep_effect=None):
+        argv = ['gpu_guard.py', '--samples', '2', '--interval', '1',
+                '--report', str(self.report), *extra, '--', 'fake-smoke']
+        with mock.patch('sys.argv', argv), \
+             mock.patch.object(guard, 'snapshot', side_effect=snapshots) as snapshots_mock, \
+             mock.patch.object(guard.subprocess, 'Popen', return_value=self.child) as launch, \
+             mock.patch.object(guard, 'stop_own_process') as stop, \
+             mock.patch.object(guard.time, 'sleep', side_effect=sleep_effect), \
+             mock.patch('sys.stdout', new_callable=io.StringIO), \
+             mock.patch('sys.stderr', new_callable=io.StringIO):
+            try:
+                result = guard.main()
+            except KeyboardInterrupt:
+                self.fail('Guard leaked KeyboardInterrupt instead of cleaning up its child')
+        return result, launch, stop, snapshots_mock
+
+    def test_keyboard_interrupt_cleans_up_only_own_child(self):
+        result, launch, stop, _ = self.run_main([self.idle] * 3 + [KeyboardInterrupt()])
+        self.assertEqual(result, 2)
+        launch.assert_called_once()
+        stop.assert_called_once_with(self.child)
+        self.assertEqual(json.loads(self.report.read_text())['status'], 'aborted')
+
+    def test_sigterm_requests_abort_and_restores_handler(self):
+        previous = signal.getsignal(signal.SIGTERM)
+        sleeps = 0
+        installed = []
+
+        def request_term(_):
+            nonlocal sleeps
+            sleeps += 1
+            if sleeps == 2:  # First sleep is preflight; second is during smoke.
+                handler = signal.getsignal(signal.SIGTERM)
+                installed.append(callable(handler))
+                if callable(handler):
+                    handler(signal.SIGTERM, None)
+                else:
+                    raise RuntimeError('Missing SIGTERM handler')
+
+        result, _, stop, _ = self.run_main([self.idle] * 5, sleep_effect=request_term)
+        self.assertEqual(result, 2)
+        self.assertEqual(installed, [True])
+        stop.assert_called_once_with(self.child)
+        self.assertEqual(signal.getsignal(signal.SIGTERM), previous)
+
+    def test_selected_gpu_disappears_and_only_own_child_is_stopped(self):
+        other = guard.parse_inventory('1, GPU-other, A800, 81920, 17, 0')
+        result, _, stop, _ = self.run_main([self.idle] * 3 + [(other, [])])
+        self.assertEqual(result, 2)
+        stop.assert_called_once_with(self.child)
+        self.assertIn('GPU', json.loads(self.report.read_text())['error'])
+
+    def test_foreign_process_triggers_only_own_child_cleanup(self):
+        result, _, stop, _ = self.run_main([self.idle] * 3 + [(self.rows, [('GPU-idle', 9999)])])
+        self.assertEqual(result, 2)
+        stop.assert_called_once_with(self.child)
+
+    def test_monitor_query_failure_stops_only_own_child(self):
+        result, _, stop, _ = self.run_main([self.idle] * 3 + [RuntimeError('query failed')])
+        self.assertEqual(result, 2)
+        stop.assert_called_once_with(self.child)
+
+    def test_time_limit_stops_only_own_child(self):
+        with mock.patch.object(guard.time, 'monotonic', side_effect=[0, 181]):
+            result, _, stop, _ = self.run_main([self.idle] * 3)
+        self.assertEqual(result, 2)
+        stop.assert_called_once_with(self.child)
+        self.assertIn('time limit', json.loads(self.report.read_text())['error'])
+
+    def test_busy_second_preflight_sample_never_launches(self):
+        result, launch, stop, _ = self.run_main([self.idle, (self.rows, [('GPU-idle', 9999)])])
+        self.assertEqual(result, 2)
+        launch.assert_not_called()
+        stop.assert_not_called()
+
+    def test_nonfinite_parameters_rejected_before_any_gpu_query(self):
+        for option in ('--timeout', '--interval'):
+            for value in ('nan', 'inf', '-inf'):
+                with self.subTest(option=option, value=value):
+                    with mock.patch.object(guard, 'snapshot') as query, \
+                         mock.patch.object(guard.subprocess, 'Popen') as launch, \
+                         mock.patch('sys.argv', ['gpu_guard.py', '--report', str(self.report),
+                                                 f'{option}={value}', '--', 'fake-smoke']), \
+                         mock.patch('sys.stderr', new_callable=io.StringIO):
+                        with self.assertRaises(SystemExit) as raised:
+                            guard.main()
+                        self.assertEqual(raised.exception.code, 2)
+                        query.assert_not_called()
+                        launch.assert_not_called()
+
+
+class OwnProcessTerminationTests(unittest.TestCase):
+    def test_posix_exit_race_is_reaped_without_signalling_any_other_pid(self):
+        child = mock.Mock(pid=1234)
+        child.poll.return_value = None
+        with mock.patch.object(guard.os, 'name', 'posix'), \
+             mock.patch.object(guard.os, 'killpg', create=True, side_effect=ProcessLookupError) as killpg:
+            try:
+                guard.stop_own_process(child)
+            except ProcessLookupError:
+                self.fail('An already exited owned process should still be reaped')
+        killpg.assert_called_once_with(child.pid, signal.SIGTERM)
+        child.wait.assert_called_once_with(timeout=10)
+
+    def test_posix_timeout_escalates_only_own_process_group(self):
+        child = mock.Mock(pid=1234)
+        child.poll.return_value = None
+        child.wait.side_effect = [guard.subprocess.TimeoutExpired('fake-smoke', 10), 0]
+        with mock.patch.object(guard.os, 'name', 'posix'), \
+             mock.patch.object(guard.signal, 'SIGKILL', 9, create=True), \
+             mock.patch.object(guard.os, 'killpg', create=True) as killpg:
+            guard.stop_own_process(child)
+        self.assertEqual(killpg.call_args_list, [mock.call(1234, signal.SIGTERM), mock.call(1234, 9)])
+
+
+if __name__ == '__main__':
+    unittest.main()

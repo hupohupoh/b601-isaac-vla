@@ -1,0 +1,220 @@
+{
+  "source_sha": "3b49067943eb1ab2eb2203b93d461c4390c78da3",
+  "python": "3.12.13",
+  "venv": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/groot-py312",
+  "system_site_packages": false,
+  "installation_profile": "P0 inference subset; preserves official pins; excludes deepspeed, TensorRT, ONNX deployment tooling",
+  "model_download_authorized": true,
+  "model_revision": "373d34e2723d928870157d07dc216a19a624b5bb",
+  "state": "p0_native_vla_runtime_passed",
+  "torch_install_exit_code": 0,
+  "inference_install_exit_code": 0,
+  "cosmos_revision": "9ce19a195e423419c349abfc86fd07178b230561",
+  "smolvla": {
+    "source_sha": "45a0756dfda4010eef6c0bfb2a95c5dd23c03fc6",
+    "venv": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/smolvla-py312",
+    "state": "passed_synthetic_model_forward",
+    "model_revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "model_bytes": 906712520,
+    "model_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+    "sha256_verified_remote": true,
+    "native_state_dim": 6,
+    "native_action_dim": 6,
+    "b601_adapter_validated": false,
+    "model_forward_executed": true,
+    "synthetic_only": true,
+    "smolvlm_metadata_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "dependency_check_exit_code": 0,
+    "metadata_inspection_exit_code": 0,
+    "environment_frozen": true,
+    "cpu_import_exit_code": 0,
+    "guard_status": "passed",
+    "smoke": {
+      "synthetic_input": true,
+      "native_state_dim": 6,
+      "native_action_dim": 6,
+      "prediction_calls": 1,
+      "load_seconds": 21.632,
+      "prediction_seconds": 1.082,
+      "action_shape": [
+        1,
+        6
+      ],
+      "max_memory_allocated_bytes": 1271962624,
+      "max_memory_reserved_bytes": 1317011456,
+      "b601_policy_validated": false,
+      "task_success": false
+    },
+    "evidence": [
+      "reports/vla_guard.json",
+      "reports/vla_model_smoke.json"
+    ],
+    "freeze": "configs/dependencies/smolvla.txt"
+  },
+  "authentication_tools": {
+    "hf_tools": "unused; installer exceeded 180 second timeout; no login performed",
+    "coordinator_manages_authentication": true
+  },
+  "cpu_boundary_tests": {
+    "tests": 3,
+    "passed": true,
+    "torch_imported": false,
+    "local_script": "scripts/vla_model_smoke.py"
+  },
+  "gr00t_model_download": {
+    "state": "complete_verified_on_remote",
+    "revision": "373d34e2723d928870157d07dc216a19a624b5bb",
+    "shard_reports": [
+      {
+        "filename": "model-00001-of-00002.safetensors",
+        "pid": 2416675,
+        "source": "official HF metadata token=False to official CDN, URL kept in memory",
+        "expected_bytes": 4990519232,
+        "expected_sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d",
+        "actual_bytes": 4990519232,
+        "actual_sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d",
+        "matches": true,
+        "elapsed_s": 220.77,
+        "state": "complete_verified"
+      },
+      {
+        "filename": "model-00002-of-00002.safetensors",
+        "pid": 2417535,
+        "source": "official HF metadata token=False to official CDN, URL kept in memory",
+        "expected_bytes": 1919980184,
+        "expected_sha256": "c3f61940deb2007ba1ad7743013b57f0f8462356151db9655175d7aca2d40661",
+        "actual_bytes": 1919980184,
+        "actual_sha256": "c3f61940deb2007ba1ad7743013b57f0f8462356151db9655175d7aca2d40661",
+        "matches": true,
+        "elapsed_s": 69.2,
+        "state": "complete_verified"
+      }
+    ],
+    "temporary_urls_saved": false,
+    "hf_token_transferred": false
+  },
+  "inference_install_timeout_seconds": 900,
+  "gpu_tests_run_only_by_coordinator": true,
+  "gpu_initialized_by_setup_agent": false,
+  "cosmos_access": {
+    "current": "authorized; local and remote complete fixed-revision model SHA256 verified by coordinator",
+    "historical_anonymous_probe": "HTTP401 before user license acceptance/authentication",
+    "revision": "9ce19a195e423419c349abfc86fd07178b230561",
+    "authentication_managed_by_coordinator": true,
+    "remote_model_bytes": 4877470304,
+    "remote_model_sha256": "fa5a6e6ef4fce40216b185cc48a3b24d31637ac3e2ba69c107ed1f389c1e6ede"
+  },
+  "attempt_history": [
+    {
+      "phase": "torch_install",
+      "status": "passed",
+      "exit_code": 0,
+      "log": "logs/vla_install_torch.log"
+    },
+    {
+      "phase": "groot_inference_official_flash_url",
+      "status": "failed_network_timeout",
+      "exit_code": 2,
+      "log": "logs/vla_install_inference.log"
+    },
+    {
+      "phase": "groot_inference_local_flash_wheel",
+      "status": "dependency_download_timeout",
+      "timeout_seconds": 900,
+      "log": "logs/vla_install_inference_retry.log"
+    },
+    {
+      "phase": "groot_inference_verified_local_large_wheels",
+      "status": "dependencies_and_editable_installed",
+      "log": "logs/vla_install_inference_local_wheels.log",
+      "exit_code": 0
+    }
+  ],
+  "groot_cpu_boundary_tests": {
+    "passed": 6,
+    "file": "tests/test_groot_model_smoke.py"
+  },
+  "groot_cpu_import_exit_code": 0,
+  "groot_processor_cpu_check": {
+    "exit_code": 0,
+    "stdout": "{'processor': 'Qwen3VLProcessor', 'tokenizer': 'Qwen2TokenizerFast', 'name_or_path': '/data/user/wangminghang/sirui_pj/b601_isaac_vla/models/groot-runtime/nvidia/Cosmos-Reason2-2B', 'cuda_initialized': False}\n",
+    "stderr": "",
+    "offline": true,
+    "cuda_visible_devices_empty": true,
+    "runtime_view_report": "reports/groot_runtime_view.json"
+  },
+  "gpu_attempt_history": [
+    {
+      "attempt": 1,
+      "status": "failed_before_prediction_offline_tokenizer_metadata_lookup",
+      "guard_report": "reports/groot_guard_attempt1.json",
+      "model_report": "reports/groot_model_smoke_attempt1.json",
+      "prediction_calls": 0
+    },
+    {
+      "attempt": 2,
+      "status": "passed_synthetic_model_forward",
+      "guard_report": "reports/groot_guard.json",
+      "model_report": "reports/groot_model_smoke.json",
+      "prediction_calls": 1,
+      "fix": "only two official model_name metadata parameters redirected to the same fixed local Cosmos model; no source or dependency version patches"
+    }
+  ],
+  "completed_at_utc": "2026-11-11T05:23:57.641516+00:00",
+  "b601_policy_validated": false,
+  "physical_task_success_claimed": false,
+  "groot": {
+    "state": "passed_synthetic_model_forward",
+    "source_sha": "3b49067943eb1ab2eb2203b93d461c4390c78da3",
+    "venv": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/groot-py312",
+    "profile": "upstream-pinned P0 inference subset; DeepSpeed/ONNX/TensorRT omitted",
+    "freeze": "configs/dependencies/groot-inference.txt",
+    "model_forward_executed": true,
+    "guard_status": "passed",
+    "guard_elapsed_seconds": 25.085,
+    "evidence": [
+      "reports/groot_model_smoke.json",
+      "reports/groot_guard.json"
+    ],
+    "runtime_view": "reports/groot_runtime_view.json",
+    "smoke": {
+      "embodiment_tag": "oxe_droid_relative_eef_relative_joint",
+      "native_state_dim": 17,
+      "native_action_dim": 17,
+      "action_horizon": 40,
+      "prediction_calls": 1,
+      "load_seconds": 15.872,
+      "prediction_seconds": 1.876,
+      "action_shapes": {
+        "eef_9d": [
+          1,
+          40,
+          9
+        ],
+        "gripper_position": [
+          1,
+          40,
+          1
+        ],
+        "joint_position": [
+          1,
+          40,
+          7
+        ]
+      },
+      "max_memory_allocated_bytes": 6467034112,
+      "max_memory_reserved_bytes": 6530531328,
+      "original_checkpoint_metadata_modified": false,
+      "official_strict_observation_action_checks": true,
+      "native_action_widths_checked": true,
+      "b601_policy_validated": false,
+      "task_success": false
+    }
+  },
+  "kernel_cache_warning_fix": {
+    "directory": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/cache/xdg/torch/kernels",
+    "directory_created": true,
+    "gpu_retest_performed": false
+  },
+  "setup_owned_active_download_install_pids": []
+}

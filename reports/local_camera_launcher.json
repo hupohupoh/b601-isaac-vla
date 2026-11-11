@@ -1,0 +1,134 @@
+{
+  "command": [
+    "F:\\isaacsim\\env_isaacsim\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\kiki\\Documents\\ChatGPT\\rebot\\sirui_pj\\b601_isaac_vla\\scripts\\isaac_camera_smoke.py",
+    "--size",
+    "64",
+    "--frames",
+    "8"
+  ],
+  "timeout_s": 180,
+  "gpu_samples": [
+    {
+      "elapsed_s": 0.3,
+      "gpu": "0, 971, 9"
+    },
+    {
+      "elapsed_s": 5.5,
+      "gpu": "0, 944, 10"
+    },
+    {
+      "elapsed_s": 10.7,
+      "gpu": "0, 952, 18"
+    },
+    {
+      "elapsed_s": 15.9,
+      "gpu": "0, 953, 20"
+    },
+    {
+      "elapsed_s": 21.0,
+      "gpu": "0, 947, 10"
+    },
+    {
+      "elapsed_s": 26.2,
+      "gpu": "0, 947, 9"
+    },
+    {
+      "elapsed_s": 31.4,
+      "gpu": "0, 951, 10"
+    },
+    {
+      "elapsed_s": 36.6,
+      "gpu": "0, 954, 15"
+    },
+    {
+      "elapsed_s": 41.8,
+      "gpu": "0, 949, 9"
+    },
+    {
+      "elapsed_s": 47.0,
+      "gpu": "0, 953, 18"
+    },
+    {
+      "elapsed_s": 52.2,
+      "gpu": "0, 1077, 6"
+    },
+    {
+      "elapsed_s": 57.5,
+      "gpu": "0, 1172, 5"
+    },
+    {
+      "elapsed_s": 62.7,
+      "gpu": "0, 1176, 9"
+    },
+    {
+      "elapsed_s": 67.9,
+      "gpu": "0, 1171, 9"
+    },
+    {
+      "elapsed_s": 73.1,
+      "gpu": "0, 1175, 12"
+    },
+    {
+      "elapsed_s": 78.3,
+      "gpu": "0, 1175, 16"
+    },
+    {
+      "elapsed_s": 83.6,
+      "gpu": "0, 1175, 10"
+    },
+    {
+      "elapsed_s": 88.8,
+      "gpu": "0, 1188, 12"
+    },
+    {
+      "elapsed_s": 94.0,
+      "gpu": "0, 1186, 12"
+    },
+    {
+      "elapsed_s": 99.2,
+      "gpu": "0, 1187, 15"
+    },
+    {
+      "elapsed_s": 104.5,
+      "gpu": "0, 1190, 10"
+    },
+    {
+      "elapsed_s": 109.7,
+      "gpu": "0, 1194, 11"
+    },
+    {
+      "elapsed_s": 114.9,
+      "gpu": "0, 1227, 10"
+    },
+    {
+      "elapsed_s": 120.1,
+      "gpu": "0, 1228, 13"
+    },
+    {
+      "elapsed_s": 125.3,
+      "gpu": "0, 1227, 10"
+    },
+    {
+      "elapsed_s": 130.6,
+      "gpu": "0, 1227, 12"
+    },
+    {
+      "elapsed_s": 135.8,
+      "gpu": "0, 1228, 12"
+    },
+    {
+      "elapsed_s": 141.0,
+      "gpu": "0, 1236, 12"
+    },
+    {
+      "elapsed_s": 146.4,
+      "gpu": "0, 1246, 13"
+    }
+  ],
+  "status": "process_exited",
+  "pid": 50396,
+  "returncode": 1,
+  "elapsed_s": 151.39
+}

@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "index": 2,
+      "uuid": "GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 17,
+      "utilization": 0
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 17,
+      "utilization": 0
+    },
+    {
+      "index": 2,
+      "uuid": "GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 17,
+      "utilization": 0
+    }
+  ],
+  "command": [
+    "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/groot-py312/bin/python",
+    "-B",
+    "/data/user/wangminghang/sirui_pj/b601_isaac_vla/scripts/cuda_smoke.py",
+    "--report",
+    "/data/user/wangminghang/sirui_pj/b601_isaac_vla/reports/cuda_smoke.json"
+  ],
+  "advisory_lock_only": true,
+  "external_jobs_can_start": true,
+  "gpu_uuid": "GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26",
+  "pid": 2159930,
+  "returncode": 0,
+  "elapsed_s": 6.269
+}

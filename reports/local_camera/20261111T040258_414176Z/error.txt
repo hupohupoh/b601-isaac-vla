@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\kiki\Documents\ChatGPT\rebot\sirui_pj\b601_isaac_vla\scripts\isaac_camera_smoke.py", line 169, in main
+    raise RuntimeError("No nonconstant RGB image containing red pixels was captured")
+RuntimeError: No nonconstant RGB image containing red pixels was captured

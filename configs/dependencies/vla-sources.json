@@ -1,0 +1,26 @@
+{
+  "groot": {
+    "repository": "https://github.com/NVIDIA/Isaac-GR00T",
+    "commit": "3b49067943eb1ab2eb2203b93d461c4390c78da3",
+    "environment_profile": "P0 inference subset with original pins; DeepSpeed, ONNX and TensorRT omitted",
+    "freeze": "groot-inference.txt",
+    "native_runtime_status": "passed_synthetic_model_forward",
+    "native_contract": "DROID; 17 state values; action widths 9/1/7 over 40 steps",
+    "b601_policy_validated": false
+  },
+  "smolvla": {
+    "repository": "https://github.com/huggingface/lerobot",
+    "commit": "45a0756dfda4010eef6c0bfb2a95c5dd23c03fc6",
+    "extra": "smolvla",
+    "freeze": "smolvla.txt",
+    "native_runtime_status": "passed_synthetic_model_forward",
+    "native_contract": "checkpoint-native 6 state/action values",
+    "b601_policy_validated": false
+  },
+  "models": {
+    "nvidia/GR00T-N1.7-3B": "373d34e2723d928870157d07dc216a19a624b5bb",
+    "nvidia/Cosmos-Reason2-2B": "9ce19a195e423419c349abfc86fd07178b230561",
+    "lerobot/smolvla_base": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "HuggingFaceTB/SmolVLM2-500M-Video-Instruct": "7b375e1b73b11138ff12fe22c8f2822d8fe03467"
+  }
+}

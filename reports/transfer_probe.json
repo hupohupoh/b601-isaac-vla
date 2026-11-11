@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-11T04:50:50.538185+00:00",
+  "openssh": "OpenSSH_for_Windows_9.5p2",
+  "scp_supports_X": true,
+  "source": "D:\\sirui_pj\\b601_isaac_vla\\models\\_artifacts\\transfer_probe.bin",
+  "bytes": 16777216,
+  "sha256": "dddbbab9303f5bedaa6a7fc00052c5ee6af7ef76b0bbd176e755929383e7d123",
+  "compression": false,
+  "strict_known_host_checking": true,
+  "samples": [
+    {
+      "mode": "default",
+      "returncode": 0,
+      "elapsed_s": 4.343,
+      "effective_MB_s": 3.863,
+      "effective_MiB_s": 3.6841,
+      "destination": "wangminghang@10.100.100.24:/data/user/wangminghang/sirui_pj/b601_isaac_vla/cache/network_probe_default.bin",
+      "stdout": "",
+      "stderr": "",
+      "sftp_options": []
+    },
+    {
+      "mode": "tuned",
+      "returncode": 0,
+      "elapsed_s": 5.125,
+      "effective_MB_s": 3.2736,
+      "effective_MiB_s": 3.122,
+      "destination": "wangminghang@10.100.100.24:/data/user/wangminghang/sirui_pj/b601_isaac_vla/cache/network_probe_tuned.bin",
+      "stdout": "",
+      "stderr": "",
+      "sftp_options": [
+        "nrequests=256",
+        "buffer=262144"
+      ]
+    }
+  ],
+  "scope": "Two bounded 16MiB random uploads; no GPU or model execution; source and remote probe files retained.",
+  "remote_target_preflight_returncode": 0,
+  "remote_sha256_output": "dddbbab9303f5bedaa6a7fc00052c5ee6af7ef76b0bbd176e755929383e7d123  /data/user/wangminghang/sirui_pj/b601_isaac_vla/cache/network_probe_default.bin\ndddbbab9303f5bedaa6a7fc00052c5ee6af7ef76b0bbd176e755929383e7d123  /data/user/wangminghang/sirui_pj/b601_isaac_vla/cache/network_probe_tuned.bin\n",
+  "remote_verification_returncode": 0,
+  "remote_verification_stderr": "",
+  "both_remote_hashes_match": true,
+  "status": "completed",
+  "tuned_over_default_ratio": 0.8474,
+  "interpretation": "Single pair including SSH handshake; concurrent model transfers may affect results. This does not measure long-run bulk throughput.",
+  "finished_utc": "2026-11-11T04:51:01.161612+00:00",
+  "recommendation": "No observed improvement from tuning in this one paired probe; keep default settings. Do not infer a guaranteed 5GB transfer duration from this short test."
+}

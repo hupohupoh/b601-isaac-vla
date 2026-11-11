@@ -1,0 +1,10 @@
+{
+  "time_utc": "2026-11-11T04:07:47.237483+00:00",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "os_release": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n",
+  "project": "/data/user/wangminghang/sirui_pj/b601_isaac_vla",
+  "disk_free_bytes": 29211176538112,
+  "gpu_inventory_csv": "0, GPU-dcc14f60-792f-6662-b6bc-50a53482d881, NVIDIA A800 80GB PCIe, 595.84, 81920, 61808, 93\n1, GPU-42b23fb0-8962-d0c3-7fdf-a645890bd669, NVIDIA A800 80GB PCIe, 595.84, 81920, 54475, 86\n2, GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26, NVIDIA A800 80GB PCIe, 595.84, 81920, 17, 0\n3, GPU-bf53881d-a9d1-82aa-a19a-8270c710694c, NVIDIA A800 80GB PCIe, 595.84, 81920, 18640, 100\n4, GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d, NVIDIA A800 80GB PCIe, 595.84, 81920, 55076, 95",
+  "compute_processes_csv": "GPU-dcc14f60-792f-6662-b6bc-50a53482d881, 11334\nGPU-dcc14f60-792f-6662-b6bc-50a53482d881, 1913234\nGPU-dcc14f60-792f-6662-b6bc-50a53482d881, 1925168\nGPU-42b23fb0-8962-d0c3-7fdf-a645890bd669, 4083116\nGPU-42b23fb0-8962-d0c3-7fdf-a645890bd669, 1946324\nGPU-bf53881d-a9d1-82aa-a19a-8270c710694c, 3280696\nGPU-bf53881d-a9d1-82aa-a19a-8270c710694c, 450628\nGPU-bf53881d-a9d1-82aa-a19a-8270c710694c, 468563\nGPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d, 758706\nGPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d, 4153507\nGPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d, 1898458",
+  "scope": "read-only environment inventory, no GPU computation"
+}

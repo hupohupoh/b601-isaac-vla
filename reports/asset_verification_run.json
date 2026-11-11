@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-11-11T04:22:05.900175+00:00",
+  "command": [
+    "F:\\isaacsim\\env_isaacsim\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "scripts/inspect_dm_asset.py"
+  ],
+  "returncode": 0,
+  "stdout": "{\"verified_files\": 13, \"total_bytes\": 14264460}\n",
+  "stderr": ""
+}

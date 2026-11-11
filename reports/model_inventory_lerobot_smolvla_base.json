@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "size": 1573,
+      "name": ".gitattributes"
+    },
+    {
+      "size": 6757,
+      "name": "Finetune_SmolVLA_notebook.ipynb"
+    },
+    {
+      "size": 4680,
+      "name": "README.md"
+    },
+    {
+      "size": 8009386,
+      "name": "collage_small.gif"
+    },
+    {
+      "size": 2299,
+      "name": "config.json"
+    },
+    {
+      "size": 906712520,
+      "name": "model.safetensors"
+    },
+    {
+      "size": 660,
+      "name": "policy_postprocessor.json"
+    },
+    {
+      "size": 640,
+      "name": "policy_postprocessor_step_0_unnormalizer_processor.safetensors"
+    },
+    {
+      "size": 1872,
+      "name": "policy_preprocessor.json"
+    },
+    {
+      "size": 640,
+      "name": "policy_preprocessor_step_5_normalizer_processor.safetensors"
+    }
+  ],
+  "sha": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+  "private": false,
+  "gated": false,
+  "total_bytes": 914741027.0,
+  "model": "lerobot/smolvla_base"
+}

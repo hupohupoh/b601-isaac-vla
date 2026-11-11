@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "stdout": "{'processor': 'Qwen3VLProcessor', 'tokenizer': 'Qwen2TokenizerFast', 'name_or_path': '/data/user/wangminghang/sirui_pj/b601_isaac_vla/models/groot-runtime/nvidia/Cosmos-Reason2-2B', 'cuda_initialized': False}\n",
+  "stderr": "",
+  "offline": true,
+  "cuda_visible_devices_empty": true,
+  "runtime_view_report": "reports/groot_runtime_view.json"
+}

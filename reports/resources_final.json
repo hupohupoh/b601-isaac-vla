@@ -1,0 +1,11 @@
+{
+  "time_utc": "2026-11-11T05:22:53.449908+00:00",
+  "gpu": "GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26, 17, 0",
+  "selected_gpu_compute_processes": [],
+  "our_gpu_pids_still_exist": {
+    "2159930": false,
+    "2250987": false,
+    "2632448": false,
+    "2670898": false
+  }
+}

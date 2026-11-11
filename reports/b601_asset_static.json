@@ -1,0 +1,1636 @@
+{
+  "repository": "Seeed-Projects/reBot-Isaacsim",
+  "commit": "51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/LICENSE",
+      "bytes": 1069,
+      "git_blob_sha1": "a1e476d14c83afc29a5e1c86fc4d151738382c0b",
+      "sha256": "3c46ce472bd9cd9c419bae897f4ced4ae73691c41fdd8eafa8a4b673725664e8",
+      "verified_against_tree": true
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/README.md",
+      "bytes": 14259,
+      "git_blob_sha1": "719fd5f7cbb384ebc0bc543364b1f7f9a9c777a2",
+      "sha256": "4a00463d09a44531249e9bb7c28f7ddce596f788716d912f3c249a9c5931f955",
+      "verified_against_tree": true
+    },
+    {
+      "path": "urdf/reBot_B601_DM/config/joint_names_reBot_B601_DM.yaml",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/urdf/reBot_B601_DM/config/joint_names_reBot_B601_DM.yaml",
+      "bytes": 128,
+      "git_blob_sha1": "26951fb4bce0b951aa2a343299602de4468fde22",
+      "sha256": "2dc265e026b6ef69674f4ec068fa2743d8de10d0f1ab727a2f5fa405006071ed",
+      "verified_against_tree": true
+    },
+    {
+      "path": "urdf/reBot_B601_DM/urdf/reBot_B601_DM.urdf",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/urdf/reBot_B601_DM/urdf/reBot_B601_DM.urdf",
+      "bytes": 15908,
+      "git_blob_sha1": "991291dd26c45c2a6bd492627ab79e249aab2823",
+      "sha256": "97f77760bfddc31022801d8c6212c03636d58bf70ecfa0074f473383662c9b6f",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/Physics/mujoco.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/Physics/mujoco.usda",
+      "bytes": 9413,
+      "git_blob_sha1": "0313216c36edbf6997b6844a7721294c3d9eb4c5",
+      "sha256": "ecff1ef3aa0e7daa7e8402bfecec7bd21fd7601b53351eee971e64a57ebaf134",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/Physics/physics.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/Physics/physics.usda",
+      "bytes": 15786,
+      "git_blob_sha1": "bc9db4465893c36a172baff200e9be2993f57744",
+      "sha256": "e1c2e694f991bfc91f44e1965eba2237d2cb736a995cf249c9df46a43fc83d8a",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/Physics/physx.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/Physics/physx.usda",
+      "bytes": 2102,
+      "git_blob_sha1": "57603b41a364ed3cc5ef260c0bf6114716956294",
+      "sha256": "58038daab9219f0a7809a868fe3ce3f491f0387f9e41272ab6fa6f8211e4048f",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/base.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/base.usda",
+      "bytes": 29270,
+      "git_blob_sha1": "5c670f158dc14efb1c7dfb68e97301a7d33627e1",
+      "sha256": "e8a217cb3cfe56129b25e00c8f2171e9ba0f5c6145651f4340dba5707999bdc9",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/geometries.usd",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/geometries.usd",
+      "bytes": 14120676,
+      "git_blob_sha1": "263b7a4170c48650dc78c4bc86a8f49e54e28249",
+      "sha256": "4ead3b7d29627101085634014893b680ad148c7e87b33325bc8a525ba836ace6",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/instances.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/instances.usda",
+      "bytes": 29732,
+      "git_blob_sha1": "d84b1358222db37daf2796e6ff5f6f999ef865ec",
+      "sha256": "b2209f637eec1831a59e95e862768313aaeae77ba460eabf2ec9ddb3143833d6",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/materials.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/materials.usda",
+      "bytes": 11496,
+      "git_blob_sha1": "8ec3695f44ad4f051772bfdc4f558118dab10157",
+      "sha256": "0f5b1bb484ce696b4dc987321bf267c8e5b484417ba53344df912f55fe537b05",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/payloads/robot.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/payloads/robot.usda",
+      "bytes": 5030,
+      "git_blob_sha1": "79760cb6de0d0859c1ab8c970c4170d04c8619bc",
+      "sha256": "497e66972d6f4bdfca9dc3592601d9843a125de8d654f646c97c38b0f298102b",
+      "verified_against_tree": true
+    },
+    {
+      "path": "usd/reBot_B601_DM/reBot_B601_DM.usda",
+      "url": "https://raw.githubusercontent.com/Seeed-Projects/reBot-Isaacsim/51aa87625e6aaa1ccb8514b0d0c66e3aa1c711bf/usd/reBot_B601_DM/reBot_B601_DM.usda",
+      "bytes": 9591,
+      "git_blob_sha1": "1f797bcab8eea4496b02d8185cc6fb9662cf8dd8",
+      "sha256": "6b9d39de1200732c581c91e895bee412844e101006fb0c3df54259d81ee28e84",
+      "verified_against_tree": true
+    }
+  ],
+  "total_bytes": 14264460,
+  "physical_validation": false,
+  "runtime_articulation_validation": false,
+  "urdf": {
+    "robot": "reBot_B601_DM",
+    "joints": [
+      {
+        "name": "joint1",
+        "type": "revolute",
+        "parent": {
+          "link": "base_link"
+        },
+        "child": {
+          "link": "link1"
+        },
+        "origin": {
+          "xyz": "-8.416E-05 0 0.08465",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.8",
+          "upper": "2.8",
+          "effort": "27",
+          "velocity": "50"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "rad"
+      },
+      {
+        "name": "joint2",
+        "type": "revolute",
+        "parent": {
+          "link": "link1"
+        },
+        "child": {
+          "link": "link2"
+        },
+        "origin": {
+          "xyz": "0.020084 0.031625 0.05555",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 -1"
+        },
+        "limit": {
+          "lower": "-3.14",
+          "upper": "0",
+          "effort": "27",
+          "velocity": "50"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "rad"
+      },
+      {
+        "name": "joint3",
+        "type": "revolute",
+        "parent": {
+          "link": "link2"
+        },
+        "child": {
+          "link": "link3"
+        },
+        "origin": {
+          "xyz": "-0.264 0 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.14",
+          "upper": "0",
+          "effort": "27",
+          "velocity": "50"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "rad"
+      },
+      {
+        "name": "joint4",
+        "type": "revolute",
+        "parent": {
+          "link": "link3"
+        },
+        "child": {
+          "link": "link4"
+        },
+        "origin": {
+          "xyz": "0.2426 -0.054 -0.001625",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.87",
+          "upper": "1.57",
+          "effort": "7",
+          "velocity": "200"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "rad"
+      },
+      {
+        "name": "joint5",
+        "type": "revolute",
+        "parent": {
+          "link": "link4"
+        },
+        "child": {
+          "link": "link5"
+        },
+        "origin": {
+          "xyz": "0.078308 -0.0375 -0.03",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.57",
+          "upper": "1.57",
+          "effort": "7",
+          "velocity": "200"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "rad"
+      },
+      {
+        "name": "joint6",
+        "type": "revolute",
+        "parent": {
+          "link": "link5"
+        },
+        "child": {
+          "link": "link6"
+        },
+        "origin": {
+          "xyz": "0.023692 0 0.04",
+          "rpy": "0 1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.14",
+          "upper": "3.14",
+          "effort": "7",
+          "velocity": "200"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "rad"
+      },
+      {
+        "name": "gripper_joint",
+        "type": "fixed",
+        "parent": {
+          "link": "link6"
+        },
+        "child": {
+          "link": "gripper_link"
+        },
+        "origin": {
+          "xyz": "0 0 0.15971",
+          "rpy": "3.1416 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 0"
+        },
+        "limit": null,
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": null
+      },
+      {
+        "name": "gripper_joint1",
+        "type": "prismatic",
+        "parent": {
+          "link": "gripper_link"
+        },
+        "child": {
+          "link": "gripper_left"
+        },
+        "origin": {
+          "xyz": "-0.042091 2.7531E-05 -1.3031E-05",
+          "rpy": "0 0 -1.5708"
+        },
+        "axis": {
+          "xyz": "1 0 0"
+        },
+        "limit": {
+          "lower": "0",
+          "upper": "0.0715",
+          "effort": "100",
+          "velocity": "15"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "m"
+      },
+      {
+        "name": "gripper_joint2",
+        "type": "prismatic",
+        "parent": {
+          "link": "gripper_link"
+        },
+        "child": {
+          "link": "gripper_right"
+        },
+        "origin": {
+          "xyz": "-0.042091 -2.7531E-05 1.3031E-05",
+          "rpy": "0 0 1.5708"
+        },
+        "axis": {
+          "xyz": "1 0 0"
+        },
+        "limit": {
+          "lower": "0",
+          "upper": "0.0715",
+          "effort": "100",
+          "velocity": "15"
+        },
+        "mimic": null,
+        "dynamics": null,
+        "position_unit": "m"
+      }
+    ],
+    "links": [
+      {
+        "name": "base_link",
+        "inertial": {
+          "origin": {
+            "xyz": "-7.849e-06 -1.1531e-06 0.029841",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.8366"
+          },
+          "inertia": {
+            "ixx": "0.0013304",
+            "ixy": "1e-08",
+            "ixz": "0",
+            "iyy": "0.00213119",
+            "iyz": "0",
+            "izz": "0.00275877"
+          }
+        },
+        "visual_count": 2,
+        "collision_count": 1
+      },
+      {
+        "name": "link1",
+        "inertial": {
+          "origin": {
+            "xyz": "0.000113614553 -0.000616319527 0.0236476373",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.1613"
+          },
+          "inertia": {
+            "ixx": "0.00025207",
+            "ixy": "0",
+            "ixz": "-2.832e-05",
+            "iyy": "0.00015464",
+            "iyz": "0",
+            "izz": "0.00023416"
+          }
+        },
+        "visual_count": 2,
+        "collision_count": 1
+      },
+      {
+        "name": "link2",
+        "inertial": {
+          "origin": {
+            "xyz": "-0.132256223 -0.00306170364 -0.0308306967",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "1.3266"
+          },
+          "inertia": {
+            "ixx": "0.00073374",
+            "ixy": "-4.3e-07",
+            "ixz": "8.51e-06",
+            "iyy": "0.01255987",
+            "iyz": "1.28e-06",
+            "izz": "0.01281387"
+          }
+        },
+        "visual_count": 4,
+        "collision_count": 1
+      },
+      {
+        "name": "link3",
+        "inertial": {
+          "origin": {
+            "xyz": "0.121040036 -0.0536211077 -0.0310137855",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.8353"
+          },
+          "inertia": {
+            "ixx": "0.00046807",
+            "ixy": "-3.456e-05",
+            "ixz": "-4.26e-05",
+            "iyy": "0.00632695",
+            "iyz": "6e-08",
+            "izz": "0.00648221"
+          }
+        },
+        "visual_count": 4,
+        "collision_count": 1
+      },
+      {
+        "name": "link4",
+        "inertial": {
+          "origin": {
+            "xyz": "0.0608200956 -0.0511711907 -0.0302994586",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.52"
+          },
+          "inertia": {
+            "ixx": "0.00045986",
+            "ixy": "0.00024219",
+            "ixz": "-6.72e-06",
+            "iyy": "0.00075258",
+            "iyz": "-5.35e-06",
+            "izz": "0.00066742"
+          }
+        },
+        "visual_count": 3,
+        "collision_count": 1
+      },
+      {
+        "name": "link5",
+        "inertial": {
+          "origin": {
+            "xyz": "-0.00502802059 1.73866207e-06 0.0386233236",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.383"
+          },
+          "inertia": {
+            "ixx": "0.00019772",
+            "ixy": "-6.2e-07",
+            "ixz": "-2.426e-05",
+            "iyy": "0.00021737",
+            "iyz": "2e-08",
+            "izz": "0.00017191"
+          }
+        },
+        "visual_count": 4,
+        "collision_count": 1
+      },
+      {
+        "name": "link6",
+        "inertial": {
+          "origin": {
+            "xyz": "3.74833372e-06 -0.00010090882 0.0296468606",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.3663"
+          },
+          "inertia": {
+            "ixx": "0.00015554",
+            "ixy": "6.1560723e-26",
+            "ixz": "-2.20834299e-25",
+            "iyy": "0.00015554",
+            "iyz": "-1.06388169e-31",
+            "izz": "0.00013966"
+          }
+        },
+        "visual_count": 1,
+        "collision_count": 1
+      },
+      {
+        "name": "gripper_link",
+        "inertial": {
+          "origin": {
+            "xyz": "-0.0737694296 -9.50742441e-06 6.48644983e-06",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.41534421"
+          },
+          "inertia": {
+            "ixx": "0.000310295346",
+            "ixy": "-9.13555379e-08",
+            "ixz": "4.14865203e-07",
+            "iyy": "0.000131498557",
+            "iyz": "2.91531939e-06",
+            "izz": "0.000376741544"
+          }
+        },
+        "visual_count": 4,
+        "collision_count": 1
+      },
+      {
+        "name": "gripper_left",
+        "inertial": {
+          "origin": {
+            "xyz": "0.00937154605945142 -0.0183514409006279 -0.00213050813223617",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.0423278952416158"
+          },
+          "inertia": {
+            "ixx": "9.68819007445228E-06",
+            "ixy": "1.14547785891207E-06",
+            "ixz": "-1.82410432419993E-08",
+            "iyy": "9.7195653452821E-06",
+            "iyz": "-1.2073761818017E-07",
+            "izz": "1.13638462227589E-05"
+          }
+        },
+        "visual_count": 2,
+        "collision_count": 1
+      },
+      {
+        "name": "gripper_right",
+        "inertial": {
+          "origin": {
+            "xyz": "0.00937154599936671 0.0183514410059713 0.00213050822993754",
+            "rpy": "0 0 0"
+          },
+          "mass": {
+            "value": "0.0423278949561274"
+          },
+          "inertia": {
+            "ixx": "9.68819002375832E-06",
+            "ixy": "-1.14547786360874E-06",
+            "ixz": "1.82410118281856E-08",
+            "iyy": "9.7195652747221E-06",
+            "iyz": "-1.20737613592695E-07",
+            "izz": "1.13638461944347E-05"
+          }
+        },
+        "visual_count": 2,
+        "collision_count": 1
+      }
+    ],
+    "mesh_references": [
+      "package://reBot_B601_DM/meshes/Lcnc.STL",
+      "package://reBot_B601_DM/meshes/Lpla.STL",
+      "package://reBot_B601_DM/meshes/Rcnc.STL",
+      "package://reBot_B601_DM/meshes/Rpla.STL",
+      "package://reBot_B601_DM/meshes/base_link.STL",
+      "package://reBot_B601_DM/meshes/cnc0.STL",
+      "package://reBot_B601_DM/meshes/cnc1.STL",
+      "package://reBot_B601_DM/meshes/cnc2.STL",
+      "package://reBot_B601_DM/meshes/cnc3.STL",
+      "package://reBot_B601_DM/meshes/cnc4.STL",
+      "package://reBot_B601_DM/meshes/cnc5.STL",
+      "package://reBot_B601_DM/meshes/cnc7.STL",
+      "package://reBot_B601_DM/meshes/gripper_left.STL",
+      "package://reBot_B601_DM/meshes/gripper_link.STL",
+      "package://reBot_B601_DM/meshes/gripper_right.STL",
+      "package://reBot_B601_DM/meshes/link1.STL",
+      "package://reBot_B601_DM/meshes/link2.STL",
+      "package://reBot_B601_DM/meshes/link3.STL",
+      "package://reBot_B601_DM/meshes/link4.STL",
+      "package://reBot_B601_DM/meshes/link5.STL",
+      "package://reBot_B601_DM/meshes/link6.STL",
+      "package://reBot_B601_DM/meshes/motor2.STL",
+      "package://reBot_B601_DM/meshes/motor3.STL",
+      "package://reBot_B601_DM/meshes/motor4.STL",
+      "package://reBot_B601_DM/meshes/motor5.STL",
+      "package://reBot_B601_DM/meshes/motor7.STL",
+      "package://reBot_B601_DM/meshes/pla0_black.STL",
+      "package://reBot_B601_DM/meshes/pla1_black.STL",
+      "package://reBot_B601_DM/meshes/pla2_black.STL",
+      "package://reBot_B601_DM/meshes/pla2_green.STL",
+      "package://reBot_B601_DM/meshes/pla3_black.STL",
+      "package://reBot_B601_DM/meshes/pla3_green.STL",
+      "package://reBot_B601_DM/meshes/pla4_black.STL",
+      "package://reBot_B601_DM/meshes/pla5_black.STL",
+      "package://reBot_B601_DM/meshes/pla5_white.STL",
+      "package://reBot_B601_DM/meshes/pla7_black.STL",
+      "package://reBot_B601_DM/meshes/pla7_green.STL"
+    ],
+    "mesh_files_downloaded": false,
+    "note": "URDF is inspected as XML only; standalone URDF import needs the omitted STL files."
+  },
+  "usd": {
+    "openusd_version": [
+      0,
+      25,
+      11
+    ],
+    "stage_opened_without_kit_or_gpu": true,
+    "schema_scope": "Stock OpenUSD; PhysX/Isaac schemas are recorded as authored metadata, not runtime-validated.",
+    "default_prim": "/reBot_B601_DM",
+    "physics_variant": "physx",
+    "physics_variants": [
+      "mujoco",
+      "none",
+      "physics",
+      "physx"
+    ],
+    "meters_per_unit": 1.0,
+    "up_axis": "Z",
+    "kilograms_per_unit": 1.0,
+    "joints": [
+      {
+        "name": "root_joint",
+        "path": "/reBot_B601_DM/Physics/root_joint",
+        "type": "PhysicsFixedJoint",
+        "schemas": [],
+        "authored_api_schemas": [
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link"
+        ],
+        "attributes": {
+          "physics:localPos0": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(1, 0, 0, 0)",
+          "physics:localRot1": "(1, 0, 0, 0)"
+        },
+        "drives": {},
+        "position_unit": null
+      },
+      {
+        "name": "joint1",
+        "path": "/reBot_B601_DM/Physics/joint1",
+        "type": "PhysicsRevoluteJoint",
+        "schemas": [
+          "PhysicsDriveAPI:angular"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:angular",
+          "PhysicsJointStateAPI:angular",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1"
+        ],
+        "attributes": {
+          "drive:angular:physics:maxForce": 27.0,
+          "physics:axis": "Z",
+          "physics:localPos0": [
+            -8.415999764110893e-05,
+            0.0,
+            0.08465000241994858
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(1, 0, 0, 0)",
+          "physics:localRot1": "(1, 0, 0, 0)",
+          "physics:lowerLimit": -160.4281768798828,
+          "physics:upperLimit": 160.4281768798828,
+          "physxJoint:maxJointVelocity": 2864.7890625,
+          "urdf:limit:effort": 27.0,
+          "urdf:limit:velocity": 50.0
+        },
+        "drives": {
+          "angular": {
+            "drive:angular:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:angular:physics:maxForce": {
+              "value": 27.0,
+              "authored": true
+            },
+            "drive:angular:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "deg"
+      },
+      {
+        "name": "joint2",
+        "path": "/reBot_B601_DM/Physics/joint2",
+        "type": "PhysicsRevoluteJoint",
+        "schemas": [
+          "PhysicsDriveAPI:angular"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:angular",
+          "PhysicsJointStateAPI:angular",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2"
+        ],
+        "attributes": {
+          "drive:angular:physics:maxForce": 27.0,
+          "physics:axis": "Z",
+          "physics:localPos0": [
+            0.020083999261260033,
+            0.03162499889731407,
+            0.05555000156164169
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(0.7071081, 0.70710546, 0, 0)",
+          "physics:localRot1": "(0, -1, 0, 0)",
+          "physics:lowerLimit": -179.90875244140625,
+          "physics:upperLimit": 0.0,
+          "physxJoint:maxJointVelocity": 2864.7890625,
+          "urdf:limit:effort": 27.0,
+          "urdf:limit:velocity": 50.0
+        },
+        "drives": {
+          "angular": {
+            "drive:angular:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:angular:physics:maxForce": {
+              "value": 27.0,
+              "authored": true
+            },
+            "drive:angular:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "deg"
+      },
+      {
+        "name": "joint3",
+        "path": "/reBot_B601_DM/Physics/joint3",
+        "type": "PhysicsRevoluteJoint",
+        "schemas": [
+          "PhysicsDriveAPI:angular"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:angular",
+          "PhysicsJointStateAPI:angular",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3"
+        ],
+        "attributes": {
+          "drive:angular:physics:maxForce": 27.0,
+          "physics:axis": "Z",
+          "physics:localPos0": [
+            -0.2639999985694885,
+            0.0,
+            0.0
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(1, 0, 0, 0)",
+          "physics:localRot1": "(1, 0, 0, 0)",
+          "physics:lowerLimit": -179.90875244140625,
+          "physics:upperLimit": 0.0,
+          "physxJoint:maxJointVelocity": 2864.7890625,
+          "urdf:limit:effort": 27.0,
+          "urdf:limit:velocity": 50.0
+        },
+        "drives": {
+          "angular": {
+            "drive:angular:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:angular:physics:maxForce": {
+              "value": 27.0,
+              "authored": true
+            },
+            "drive:angular:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "deg"
+      },
+      {
+        "name": "joint4",
+        "path": "/reBot_B601_DM/Physics/joint4",
+        "type": "PhysicsRevoluteJoint",
+        "schemas": [
+          "PhysicsDriveAPI:angular"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:angular",
+          "PhysicsJointStateAPI:angular",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4"
+        ],
+        "attributes": {
+          "drive:angular:physics:maxForce": 7.0,
+          "physics:axis": "Z",
+          "physics:localPos0": [
+            0.2425999939441681,
+            -0.05400000140070915,
+            -0.0016250000335276127
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(1, 0, 0, 0)",
+          "physics:localRot1": "(1, 0, 0, 0)",
+          "physics:lowerLimit": -107.14310455322266,
+          "physics:upperLimit": 89.95437622070312,
+          "physxJoint:maxJointVelocity": 11459.15625,
+          "urdf:limit:effort": 7.0,
+          "urdf:limit:velocity": 200.0
+        },
+        "drives": {
+          "angular": {
+            "drive:angular:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:angular:physics:maxForce": {
+              "value": 7.0,
+              "authored": true
+            },
+            "drive:angular:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "deg"
+      },
+      {
+        "name": "joint5",
+        "path": "/reBot_B601_DM/Physics/joint5",
+        "type": "PhysicsRevoluteJoint",
+        "schemas": [
+          "PhysicsDriveAPI:angular"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:angular",
+          "PhysicsJointStateAPI:angular",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5"
+        ],
+        "attributes": {
+          "drive:angular:physics:maxForce": 7.0,
+          "physics:axis": "Z",
+          "physics:localPos0": [
+            0.07830800116062164,
+            -0.03750000149011612,
+            -0.029999999329447746
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(0.70710546, -0.7071081, 0, 0)",
+          "physics:localRot1": "(1, 0, 0, 0)",
+          "physics:lowerLimit": -89.95437622070312,
+          "physics:upperLimit": 89.95437622070312,
+          "physxJoint:maxJointVelocity": 11459.15625,
+          "urdf:limit:effort": 7.0,
+          "urdf:limit:velocity": 200.0
+        },
+        "drives": {
+          "angular": {
+            "drive:angular:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:angular:physics:maxForce": {
+              "value": 7.0,
+              "authored": true
+            },
+            "drive:angular:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "deg"
+      },
+      {
+        "name": "joint6",
+        "path": "/reBot_B601_DM/Physics/joint6",
+        "type": "PhysicsRevoluteJoint",
+        "schemas": [
+          "PhysicsDriveAPI:angular"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:angular",
+          "PhysicsJointStateAPI:angular",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6"
+        ],
+        "attributes": {
+          "drive:angular:physics:maxForce": 7.0,
+          "physics:axis": "Z",
+          "physics:localPos0": [
+            0.023692000657320023,
+            0.0,
+            0.03999999910593033
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(0.70710546, -3.3148634e-17, 0.7071081, 3.7116984e-17)",
+          "physics:localRot1": "(1, 0, 0, 0)",
+          "physics:lowerLimit": -179.90875244140625,
+          "physics:upperLimit": 179.90875244140625,
+          "physxJoint:maxJointVelocity": 11459.15625,
+          "urdf:limit:effort": 7.0,
+          "urdf:limit:velocity": 200.0
+        },
+        "drives": {
+          "angular": {
+            "drive:angular:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:angular:physics:maxForce": {
+              "value": 7.0,
+              "authored": true
+            },
+            "drive:angular:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:angular:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "deg"
+      },
+      {
+        "name": "gripper_joint",
+        "path": "/reBot_B601_DM/Physics/gripper_joint",
+        "type": "PhysicsFixedJoint",
+        "schemas": [],
+        "authored_api_schemas": [
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link"
+        ],
+        "attributes": {
+          "physics:localPos0": [
+            2.7755575615628914e-17,
+            0.0,
+            0.15971000492572784
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(0.0000025977158, -0.70710546, -0.0000025977254, -0.7071081)",
+          "physics:localRot1": "(1, 0, 0, 0)"
+        },
+        "drives": {},
+        "position_unit": null
+      },
+      {
+        "name": "gripper_joint1",
+        "path": "/reBot_B601_DM/Physics/gripper_joint1",
+        "type": "PhysicsPrismaticJoint",
+        "schemas": [
+          "PhysicsDriveAPI:linear"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:linear",
+          "PhysicsJointStateAPI:linear",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link/gripper_left"
+        ],
+        "attributes": {
+          "drive:linear:physics:maxForce": 100.0,
+          "physics:axis": "X",
+          "physics:localPos0": [
+            -0.0420910008251667,
+            2.7530999432201497e-05,
+            -1.3030999980401248e-05
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(-0.70710546, 2.8129923e-10, 4.6353518e-10, 0.7071081)",
+          "physics:localRot1": "(1, 0, 0, 0)",
+          "physics:lowerLimit": 0.0,
+          "physics:upperLimit": 0.07150000333786011,
+          "physxJoint:maxJointVelocity": 859.4367065429688,
+          "urdf:limit:effort": 100.0,
+          "urdf:limit:velocity": 15.0
+        },
+        "drives": {
+          "linear": {
+            "drive:linear:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:linear:physics:maxForce": {
+              "value": 100.0,
+              "authored": true
+            },
+            "drive:linear:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:linear:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:linear:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:linear:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "m"
+      },
+      {
+        "name": "gripper_joint2",
+        "path": "/reBot_B601_DM/Physics/gripper_joint2",
+        "type": "PhysicsPrismaticJoint",
+        "schemas": [
+          "PhysicsDriveAPI:linear"
+        ],
+        "authored_api_schemas": [
+          "PhysxJointAPI",
+          "PhysicsDriveAPI:linear",
+          "PhysicsJointStateAPI:linear",
+          "IsaacJointAPI"
+        ],
+        "body0": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link"
+        ],
+        "body1": [
+          "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link/gripper_right"
+        ],
+        "attributes": {
+          "drive:linear:physics:maxForce": 100.0,
+          "physics:axis": "X",
+          "physics:localPos0": [
+            -0.0420910008251667,
+            -2.7530999432201497e-05,
+            1.3030999980401248e-05
+          ],
+          "physics:localPos1": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "physics:localRot0": "(0.70710546, -4.635341e-10, 2.8130093e-10, 0.7071081)",
+          "physics:localRot1": "(1, 0, 0, 0)",
+          "physics:lowerLimit": 0.0,
+          "physics:upperLimit": 0.07150000333786011,
+          "physxJoint:maxJointVelocity": 859.4367065429688,
+          "urdf:limit:effort": 100.0,
+          "urdf:limit:velocity": 15.0
+        },
+        "drives": {
+          "linear": {
+            "drive:linear:physics:type": {
+              "value": "force",
+              "authored": false
+            },
+            "drive:linear:physics:maxForce": {
+              "value": 100.0,
+              "authored": true
+            },
+            "drive:linear:physics:stiffness": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:linear:physics:damping": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:linear:physics:targetPosition": {
+              "value": 0.0,
+              "authored": false
+            },
+            "drive:linear:physics:targetVelocity": {
+              "value": 0.0,
+              "authored": false
+            }
+          }
+        },
+        "position_unit": "m"
+      }
+    ],
+    "mass_prims": [
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link",
+        "mass_kg": 0.8366000056266785
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1",
+        "mass_kg": 0.16130000352859497
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2",
+        "mass_kg": 1.3265999555587769
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3",
+        "mass_kg": 0.8353000283241272
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4",
+        "mass_kg": 0.5199999809265137
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5",
+        "mass_kg": 0.382999986410141
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6",
+        "mass_kg": 0.36629998683929443
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link",
+        "mass_kg": 0.4153442084789276
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link/gripper_left",
+        "mass_kg": 0.042327895760536194
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link/gripper_right",
+        "mass_kg": 0.042327895760536194
+      }
+    ],
+    "collision_prims": [
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link/gripper_left/gripper_left/gripper_left",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link/gripper_right/gripper_right/gripper_right",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/gripper_link/gripper_link/gripper_link",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link6/link6_1/link6",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link5/link5/link5",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link4/link4/link4",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link3/link3/link3",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link2/link2/link2",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/link1/link1/link1",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      },
+      {
+        "path": "/reBot_B601_DM/Geometry/base_link/base_link/base_link",
+        "type": "Mesh",
+        "schemas": [
+          "PhysicsCollisionAPI",
+          "PhysicsMeshCollisionAPI"
+        ],
+        "attributes": {
+          "physics:approximation": "convexHull"
+        }
+      }
+    ],
+    "mimic_properties": [],
+    "layer_reference_graph": [
+      {
+        "layer": "usd/reBot_B601_DM/payloads/base.usda",
+        "references": [
+          {
+            "reference": "./instances.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/instances.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          },
+          {
+            "reference": "./robot.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/robot.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          }
+        ]
+      },
+      {
+        "layer": "usd/reBot_B601_DM/payloads/geometries.usd",
+        "references": []
+      },
+      {
+        "layer": "usd/reBot_B601_DM/payloads/instances.usda",
+        "references": [
+          {
+            "reference": "./geometries.usd",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/geometries.usd",
+            "exists": true,
+            "inside_downloaded_subset": true
+          },
+          {
+            "reference": "./materials.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/materials.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          }
+        ]
+      },
+      {
+        "layer": "usd/reBot_B601_DM/payloads/materials.usda",
+        "references": []
+      },
+      {
+        "layer": "usd/reBot_B601_DM/payloads/Physics/mujoco.usda",
+        "references": [
+          {
+            "reference": "./physics.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physics.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          }
+        ]
+      },
+      {
+        "layer": "usd/reBot_B601_DM/payloads/Physics/physics.usda",
+        "references": []
+      },
+      {
+        "layer": "usd/reBot_B601_DM/payloads/Physics/physx.usda",
+        "references": [
+          {
+            "reference": "./physics.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physics.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          }
+        ]
+      },
+      {
+        "layer": "usd/reBot_B601_DM/payloads/robot.usda",
+        "references": []
+      },
+      {
+        "layer": "usd/reBot_B601_DM/reBot_B601_DM.usda",
+        "references": [
+          {
+            "reference": "./payloads/Physics/mujoco.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/mujoco.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          },
+          {
+            "reference": "./payloads/Physics/physics.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physics.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          },
+          {
+            "reference": "./payloads/Physics/physx.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physx.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          },
+          {
+            "reference": "./payloads/base.usda",
+            "resolved": "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/base.usda",
+            "exists": true,
+            "inside_downloaded_subset": true
+          }
+        ]
+      }
+    ],
+    "missing_layer_references": [],
+    "dependency_scan": {
+      "layers": [
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/mujoco.usda",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physics.usda",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physx.usda",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/base.usda",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/geometries.usd",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/instances.usda",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/materials.usda",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/robot.usda",
+        "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/reBot_B601_DM.usda"
+      ],
+      "assets": [],
+      "unresolved": []
+    },
+    "used_layers": [
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physics.usda",
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/Physics/physx.usda",
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/base.usda",
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/geometries.usd",
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/instances.usda",
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/materials.usda",
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/payloads/robot.usda",
+      "C:/Users/kiki/Documents/ChatGPT/rebot/sirui_pj/b601_isaac_vla/sources/reBot-Isaacsim/usd/reBot_B601_DM/reBot_B601_DM.usda"
+    ]
+  },
+  "unit_comparison": [
+    {
+      "joint": "joint1",
+      "urdf_limits_in_usd_units": [
+        -160.42818263663048,
+        160.42818263663048
+      ],
+      "usd_limits": [
+        -160.4281768798828,
+        160.4281768798828
+      ]
+    },
+    {
+      "joint": "joint2",
+      "urdf_limits_in_usd_units": [
+        -179.9087476710785,
+        0.0
+      ],
+      "usd_limits": [
+        -179.90875244140625,
+        0.0
+      ]
+    },
+    {
+      "joint": "joint3",
+      "urdf_limits_in_usd_units": [
+        -179.9087476710785,
+        0.0
+      ],
+      "usd_limits": [
+        -179.90875244140625,
+        0.0
+      ]
+    },
+    {
+      "joint": "joint4",
+      "urdf_limits_in_usd_units": [
+        -107.14310768946395,
+        89.95437383553924
+      ],
+      "usd_limits": [
+        -107.14310455322266,
+        89.95437622070312
+      ]
+    },
+    {
+      "joint": "joint5",
+      "urdf_limits_in_usd_units": [
+        -89.95437383553924,
+        89.95437383553924
+      ],
+      "usd_limits": [
+        -89.95437622070312,
+        89.95437622070312
+      ]
+    },
+    {
+      "joint": "joint6",
+      "urdf_limits_in_usd_units": [
+        -179.9087476710785,
+        179.9087476710785
+      ],
+      "usd_limits": [
+        -179.90875244140625,
+        179.90875244140625
+      ]
+    },
+    {
+      "joint": "gripper_joint1",
+      "urdf_limits_in_usd_units": [
+        0.0,
+        0.0715
+      ],
+      "usd_limits": [
+        0.0,
+        0.07150000333786011
+      ]
+    },
+    {
+      "joint": "gripper_joint2",
+      "urdf_limits_in_usd_units": [
+        0.0,
+        0.0715
+      ],
+      "usd_limits": [
+        0.0,
+        0.07150000333786011
+      ]
+    }
+  ],
+  "observations": [
+    "Six revolute arm joints and two independent prismatic finger joints; no authored URDF/USD mimic constraint found.",
+    "USD angular limits use degrees, URDF angular limits use radians; runtime articulation unit contract is unverified.",
+    "All eight drives author maxForce only; stiffness and damping are unauthored with stock USD fallback 0.",
+    "Finger URDF velocity=15 m/s while authored physxJoint:maxJointVelocity=859.4367 (15*180/pi); review conversion before control.",
+    "Ten collision mesh instance proxies use convexHull; contact geometry, friction and grasp reliability remain untested.",
+    "The root asset includes saved Render/viewport settings; use a clean task wrapper rather than treating saved renderer state as validated."
+  ]
+}

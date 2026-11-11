@@ -1,0 +1,51 @@
+{
+  "metadata_files": [
+    {
+      "size": 4739,
+      "name": "added_tokens.json"
+    },
+    {
+      "size": 430,
+      "name": "chat_template.json"
+    },
+    {
+      "size": 3767,
+      "name": "config.json"
+    },
+    {
+      "size": 136,
+      "name": "generation_config.json"
+    },
+    {
+      "size": 466391,
+      "name": "merges.txt"
+    },
+    {
+      "size": 599,
+      "name": "preprocessor_config.json"
+    },
+    {
+      "size": 67,
+      "name": "processor_config.json"
+    },
+    {
+      "size": 868,
+      "name": "special_tokens_map.json"
+    },
+    {
+      "size": 3548256,
+      "name": "tokenizer.json"
+    },
+    {
+      "size": 28626,
+      "name": "tokenizer_config.json"
+    },
+    {
+      "size": 800662,
+      "name": "vocab.json"
+    }
+  ],
+  "model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+  "gated": false
+}

@@ -1,0 +1,162 @@
+{
+  "timeout_s": 180,
+  "gpu_samples": [
+    {
+      "elapsed_s": 0.0,
+      "gpu": "0, 936, 16"
+    },
+    {
+      "elapsed_s": 5.2,
+      "gpu": "0, 925, 7"
+    },
+    {
+      "elapsed_s": 10.4,
+      "gpu": "0, 925, 5"
+    },
+    {
+      "elapsed_s": 15.6,
+      "gpu": "0, 922, 5"
+    },
+    {
+      "elapsed_s": 20.8,
+      "gpu": "0, 926, 13"
+    },
+    {
+      "elapsed_s": 26.1,
+      "gpu": "0, 1150, 2"
+    },
+    {
+      "elapsed_s": 31.3,
+      "gpu": "0, 1150, 10"
+    },
+    {
+      "elapsed_s": 36.5,
+      "gpu": "0, 1159, 12"
+    },
+    {
+      "elapsed_s": 41.7,
+      "gpu": "0, 1162, 4"
+    },
+    {
+      "elapsed_s": 46.9,
+      "gpu": "0, 1194, 5"
+    },
+    {
+      "elapsed_s": 52.1,
+      "gpu": "0, 1197, 17"
+    },
+    {
+      "elapsed_s": 57.3,
+      "gpu": "0, 1283, 8"
+    },
+    {
+      "elapsed_s": 62.6,
+      "gpu": "0, 1261, 12"
+    },
+    {
+      "elapsed_s": 67.9,
+      "gpu": "0, 1265, 2"
+    },
+    {
+      "elapsed_s": 73.1,
+      "gpu": "0, 1273, 3"
+    },
+    {
+      "elapsed_s": 78.5,
+      "gpu": "0, 1247, 0"
+    },
+    {
+      "elapsed_s": 83.8,
+      "gpu": "0, 1322, 10"
+    },
+    {
+      "elapsed_s": 89.1,
+      "gpu": "0, 1177, 0"
+    },
+    {
+      "elapsed_s": 94.4,
+      "gpu": "0, 1119, 0"
+    },
+    {
+      "elapsed_s": 99.7,
+      "gpu": "0, 1110, 2"
+    },
+    {
+      "elapsed_s": 104.9,
+      "gpu": "0, 1107, 4"
+    },
+    {
+      "elapsed_s": 110.1,
+      "gpu": "0, 1111, 3"
+    },
+    {
+      "elapsed_s": 115.3,
+      "gpu": "0, 1111, 0"
+    },
+    {
+      "elapsed_s": 120.5,
+      "gpu": "0, 1095, 0"
+    },
+    {
+      "elapsed_s": 125.7,
+      "gpu": "0, 1090, 0"
+    },
+    {
+      "elapsed_s": 130.9,
+      "gpu": "0, 1096, 2"
+    },
+    {
+      "elapsed_s": 136.1,
+      "gpu": "0, 1140, 26"
+    },
+    {
+      "elapsed_s": 141.4,
+      "gpu": "0, 1137, 5"
+    },
+    {
+      "elapsed_s": 146.7,
+      "gpu": "0, 1164, 5"
+    },
+    {
+      "elapsed_s": 151.9,
+      "gpu": "0, 1119, 5"
+    },
+    {
+      "elapsed_s": 157.1,
+      "gpu": "0, 1199, 34"
+    },
+    {
+      "elapsed_s": 162.3,
+      "gpu": "0, 1199, 10"
+    },
+    {
+      "elapsed_s": 167.6,
+      "gpu": "0, 1143, 0"
+    },
+    {
+      "elapsed_s": 172.8,
+      "gpu": "0, 1070, 1"
+    },
+    {
+      "elapsed_s": 178.1,
+      "gpu": "0, 1062, 1"
+    },
+    {
+      "elapsed_s": 183.2,
+      "gpu": "0, 1063, 1"
+    }
+  ],
+  "command": [
+    "F:\\isaacsim\\env_isaacsim\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\kiki\\Documents\\ChatGPT\\rebot\\sirui_pj\\b601_isaac_vla\\scripts\\isaac_camera_smoke.py",
+    "--size",
+    "64",
+    "--frames",
+    "8"
+  ],
+  "pid": 32116,
+  "status": "timeout",
+  "returncode": 1,
+  "elapsed_s": 183.44
+}

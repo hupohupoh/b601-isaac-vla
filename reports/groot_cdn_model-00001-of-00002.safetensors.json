@@ -1,0 +1,12 @@
+{
+  "filename": "model-00001-of-00002.safetensors",
+  "pid": 2416675,
+  "source": "official HF metadata token=False to official CDN, URL kept in memory",
+  "expected_bytes": 4990519232,
+  "expected_sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d",
+  "actual_bytes": 4990519232,
+  "actual_sha256": "8a1a1d8a33c99103c7c80c136073c5bb8bfe9ca8f7a970c93c033ea89742906d",
+  "matches": true,
+  "elapsed_s": 220.77,
+  "state": "complete_verified"
+}

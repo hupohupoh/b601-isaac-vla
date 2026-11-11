@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "robot": "b601_dm",
+  "asset_sha256": null,
+  "logical_joint_order": ["joint_1", "joint_2", "joint_3", "joint_4", "joint_5", "joint_6"],
+  "asset_joint_names": null,
+  "mapping_validated": false,
+  "state": {"shape": [7], "dtype": "float32"},
+  "action": {"shape": [7], "dtype": "float32", "mode": "absolute_effective_target"},
+  "joint_unit": "rad",
+  "gripper": {"closed": 0.0, "open": 1.0},
+  "control_hz": 30,
+  "cameras": {
+    "front": {"color": "RGB", "width": 640, "height": 480}
+  },
+  "alignment": "observe_then_apply",
+  "task": "Pick up the red block and place it in the tray."
+}

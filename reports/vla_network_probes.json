@@ -1,0 +1,28 @@
+[
+  {
+    "probe": "official_config",
+    "returncode": 28,
+    "metrics": "code=000 bytes=0 speed=0 seconds=2.512332 remote_ip=",
+    "error": "curl: (28) Failed to connect to huggingface.co port 443 after 2513 ms: Connection timed out"
+  },
+  {
+    "probe": "official_shard_head",
+    "returncode": 28,
+    "metrics": "code=000 bytes=0 speed=0 seconds=2.501796 remote_ip=",
+    "error": "curl: (28) Failed to connect to huggingface.co port 443 after 2501 ms: Connection timed out"
+  },
+  {
+    "probe": "mirror_config",
+    "returncode": 0,
+    "metrics": "code=200 bytes=2071 speed=1912 seconds=1.083152 remote_ip=104.250.143.18",
+    "error": "",
+    "file_bytes": 2071,
+    "sha256": "54c0367060cd310d0b3343fe72a589860a8b6e8173810164a4ffd6253f52e689"
+  },
+  {
+    "probe": "mirror_shard_head",
+    "returncode": 0,
+    "metrics": "code=200 bytes=0 speed=0 seconds=1.264615 remote_ip=13.33.183.70",
+    "error": ""
+  }
+]
