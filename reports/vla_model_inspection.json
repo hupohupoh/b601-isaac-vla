@@ -1,0 +1,19 @@
+{
+  "status": "inspected_without_model_load",
+  "synthetic_input": true,
+  "physical_demonstration": false,
+  "task_success": false,
+  "b601_policy_validated": false,
+  "b601_base_executable": false,
+  "torch_imported": false,
+  "gpu_initialized": false,
+  "model": "lerobot/smolvla_base",
+  "model_revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+  "prediction_calls": 0,
+  "memory_fraction_limit": 0.2,
+  "contract_note": "Model-level normalized synthetic input using the checkpoint's native state/action dimensions. No B601 statistics or physical action interpretation are supplied.",
+  "native_state_dim": 6,
+  "native_action_dim": 6,
+  "max_state_dim": 32,
+  "synthetic_state_dim": 6
+}
