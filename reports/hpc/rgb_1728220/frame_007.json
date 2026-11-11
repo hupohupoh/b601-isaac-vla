@@ -1,0 +1,11 @@
+{
+  "index": 7,
+  "cube_authored_rotation_deg": 49,
+  "simulation_time_s": 0.9166666666666666,
+  "fabric_time_s": 0.9166666666666666,
+  "shape": [
+    0
+  ],
+  "dtype": "uint8",
+  "valid_rgb": false
+}

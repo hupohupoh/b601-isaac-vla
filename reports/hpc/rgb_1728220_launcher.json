@@ -1,0 +1,385 @@
+{
+  "job_id": "1728220",
+  "gpu_uuid": "GPU-364295af-77d4-af46-d321-c1a57fc2870a",
+  "vulkan_index": 2,
+  "scheduler_cuda_visible_devices": "2",
+  "status": "failed",
+  "samples": [
+    {
+      "preflight": 0,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "preflight": 1,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "preflight": 2,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 0.09,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 3.26,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 6.43,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 9.61,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 12.81,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 15.98,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 19.16,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 22.33,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 25.49,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 28.66,
+      "used_mib": 1,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 31.85,
+      "used_mib": 496,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 34.99,
+      "used_mib": 496,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 38.16,
+      "used_mib": 496,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 41.33,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 44.5,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 47.65,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 50.8,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 53.97,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 57.13,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 60.3,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 63.47,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 66.65,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 69.85,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 73.01,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 76.19,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 79.37,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 82.56,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 85.73,
+      "used_mib": 506,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 88.9,
+      "used_mib": 538,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 92.06,
+      "used_mib": 538,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 95.24,
+      "used_mib": 538,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 98.41,
+      "used_mib": 538,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 101.58,
+      "used_mib": 538,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 104.75,
+      "used_mib": 538,
+      "utilization": 1
+    },
+    {
+      "elapsed_s": 107.94,
+      "used_mib": 576,
+      "utilization": 1
+    },
+    {
+      "elapsed_s": 111.1,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 114.26,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 117.43,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 120.61,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 123.79,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 127.01,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 130.19,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 133.37,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 136.56,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 139.74,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 142.92,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 146.09,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 149.26,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 152.44,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 155.61,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 158.79,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 161.96,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 165.13,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 168.31,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 171.48,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 174.66,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 177.84,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 181.01,
+      "used_mib": 586,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 184.21,
+      "used_mib": 570,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 187.41,
+      "used_mib": 558,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 190.62,
+      "used_mib": 558,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 193.8,
+      "used_mib": 558,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 196.97,
+      "used_mib": 558,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 200.14,
+      "used_mib": 390,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 203.31,
+      "used_mib": 390,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 206.49,
+      "used_mib": 390,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 209.66,
+      "used_mib": 390,
+      "utilization": 0
+    },
+    {
+      "elapsed_s": 212.82,
+      "used_mib": 390,
+      "utilization": 0
+    }
+  ],
+  "timeout_s": 360,
+  "only_our_child_may_be_terminated": true,
+  "command": [
+    "/isaac-sim/kit/python/bin/python3",
+    "-B",
+    "/workspace/b601/hpc/school/rgb_smoke.py",
+    "--output-dir",
+    "/workspace/b601/reports/hpc/rgb_1728220",
+    "--active-gpu",
+    "2",
+    "--size",
+    "128",
+    "--frames",
+    "12",
+    "--warmup",
+    "45"
+  ],
+  "pid": 3878,
+  "returncode": -11,
+  "elapsed_s": 215.905,
+  "camera_status": "failed"
+}

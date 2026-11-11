@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-11-11T06:45:13.836244+00:00",
+  "runs": [
+    {
+      "test_folder": "tests",
+      "exit_code": 0
+    },
+    {
+      "test_folder": "hpc/school/tests",
+      "exit_code": 0
+    }
+  ]
+}

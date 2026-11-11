@@ -9,6 +9,7 @@
 - 执行补充：`docs/execution_overrides.md`。
 - 环境报告与验证输出：`reports/`。
 - 当前实测状态：[`reports/P0_status.md`](reports/P0_status.md)。本机两轮最小相机测试未通过，按用户要求停止继续运行 Isaac，等待租用显卡后复验；独立 VLA 环境与资产准备继续。
+- 学校 Slurm 平台也已实测：现有 Sim 6.0.0-rc.59 被宿主 550.54.14 驱动兼容检查拦住，12 次 RGB 均为空；见 [`reports/hpc/school_hpc_test.md`](reports/hpc/school_hpc_test.md)。
 
 ## CPU验证
 

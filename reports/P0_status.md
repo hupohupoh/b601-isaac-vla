@@ -14,13 +14,14 @@
 | 远端独立目录与 SSH | 已核验 | `/data/user/wangminghang/sirui_pj/b601_isaac_vla` |
 | 本地版本 | 已记录 | `local_environment.json`；Sim 6.0.1.0，Lab 根版本 3.0.0／核心包 10.0.0，Python 3.12.10 |
 | A800 环境与占用 | 已记录 | `remote_environment.json`；Ubuntu 22.04.5，驱动 595.84 |
-| 数据契约、GPU 保护、模型启动边界 | CPU 测试通过 | `python -B -m unittest discover -s tests -v`：45/45，exit 0；见 `cpu_tests.json` / `.log` |
+| 数据契约、GPU 保护、模型启动边界 | CPU 测试通过 | 原 P0 为 45/45；新增学校测试后，主测试集 53/53、学校相机检查 8/8，见 `hpc/cpu_checks.json` / `.log`。这些不是渲染成功证据 |
 | A800 CUDA 运行 | 实测通过 | `cuda_guard.json` / `cuda_smoke.json`；FP32、BF16 512×512 矩阵计算均正确，子进程退出码 0 |
 | B601-DM 官方资产 | 静态检查通过 | `b601_asset_static.json`；13 个文件哈希匹配、9 个 USD 层依赖闭合；未做运行时物理验证 |
 | SmolVLA 真实权重加载与前向 | 实测通过 | `vla_guard.json` / `vla_model_smoke.json`；原生 6 维合成输入，1 次预测，输出有限，退出码 0；不是 B601 策略验证 |
 | GR00T 真实权重加载与前向 | 实测通过 | `groot_guard.json` / `groot_model_smoke.json`；原生 DROID 合成输入，1 次预测，40 步输出全部有限；不是 B601 策略验证 |
 | Cosmos 骨干权重 | 两端完整且校验通过 | 两端 10 文件共 4,888,970,298 bytes，模型 SHA256 与官方一致；见 `cosmos_download.json` / `cosmos_remote_download.json` |
 | 本机中转权重存储 | 已迁移 D 盘 | `model_storage.json`；原工程 `models` 为 junction，大权重实际位于 `D:\sirui_pj\b601_isaac_vla\models` |
+| 学校 Slurm RTX 4090 D 相机 | 实测未通过 | 作业 `1728220`，Sim 6.0.0-rc.59／驱动 550.54.14，RTX driver verification failed；12 次 RGB 均为空，见 `hpc/school_hpc_test.md` |
 | B601 物理抓放、有效示范、训练、闭环成功率 | 尚未验证 | 当前没有这几项的成功结果 |
 
 ## 本机相机实测

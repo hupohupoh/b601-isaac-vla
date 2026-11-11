@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/workspace/b601/hpc/school/rgb_smoke.py", line 222, in main
+    raise RuntimeError("Fewer than three valid RGB frames containing the central red cube")
+RuntimeError: Fewer than three valid RGB frames containing the central red cube

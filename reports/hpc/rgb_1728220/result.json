@@ -1,0 +1,395 @@
+{
+  "status": "failed",
+  "utc_started": "2026-11-11T06:28:15.819408+00:00",
+  "active_gpu_requested": 2,
+  "size": [
+    128,
+    128
+  ],
+  "warmup_requested": 45,
+  "frames_requested": 12,
+  "frames": [
+    {
+      "index": 0,
+      "cube_authored_rotation_deg": 0,
+      "simulation_time_s": 0.8,
+      "fabric_time_s": 0.8,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 1,
+      "cube_authored_rotation_deg": 7,
+      "simulation_time_s": 0.8166666666666667,
+      "fabric_time_s": 0.8166666666666667,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 2,
+      "cube_authored_rotation_deg": 14,
+      "simulation_time_s": 0.8333333333333334,
+      "fabric_time_s": 0.8333333333333334,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 3,
+      "cube_authored_rotation_deg": 21,
+      "simulation_time_s": 0.85,
+      "fabric_time_s": 0.85,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 4,
+      "cube_authored_rotation_deg": 28,
+      "simulation_time_s": 0.8666666666666667,
+      "fabric_time_s": 0.8666666666666667,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 5,
+      "cube_authored_rotation_deg": 35,
+      "simulation_time_s": 0.8833333333333333,
+      "fabric_time_s": 0.8833333333333333,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 6,
+      "cube_authored_rotation_deg": 42,
+      "simulation_time_s": 0.9,
+      "fabric_time_s": 0.9,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 7,
+      "cube_authored_rotation_deg": 49,
+      "simulation_time_s": 0.9166666666666666,
+      "fabric_time_s": 0.9166666666666666,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 8,
+      "cube_authored_rotation_deg": 56,
+      "simulation_time_s": 0.9333333333333333,
+      "fabric_time_s": 0.9333333333333333,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 9,
+      "cube_authored_rotation_deg": 63,
+      "simulation_time_s": 0.95,
+      "fabric_time_s": 0.95,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 10,
+      "cube_authored_rotation_deg": 70,
+      "simulation_time_s": 0.9666666666666667,
+      "fabric_time_s": 0.9666666666666667,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    },
+    {
+      "index": 11,
+      "cube_authored_rotation_deg": 77,
+      "simulation_time_s": 0.9833333333333333,
+      "fabric_time_s": 0.9833333333333333,
+      "shape": [
+        0
+      ],
+      "dtype": "uint8",
+      "valid_rgb": false
+    }
+  ],
+  "warmup": [
+    {
+      "index": 0,
+      "simulation_time_s": 0.05,
+      "fabric_time_s": 0.05
+    },
+    {
+      "index": 1,
+      "simulation_time_s": 0.06666666666666667,
+      "fabric_time_s": 0.06666666666666667
+    },
+    {
+      "index": 2,
+      "simulation_time_s": 0.08333333333333333,
+      "fabric_time_s": 0.08333333333333333
+    },
+    {
+      "index": 3,
+      "simulation_time_s": 0.1,
+      "fabric_time_s": 0.1
+    },
+    {
+      "index": 4,
+      "simulation_time_s": 0.11666666666666667,
+      "fabric_time_s": 0.11666666666666667
+    },
+    {
+      "index": 5,
+      "simulation_time_s": 0.13333333333333333,
+      "fabric_time_s": 0.13333333333333333
+    },
+    {
+      "index": 6,
+      "simulation_time_s": 0.15,
+      "fabric_time_s": 0.15
+    },
+    {
+      "index": 7,
+      "simulation_time_s": 0.16666666666666666,
+      "fabric_time_s": 0.16666666666666666
+    },
+    {
+      "index": 8,
+      "simulation_time_s": 0.18333333333333332,
+      "fabric_time_s": 0.18333333333333332
+    },
+    {
+      "index": 9,
+      "simulation_time_s": 0.2,
+      "fabric_time_s": 0.2
+    },
+    {
+      "index": 10,
+      "simulation_time_s": 0.21666666666666667,
+      "fabric_time_s": 0.21666666666666667
+    },
+    {
+      "index": 11,
+      "simulation_time_s": 0.23333333333333334,
+      "fabric_time_s": 0.23333333333333334
+    },
+    {
+      "index": 12,
+      "simulation_time_s": 0.25,
+      "fabric_time_s": 0.25
+    },
+    {
+      "index": 13,
+      "simulation_time_s": 0.26666666666666666,
+      "fabric_time_s": 0.26666666666666666
+    },
+    {
+      "index": 14,
+      "simulation_time_s": 0.2833333333333333,
+      "fabric_time_s": 0.2833333333333333
+    },
+    {
+      "index": 15,
+      "simulation_time_s": 0.3,
+      "fabric_time_s": 0.3
+    },
+    {
+      "index": 16,
+      "simulation_time_s": 0.31666666666666665,
+      "fabric_time_s": 0.31666666666666665
+    },
+    {
+      "index": 17,
+      "simulation_time_s": 0.3333333333333333,
+      "fabric_time_s": 0.3333333333333333
+    },
+    {
+      "index": 18,
+      "simulation_time_s": 0.35,
+      "fabric_time_s": 0.35
+    },
+    {
+      "index": 19,
+      "simulation_time_s": 0.36666666666666664,
+      "fabric_time_s": 0.36666666666666664
+    },
+    {
+      "index": 20,
+      "simulation_time_s": 0.38333333333333336,
+      "fabric_time_s": 0.38333333333333336
+    },
+    {
+      "index": 21,
+      "simulation_time_s": 0.4,
+      "fabric_time_s": 0.4
+    },
+    {
+      "index": 22,
+      "simulation_time_s": 0.4166666666666667,
+      "fabric_time_s": 0.4166666666666667
+    },
+    {
+      "index": 23,
+      "simulation_time_s": 0.43333333333333335,
+      "fabric_time_s": 0.43333333333333335
+    },
+    {
+      "index": 24,
+      "simulation_time_s": 0.45,
+      "fabric_time_s": 0.45
+    },
+    {
+      "index": 25,
+      "simulation_time_s": 0.4666666666666667,
+      "fabric_time_s": 0.4666666666666667
+    },
+    {
+      "index": 26,
+      "simulation_time_s": 0.48333333333333334,
+      "fabric_time_s": 0.48333333333333334
+    },
+    {
+      "index": 27,
+      "simulation_time_s": 0.5,
+      "fabric_time_s": 0.5
+    },
+    {
+      "index": 28,
+      "simulation_time_s": 0.5166666666666667,
+      "fabric_time_s": 0.5166666666666667
+    },
+    {
+      "index": 29,
+      "simulation_time_s": 0.5333333333333333,
+      "fabric_time_s": 0.5333333333333333
+    },
+    {
+      "index": 30,
+      "simulation_time_s": 0.55,
+      "fabric_time_s": 0.55
+    },
+    {
+      "index": 31,
+      "simulation_time_s": 0.5666666666666667,
+      "fabric_time_s": 0.5666666666666667
+    },
+    {
+      "index": 32,
+      "simulation_time_s": 0.5833333333333334,
+      "fabric_time_s": 0.5833333333333334
+    },
+    {
+      "index": 33,
+      "simulation_time_s": 0.6,
+      "fabric_time_s": 0.6
+    },
+    {
+      "index": 34,
+      "simulation_time_s": 0.6166666666666667,
+      "fabric_time_s": 0.6166666666666667
+    },
+    {
+      "index": 35,
+      "simulation_time_s": 0.6333333333333333,
+      "fabric_time_s": 0.6333333333333333
+    },
+    {
+      "index": 36,
+      "simulation_time_s": 0.65,
+      "fabric_time_s": 0.65
+    },
+    {
+      "index": 37,
+      "simulation_time_s": 0.6666666666666666,
+      "fabric_time_s": 0.6666666666666666
+    },
+    {
+      "index": 38,
+      "simulation_time_s": 0.6833333333333333,
+      "fabric_time_s": 0.6833333333333333
+    },
+    {
+      "index": 39,
+      "simulation_time_s": 0.7,
+      "fabric_time_s": 0.7
+    },
+    {
+      "index": 40,
+      "simulation_time_s": 0.7166666666666667,
+      "fabric_time_s": 0.7166666666666667
+    },
+    {
+      "index": 41,
+      "simulation_time_s": 0.7333333333333333,
+      "fabric_time_s": 0.7333333333333333
+    },
+    {
+      "index": 42,
+      "simulation_time_s": 0.75,
+      "fabric_time_s": 0.75
+    },
+    {
+      "index": 43,
+      "simulation_time_s": 0.7666666666666667,
+      "fabric_time_s": 0.7666666666666667
+    },
+    {
+      "index": 44,
+      "simulation_time_s": 0.7833333333333333,
+      "fabric_time_s": 0.7833333333333333
+    }
+  ],
+  "api_fallback_used": false,
+  "api_path": "SimulationManager CPU step(update_fabric=True) then RenderingManager.render; direct RGB annotator",
+  "physics_device_requested": "cpu",
+  "task_success": false,
+  "scope": "Rendered USD test-cube animation, not robot dynamics or a physical demonstration",
+  "shutdown_completed": true,
+  "runtime_api_modules": {
+    "RenderingManager": "isaacsim.core.rendering_manager.impl.rendering_manager",
+    "SimulationManager": "isaacsim.core.simulation_manager.impl.simulation_manager"
+  },
+  "runtime_settings": {
+    "/renderer/activeGpu": 2,
+    "/rtx/post/aa/op": 0,
+    "/rtx/hydra/supportMultiTickRate": true,
+    "/rtx-transient/dlssg/enabled": false,
+    "/rtx-transient/dldenoiser/enabled": false
+  },
+  "physics_device_actual": "cpu",
+  "fabric_enabled": true,
+  "valid_rgb_frames": 0,
+  "distinct_pixel_hashes": 0,
+  "error": "Traceback (most recent call last):\n  File \"/workspace/b601/hpc/school/rgb_smoke.py\", line 222, in main\n    raise RuntimeError(\"Fewer than three valid RGB frames containing the central red cube\")\nRuntimeError: Fewer than three valid RGB frames containing the central red cube\n",
+  "exit_code": 1
+}

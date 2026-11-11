@@ -1,0 +1,18 @@
+{
+  "job_id": "1728229",
+  "gpu_requested": false,
+  "images": [
+    {
+      "name": "biped-sandbox.sif",
+      "exit_code": 0,
+      "isaac_version": "6.0.0-rc.59+release.41464.5f2772bc.gl",
+      "stderr": ""
+    },
+    {
+      "name": "biped-train.sif",
+      "exit_code": 1,
+      "isaac_version": "",
+      "stderr": "/bin/cat: /isaac-sim/VERSION: Permission denied"
+    }
+  ]
+}

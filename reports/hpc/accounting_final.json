@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-11-11T06:45:03.555412+00:00",
+  "sacct_command": [
+    "sacct",
+    "-j",
+    "1728213,1728215,1728220,1728229",
+    "--format=JobID,Partition,State,Elapsed,AllocTRES,ExitCode",
+    "-P",
+    "-n"
+  ],
+  "sacct_exit": 0,
+  "sacct_output": "1728213|gpu4090|COMPLETED|00:00:05|billing=2,cpu=2,gres/gpu=1,mem=8G,node=1|0:0\n1728213.batch||COMPLETED|00:00:05|cpu=2,mem=8G,node=1|0:0\n1728213.extern||COMPLETED|00:00:05|billing=2,cpu=2,gres/gpu=1,mem=8G,node=1|0:0\n1728215|gpu4090|COMPLETED|00:00:05|billing=2,cpu=2,gres/gpu=1,mem=8G,node=1|0:0\n1728215.batch||COMPLETED|00:00:05|cpu=2,mem=8G,node=1|0:0\n1728215.extern||COMPLETED|00:00:05|billing=2,cpu=2,gres/gpu=1,mem=8G,node=1|0:0\n1728220|gpu4090|FAILED|00:03:45|billing=4,cpu=4,gres/gpu=1,mem=24G,node=1|1:0\n1728220.batch||FAILED|00:03:45|cpu=4,mem=24G,node=1|1:0\n1728220.extern||COMPLETED|00:03:45|billing=4,cpu=4,gres/gpu=1,mem=24G,node=1|0:0\n1728229|node|COMPLETED|00:00:02|billing=1,cpu=1,mem=2G,node=1|0:0\n1728229.batch||COMPLETED|00:00:02|cpu=1,mem=2G,node=1|0:0\n1728229.extern||COMPLETED|00:00:02|billing=1,cpu=1,mem=2G,node=1|0:0\n",
+  "squeue_exit": 0,
+  "account_queue_empty": true,
+  "owned_job_ids": [
+    "1728213",
+    "1728215",
+    "1728220",
+    "1728229"
+  ]
+}
