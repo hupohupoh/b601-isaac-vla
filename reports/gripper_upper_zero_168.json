@@ -1,0 +1,65 @@
+[
+  {
+    "number": 1,
+    "source": "D:\\B601_full_datasets_20261113\\01_Harshmuriki__rebot_pick_place_wrist_v3",
+    "output": "D:\\B601_full_datasets_20261113\\gripper_upper_zero_sources_168\\01_Harshmuriki__rebot_pick_place_wrist_v3",
+    "source_sha": "a222e4199bae4f8632c59c20249399b9b0379c3b",
+    "formula": "J7 = min(J7, 0)",
+    "positive_values_set_to_zero": {
+      "observation.state": 105,
+      "action": 0
+    },
+    "frames": 33370,
+    "fps_retained": 15,
+    "angle_unit_conversion": false,
+    "scale_six_applied": false,
+    "lower_limit_clipping": false,
+    "all_other_numeric_values_bitwise_preserved": true,
+    "original_file_hashes_verified": 19,
+    "unchanged_output_file_hashes_verified": 16,
+    "training_export_completed": false,
+    "source_unit_and_physical_reference_confirmation": "Not established by this clipping operation"
+  },
+  {
+    "number": 6,
+    "source": "D:\\B601_full_datasets_20261113\\06_youjiang97__organize_test_tube_0",
+    "output": "D:\\B601_full_datasets_20261113\\gripper_upper_zero_sources_168\\06_youjiang97__organize_test_tube_0",
+    "source_sha": "e6d814a6d7bc9ca16b2969f8da8a0d85bf792a9d",
+    "formula": "J7 = min(J7, 0)",
+    "positive_values_set_to_zero": {
+      "observation.state": 193,
+      "action": 0
+    },
+    "frames": 60265,
+    "fps_retained": 30,
+    "angle_unit_conversion": false,
+    "scale_six_applied": false,
+    "lower_limit_clipping": false,
+    "all_other_numeric_values_bitwise_preserved": true,
+    "original_file_hashes_verified": 14,
+    "unchanged_output_file_hashes_verified": 10,
+    "training_export_completed": false,
+    "source_unit_and_physical_reference_confirmation": "Not established by this clipping operation"
+  },
+  {
+    "number": 8,
+    "source": "D:\\B601_full_datasets_20261113\\08_chenproject35__pick-and-place-b601-60ep-yaw0-v2",
+    "output": "D:\\B601_full_datasets_20261113\\gripper_upper_zero_sources_168\\08_chenproject35__pick-and-place-b601-60ep-yaw0-v2",
+    "source_sha": "f49213fa023df55bcf6edfc3ee0fba7f25859a5d",
+    "formula": "J7 = min(J7, 0)",
+    "positive_values_set_to_zero": {
+      "observation.state": 0,
+      "action": 0
+    },
+    "frames": 58148,
+    "fps_retained": 30,
+    "angle_unit_conversion": false,
+    "scale_six_applied": false,
+    "lower_limit_clipping": false,
+    "all_other_numeric_values_bitwise_preserved": true,
+    "original_file_hashes_verified": 23,
+    "unchanged_output_file_hashes_verified": 23,
+    "training_export_completed": false,
+    "source_unit_and_physical_reference_confirmation": "Not established by this clipping operation"
+  }
+]
