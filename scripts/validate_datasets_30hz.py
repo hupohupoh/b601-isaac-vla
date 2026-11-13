@@ -14,7 +14,7 @@ import pyarrow.parquet as pq
 
 PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT / "src"))
-from b601_vla.dataset30hz import ceil_div, check_frame_sequence, feature_stats, motor_radians
+from b601_vla.dataset30hz import ceil_div, check_frame_sequence, feature_stats, motor_radians, map_gripper
 from process_datasets_30hz import read_tables, read_json, write_json, probe
 
 
@@ -57,10 +57,16 @@ def validate(root):
     source_states = motor_radians(np.stack(original["observation.state"])[:, profile["state_indices"]], profile["unit"])
     source_actions = motor_radians(np.stack(original.action), profile["unit"])
     expected_state = source_states[left] * (1 - alpha) + source_states[right] * alpha
+    expected_action = source_actions[mapping.source_action_index]
+    gripper_map = contract.get("gripper_mapping")
+    if gripper_map:
+        expected_state, expected_action = map_gripper(expected_state, expected_action, action_scale=gripper_map["action_scale"])
     actual_state = np.stack(data["observation.state"])
     actual_action = np.stack(data.action)
     np.testing.assert_allclose(actual_state, expected_state, atol=1e-6, rtol=1e-6)
-    np.testing.assert_allclose(actual_action, source_actions[mapping.source_action_index], atol=1e-6, rtol=1e-6)
+    np.testing.assert_allclose(actual_action, expected_action, atol=1e-6, rtol=1e-6)
+    if gripper_map:
+        assert np.all(actual_state[:, -1] <= 0) and np.all(actual_action[:, -1] <= 0)
     assert np.isfinite(actual_state).all() and np.isfinite(actual_action).all()
     stats = read_json(root / "meta/stats.json")
     for key, values in [("action", actual_action), ("observation.state", actual_state)]:

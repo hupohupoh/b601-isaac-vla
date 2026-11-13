@@ -20,9 +20,12 @@ TITLES = {1: "盒子", 3: "蓝方块", 4: "圆片", 5: "堆方块", 6: "试管",
 
 
 class Viewer:
-    def __init__(self, root, raw_root):
+    def __init__(self, root, raw_root, processed_root=None):
         self.root, self.raw_root = root, Path(raw_root)
+        self.processed_root = Path(processed_root) if processed_root else None
         self.manifest = json.loads((self.raw_root / "download_manifest.json").read_text(encoding="utf-8"))
+        if self.processed_root:
+            self.manifest = [d for d in self.manifest if (self.processed_root / d["folder"] / "meta/info.json").exists()]
         self.profiles = {p["number"]: p for p in json.loads((PROJECT / "configs/datasets_30hz.json").read_text(encoding="utf-8"))["profiles"]}
         self.entries = {f"{d['number']} {TITLES[d['number']]}": d for d in self.manifest}
         self.frames = [VideoFrames(), VideoFrames()]
@@ -33,7 +36,7 @@ class Viewer:
         self.setting_slider = False
         self.pictures = [None, None]
         self.photos = [None, None]
-        root.title("夹爪")
+        root.title("夹爪（修正后）" if self.processed_root else "夹爪")
         root.geometry(f"{min(1180, root.winfo_screenwidth() - 80)}x{min(780, root.winfo_screenheight() - 100)}")
         root.minsize(860, 600)
         root.columnconfigure(0, weight=1)
@@ -112,13 +115,16 @@ class Viewer:
             reader.close()
         desc = self.entries[self.dataset_choice.get()]
         profile = self.profiles[desc["number"]]
-        self.dataset = ReviewDataset(self.raw_root / desc["folder"], number=desc["number"],
-            unit=profile.get("unit"), source_sha=desc["sha"])
+        dataset_root = (self.processed_root or self.raw_root) / desc["folder"]
+        self.dataset = ReviewDataset(dataset_root, number=desc["number"],
+            unit="radians" if self.processed_root else profile.get("unit"), source_sha=desc["sha"])
+        self.active_camera_mapping = ({camera: camera for camera in self.dataset.cameras}
+            if self.processed_root else profile["cameras"])
         self.episode_choice.configure(values=self.dataset.episode_ids)
         self.episode_choice.current(0)
         cameras = self.dataset.cameras
-        preferred = next((old for old, role in profile["cameras"].items() if role in {"external", "external_left"}), cameras[0])
-        wrist = next((old for old, role in profile["cameras"].items() if role == "wrist"), cameras[-1])
+        preferred = next((old for old, role in self.active_camera_mapping.items() if role in {"external", "external_left"}), cameras[0])
+        wrist = next((old for old, role in self.active_camera_mapping.items() if role == "wrist"), cameras[-1])
         for choice, selected in zip(self.camera_choices, [preferred, wrist]):
             choice.configure(values=cameras)
             choice.set(selected)
@@ -143,7 +149,7 @@ class Viewer:
 
     def update_camera_roles(self):
         desc = self.entries[self.dataset_choice.get()]
-        mapping = self.profiles[desc["number"]]["cameras"]
+        mapping = self.active_camera_mapping
         labels = {"external": "外部", "external_left": "外部左", "external_right": "外部右", "wrist": "腕部"}
         for choice, label in zip(self.camera_choices, self.camera_roles):
             label.configure(text=labels.get(mapping.get(choice.get()), "视频"))
@@ -223,6 +229,7 @@ class Viewer:
             self.pause()
             cameras = [choice.get() for choice in self.camera_choices]
             observation = self.episode.observation(label, cameras[0], self.index)
+            observation["view_variant"] = "gripper_negative_v2" if self.processed_root else "original"
             observation["views"] = [{"camera": camera, "video_file": str(path), "video_timestamp": timestamp}
                 for camera, (path, timestamp) in self.episode.video_positions(cameras, self.index).items()]
             append_observation(self.raw_root / "gripper_definitions.jsonl", observation)
@@ -238,11 +245,12 @@ class Viewer:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=Path("D:/B601_full_datasets_20261113"))
+    parser.add_argument("--processed-root", type=Path)
     args = parser.parse_args()
     logging.basicConfig(filename=args.root / "gripper_gui.log", level=logging.ERROR, encoding="utf-8")
     root = tk.Tk()
     try:
-        Viewer(root, args.root)
+        Viewer(root, args.root, args.processed_root)
     except Exception:
         logging.exception("Cannot initialize viewer")
         messagebox.showerror("夹爪", "无法打开数据，见 gripper_gui.log")

@@ -1,0 +1,112 @@
+[
+  {
+    "number": 3,
+    "validated": true,
+    "episodes": 50,
+    "frames": 43607,
+    "video_files": 3,
+    "loader_boundary_reads": 100,
+    "loader_action_chunk": [
+      50,
+      7
+    ],
+    "task_file_sha256": "c23abb7a1d5864db1b11f385b39939a6a82aa97ec817f27369052459e7f8ebb6",
+    "copied_video_hashes_checked": 3,
+    "source_numeric_auxiliary_files_checked": 1,
+    "state_max_abs_roundtrip_error_rad": 0.0,
+    "gripper_range_rad": [
+      -4.724721908569336,
+      -0.0
+    ],
+    "lerobot_version": "0.7.0",
+    "target_dm_mapping_verified": false
+  },
+  {
+    "number": 4,
+    "validated": true,
+    "episodes": 35,
+    "frames": 34012,
+    "video_files": 12,
+    "loader_boundary_reads": 70,
+    "loader_action_chunk": [
+      50,
+      7
+    ],
+    "task_file_sha256": "8cc3e66c7887b3a528fbd9e67026fa0d4b7bf4906d558340d9424eb17bd1973b",
+    "copied_video_hashes_checked": 12,
+    "source_numeric_auxiliary_files_checked": 6,
+    "state_max_abs_roundtrip_error_rad": 2.3644168578584868e-07,
+    "gripper_range_rad": [
+      -4.858996868133545,
+      -0.0
+    ],
+    "lerobot_version": "0.7.0",
+    "target_dm_mapping_verified": false
+  },
+  {
+    "number": 5,
+    "validated": true,
+    "episodes": 60,
+    "frames": 42222,
+    "video_files": 5,
+    "loader_boundary_reads": 120,
+    "loader_action_chunk": [
+      50,
+      7
+    ],
+    "task_file_sha256": "bb078387dadd971c108ed799a6c10ef9ab428f711dfe13899306667b2405aaae",
+    "copied_video_hashes_checked": 0,
+    "source_numeric_auxiliary_files_checked": 1,
+    "state_max_abs_roundtrip_error_rad": 2.383623218804587e-07,
+    "gripper_range_rad": [
+      -5.412614822387695,
+      -0.0
+    ],
+    "lerobot_version": "0.7.0",
+    "target_dm_mapping_verified": false
+  },
+  {
+    "number": 7,
+    "validated": true,
+    "episodes": 100,
+    "frames": 275323,
+    "video_files": 30,
+    "loader_boundary_reads": 200,
+    "loader_action_chunk": [
+      50,
+      7
+    ],
+    "task_file_sha256": "615bcd9234a2e216e86a7bd46c00d8acef7d63458761f63494a1df89ab828664",
+    "copied_video_hashes_checked": 30,
+    "source_numeric_auxiliary_files_checked": 10,
+    "state_max_abs_roundtrip_error_rad": 2.34586005731785e-07,
+    "gripper_range_rad": [
+      -4.71238899230957,
+      -0.0
+    ],
+    "lerobot_version": "0.7.0",
+    "target_dm_mapping_verified": false
+  },
+  {
+    "number": 9,
+    "validated": true,
+    "episodes": 125,
+    "frames": 169289,
+    "video_files": 25,
+    "loader_boundary_reads": 250,
+    "loader_action_chunk": [
+      50,
+      7
+    ],
+    "task_file_sha256": "ddab324f91f3ac783b8329f259beff6de35136bc7ef0d3568562f2dae1d130f2",
+    "copied_video_hashes_checked": 25,
+    "source_numeric_auxiliary_files_checked": 1,
+    "state_max_abs_roundtrip_error_rad": 2.3228617340720348e-07,
+    "gripper_range_rad": [
+      -4.71238899230957,
+      -0.0
+    ],
+    "lerobot_version": "0.7.0",
+    "target_dm_mapping_verified": false
+  }
+]

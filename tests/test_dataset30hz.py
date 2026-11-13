@@ -14,6 +14,33 @@ from b601_vla import dataset30hz as api
 
 
 class Dataset30HzTests(unittest.TestCase):
+    def test_gripper_negative_and_times_six_only_changes_gripper(self):
+        state = np.array([[1., 2., -3., 4., -5., 6., 270.], [7., 8., 9., 10., 11., 12., -180.]])
+        action = state.copy()
+        action[:, -1] = [45., -30.]
+        original_state, original_action = state.copy(), action.copy()
+        s, a = api.map_gripper(state, action, action_scale=6)
+        np.testing.assert_array_equal(s[:, :6], state[:, :6])
+        np.testing.assert_array_equal(a[:, :6], action[:, :6])
+        np.testing.assert_array_equal(s[:, -1], [-270., -180.])
+        np.testing.assert_array_equal(a[:, -1], [-270., -180.])
+        np.testing.assert_array_equal(state, original_state)
+        np.testing.assert_array_equal(action, original_action)
+
+    def test_already_motor_angle_sources_are_not_scaled_or_clipped(self):
+        values = np.zeros((2, 7))
+        values[:, -1] = [310.12, -270.]
+        s, a = api.map_gripper(values, values, action_scale=1)
+        np.testing.assert_array_equal(s[:, -1], [-310.12, -270.])
+        np.testing.assert_array_equal(a[:, -1], [-310.12, -270.])
+        values[0, -1] = 46.4
+        _, scaled = api.map_gripper(values, values, action_scale=6)
+        self.assertAlmostEqual(scaled[0, -1], -278.4)
+        with self.assertRaises(ValueError):
+            api.map_gripper(values, values, action_scale=-6)
+        with self.assertRaises(ValueError):
+            api.map_gripper(values, values, action_scale=6, already_mapped=True)
+
     def test_15_to_30_keeps_previous_image_and_action(self):
         positions, first = api.grid_positions(0, 3, 15)
         np.testing.assert_allclose(positions, [0, .5, 1, 1.5, 2, 2.5])

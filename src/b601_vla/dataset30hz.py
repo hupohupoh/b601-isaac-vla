@@ -46,6 +46,22 @@ def motor_radians(values: np.ndarray, unit: str) -> np.ndarray:
     return values * (math.pi / 180 if unit == "degrees" else 1.)
 
 
+def map_gripper(states, actions, *, action_scale=1, already_mapped=False):
+    """User-approved sign convention; only unscaled action inputs get scale six."""
+    if already_mapped:
+        raise ValueError("Refusing to apply the gripper mapping twice")
+    if action_scale not in (1, 6):
+        raise ValueError("Only explicitly approved source scales 1 or 6 are supported")
+    states, actions = (np.array(x, dtype=np.float64, copy=True) for x in (states, actions))
+    if states.shape != actions.shape or states.ndim != 2 or states.shape[1] != 7:
+        raise ValueError("Expected equal N-by-7 state/action arrays")
+    if not np.isfinite(states).all() or not np.isfinite(actions).all():
+        raise ValueError("Nonfinite state/action")
+    states[:, -1] = -np.abs(states[:, -1])
+    actions[:, -1] = -np.abs(actions[:, -1]) * action_scale
+    return states, actions
+
+
 def check_frame_sequence(indices: np.ndarray) -> None:
     if not np.array_equal(indices, np.arange(len(indices))):
         raise ValueError("Missing, duplicate or nonzero-start episode frame indices")

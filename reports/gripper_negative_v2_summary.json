@@ -1,0 +1,21 @@
+{
+  "processed_numbers": [
+    3,
+    4,
+    5,
+    7,
+    9
+  ],
+  "skipped_numbers": [
+    1,
+    6,
+    8
+  ],
+  "episodes": 370,
+  "frames": 564453,
+  "loader_boundary_reads": 740,
+  "video_files": 75,
+  "cpu_tests_passed": 70,
+  "clip_applied": false,
+  "all_validated": true
+}

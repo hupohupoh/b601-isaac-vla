@@ -1,6 +1,6 @@
 # Minimal synchronized gripper review GUI
 
-Run `scripts/gripper_review_gui.py --root D:/B601_full_datasets_20261113` with the D-drive `processing_env` Python. The local double-click launcher is `D:/B601_full_datasets_20261113/查看夹爪.cmd`.
+Run `scripts/gripper_review_gui.py --root D:/B601_full_datasets_20261113` with the D-drive `processing_env` Python for original data. The local `查看夹爪.cmd` and `查看修正后夹爪.cmd` launchers now add `--processed-root D:/B601_full_datasets_20261113/processed_30hz_gripper_negative_v2`; `查看原始夹爪.cmd` preserves the original eight-source view. Corrected view title explicitly says 修正后, uses the completed processed sources and interprets their stored units as radians.
 
 Two videos appear side by side (external and wrist by default), driven by the same original dataset frame index. Each camera resolves its own video shard and episode timestamp offset. A shared play/pause, seek and frame-step row updates both views and the values together. Both camera selectors remain available; the towel dataset also offers its stereo right eye.
 

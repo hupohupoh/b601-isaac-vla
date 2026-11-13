@@ -1,0 +1,159 @@
+{
+  "version": 2,
+  "target_fps": 30,
+  "angle_unit": "radians",
+  "coordinate_policy": "First six arm coordinates retained; gripper mapped by user approval. No target-DM whole-arm calibration.",
+  "gripper_policy": "state=-abs(state); action=-abs(action)*6 only for sources4/9, otherwise scale1; after resampling; no added clipping",
+  "profiles": [
+    {
+      "number": 3,
+      "enabled": true,
+      "unit": "radians",
+      "state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cameras": {
+        "scene": "external",
+        "wrist": "wrist"
+      },
+      "camera_roles": {
+        "external": "third_person",
+        "wrist": "wrist_mounted"
+      },
+      "gripper_open_direction": "increasing",
+      "evidence": "Dataset README explicitly specifies radians, raw-reference profile 08, post-limit action targets and J7 increasing as gripper opens. Reference is retained, not mapped to DM.",
+      "gripper_action_scale": 1
+    },
+    {
+      "number": 5,
+      "enabled": true,
+      "unit": "degrees",
+      "state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cameras": {
+        "main": "external",
+        "wrist": "wrist"
+      },
+      "camera_roles": {
+        "external": "third_person",
+        "wrist": "wrist_mounted"
+      },
+      "gripper_open_direction": "increasing",
+      "gripper_closed_source_angle": 0.0,
+      "gripper_open_source_angle": 310.12,
+      "evidence": "README and all per-episode recording configs: degrees, effective absolute position targets, gripper_closed_deg=0 and gripper_open_deg=310.12. Preserve original right-arm coordinates.",
+      "gripper_action_scale": 1
+    },
+    {
+      "number": 7,
+      "enabled": true,
+      "unit": "degrees",
+      "state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cameras": {
+        "zed_left": "external_left",
+        "zed_right": "external_right",
+        "wrist_cam": "wrist"
+      },
+      "camera_roles": {
+        "external_left": "third_person_stereo_left",
+        "external_right": "third_person_stereo_right",
+        "wrist": "wrist_mounted"
+      },
+      "gripper_open_direction": "decreasing",
+      "gripper_closed_source_angle": 0.0,
+      "gripper_open_source_angle": -270.0,
+      "evidence": "Nested robot_config identifies Damiao, force_pos and [-270,0] motor limits. Compatible historical official driver explicitly uses degrees and closed calibration zero. Historical source reference 0da98afd639dc3e4977f10591ee940ab833e1361 is supporting evidence, not a recorded capture SHA. Recorded actions already contain the leader -6 mapping; do not apply it again. Full audit: gripper_source_review.json.",
+      "gripper_action_scale": 1
+    },
+    {
+      "number": 1,
+      "enabled": false,
+      "cameras": {
+        "overhead_image": "wrist",
+        "wrist_image": "external"
+      },
+      "reason": "No capture config or explicit motor-angle definition; [-270,0] values alone do not establish a calibration. Camera alias candidates only, pending wider visual review."
+    },
+    {
+      "number": 4,
+      "enabled": true,
+      "cameras": {
+        "side": "external",
+        "wrist": "wrist"
+      },
+      "gripper_action_scale": 6,
+      "unit": "degrees",
+      "state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gripper_open_direction": "source_specific",
+      "evidence": "User approved source control-input scale6 and negative gripper direction after full-record comparison with official Seeed driver 0da1a1a5575905d77823227003ffee7672059780. No motor-limit clipping or first-six-axis sign changes applied. Capture version remains unrecorded."
+    },
+    {
+      "number": 6,
+      "enabled": false,
+      "cameras": {
+        "front": "wrist",
+        "side": "external"
+      },
+      "reason": "No capture config or explicit motor-angle definition; preserve raw data and skip numeric conversion. Camera alias candidates only."
+    },
+    {
+      "number": 8,
+      "enabled": false,
+      "cameras": {
+        "cam_front": "external",
+        "cam_wrist": "wrist"
+      },
+      "reason": "Capture driver, motor family and gripper reference are not documented sufficiently to establish a conversion."
+    },
+    {
+      "number": 9,
+      "enabled": true,
+      "cameras": {
+        "front": "wrist",
+        "side": "external"
+      },
+      "gripper_action_scale": 6,
+      "unit": "degrees",
+      "state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gripper_open_direction": "source_specific",
+      "evidence": "User approved source control-input scale6 and negative gripper direction after full-record comparison with official Seeed driver 0da1a1a5575905d77823227003ffee7672059780. No motor-limit clipping or first-six-axis sign changes applied. Capture version remains unrecorded."
+    }
+  ]
+}
