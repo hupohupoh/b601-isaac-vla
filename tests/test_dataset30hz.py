@@ -14,6 +14,24 @@ from b601_vla import dataset30hz as api
 
 
 class Dataset30HzTests(unittest.TestCase):
+    def test_arm_direction_flip_preserves_signed_motion_and_gripper(self):
+        original = np.array([[1., -2., 3., -4., 5., -6., -270.], [-1., 2., -3., 4., -5., 6., 0.]])
+        saved = original.copy()
+        mapped = api.map_arm_actions(original, [3, 4, 5])
+        np.testing.assert_array_equal(mapped[:, [0, 1, 5, 6]], original[:, [0, 1, 5, 6]])
+        np.testing.assert_array_equal(mapped[:, 2:5], -original[:, 2:5])
+        self.assertGreater(mapped[1, 2], 0)  # Must not use -abs on arm joints.
+        np.testing.assert_array_equal(original, saved)
+
+    def test_arm_mapping_rejects_gripper_axes_and_double_application(self):
+        action = np.ones((2, 7))
+        for axes in [[0], [7], [3, 3]]:
+            with self.assertRaises(ValueError):
+                api.map_arm_actions(action, axes)
+        with self.assertRaises(ValueError):
+            api.map_arm_actions(action, [1, 2, 6], already_mapped=True)
+        np.testing.assert_array_equal(api.map_arm_actions(action, []), action)
+
     def test_gripper_negative_and_times_six_only_changes_gripper(self):
         state = np.array([[1., 2., -3., 4., -5., 6., 270.], [7., 8., 9., 10., 11., 12., -180.]])
         action = state.copy()

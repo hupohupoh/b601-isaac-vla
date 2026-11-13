@@ -14,7 +14,7 @@ import pyarrow.parquet as pq
 
 PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT / "src"))
-from b601_vla.dataset30hz import ceil_div, check_frame_sequence, feature_stats, motor_radians, map_gripper
+from b601_vla.dataset30hz import ceil_div, check_frame_sequence, feature_stats, motor_radians, map_gripper, map_arm_actions
 from process_datasets_30hz import read_tables, read_json, write_json, probe
 
 
@@ -61,6 +61,9 @@ def validate(root):
     gripper_map = contract.get("gripper_mapping")
     if gripper_map:
         expected_state, expected_action = map_gripper(expected_state, expected_action, action_scale=gripper_map["action_scale"])
+    arm_map = contract.get("arm_action_mapping")
+    if arm_map:
+        expected_action = map_arm_actions(expected_action, arm_map["reversed_axes_one_based"])
     actual_state = np.stack(data["observation.state"])
     actual_action = np.stack(data.action)
     np.testing.assert_allclose(actual_state, expected_state, atol=1e-6, rtol=1e-6)
@@ -121,6 +124,7 @@ def validate(root):
         "state_max_abs_roundtrip_error_rad": float(np.max(np.abs(actual_state - expected_state))),
         "gripper_range_rad": [float(actual_action[:, -1].min()), float(actual_action[:, -1].max())],
         "lerobot_version": importlib.metadata.version("lerobot"),
+        "reversed_arm_action_axes": arm_map["reversed_axes_one_based"] if arm_map else [],
         "target_dm_mapping_verified": False}
 
 

@@ -229,7 +229,7 @@ class Viewer:
             self.pause()
             cameras = [choice.get() for choice in self.camera_choices]
             observation = self.episode.observation(label, cameras[0], self.index)
-            observation["view_variant"] = "gripper_negative_v2" if self.processed_root else "original"
+            observation["view_variant"] = self.processed_root.name if self.processed_root else "original"
             observation["views"] = [{"camera": camera, "video_file": str(path), "video_timestamp": timestamp}
                 for camera, (path, timestamp) in self.episode.video_positions(cameras, self.index).items()]
             append_observation(self.raw_root / "gripper_definitions.jsonl", observation)

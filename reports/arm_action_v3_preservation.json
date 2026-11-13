@@ -1,0 +1,70 @@
+[
+  {
+    "number": 3,
+    "frames": 43607,
+    "verified": true,
+    "reversed_axes": [],
+    "unchanged_file_hashes": 12,
+    "non_action_columns_identical": true,
+    "all_action_bits_match_expected": true,
+    "gripper_bits_identical": true,
+    "episode_action_statistics_checked": 50,
+    "non_action_statistics_identical": true
+  },
+  {
+    "number": 4,
+    "frames": 34012,
+    "verified": true,
+    "reversed_axes": [
+      3,
+      4,
+      5
+    ],
+    "unchanged_file_hashes": 23,
+    "non_action_columns_identical": true,
+    "all_action_bits_match_expected": true,
+    "gripper_bits_identical": true,
+    "episode_action_statistics_checked": 35,
+    "non_action_statistics_identical": true
+  },
+  {
+    "number": 5,
+    "frames": 42222,
+    "verified": true,
+    "reversed_axes": [],
+    "unchanged_file_hashes": 14,
+    "non_action_columns_identical": true,
+    "all_action_bits_match_expected": true,
+    "gripper_bits_identical": true,
+    "episode_action_statistics_checked": 60,
+    "non_action_statistics_identical": true
+  },
+  {
+    "number": 7,
+    "frames": 275323,
+    "verified": true,
+    "reversed_axes": [],
+    "unchanged_file_hashes": 49,
+    "non_action_columns_identical": true,
+    "all_action_bits_match_expected": true,
+    "gripper_bits_identical": true,
+    "episode_action_statistics_checked": 100,
+    "non_action_statistics_identical": true
+  },
+  {
+    "number": 9,
+    "frames": 169289,
+    "verified": true,
+    "reversed_axes": [
+      1,
+      2,
+      6
+    ],
+    "unchanged_file_hashes": 31,
+    "non_action_columns_identical": true,
+    "all_action_bits_match_expected": true,
+    "gripper_bits_identical": true,
+    "episode_action_statistics_checked": 125,
+    "non_action_statistics_identical": true
+  }
+]

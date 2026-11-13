@@ -62,6 +62,20 @@ def map_gripper(states, actions, *, action_scale=1, already_mapped=False):
     return states, actions
 
 
+def map_arm_actions(actions, reverse_axes, *, already_mapped=False):
+    """Reverse explicitly approved one-based motor action axes, preserving state."""
+    if already_mapped:
+        raise ValueError("Refusing to apply the arm action mapping twice")
+    axes = list(reverse_axes)
+    if any(type(axis) is not int or not 1 <= axis <= 6 for axis in axes) or len(set(axes)) != len(axes):
+        raise ValueError("Expected distinct one-based arm axes from 1 through 6")
+    result = np.array(actions, dtype=np.float64, copy=True)
+    if result.ndim != 2 or result.shape[1] != 7 or not np.isfinite(result).all():
+        raise ValueError("Expected finite N-by-7 actions")
+    result[:, [axis - 1 for axis in axes]] *= -1
+    return result
+
+
 def check_frame_sequence(indices: np.ndarray) -> None:
     if not np.array_equal(indices, np.arange(len(indices))):
         raise ValueError("Missing, duplicate or nonzero-start episode frame indices")

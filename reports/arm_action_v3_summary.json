@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "processed_sources": [
+    3,
+    4,
+    5,
+    7,
+    9
+  ],
+  "skipped_sources": [
+    1,
+    6,
+    8
+  ],
+  "episodes": 370,
+  "frames": 564453,
+  "videos": 75,
+  "loader_boundary_reads": 740,
+  "cpu_tests_passed": 72,
+  "reversed_action_axes": {
+    "4": [
+      3,
+      4,
+      5
+    ],
+    "9": [
+      1,
+      2,
+      6
+    ]
+  },
+  "v2_preservation_verified": true,
+  "gui_dual_video_checks_passed": true,
+  "target_dm_mapping_verified": false,
+  "review": "No blocking issues in independent read-only review."
+}
