@@ -1,0 +1,26 @@
+{
+  "episodes": 631,
+  "frames": 749606,
+  "tasks": 27,
+  "sources": 8,
+  "videos": 96,
+  "train_episodes": 554,
+  "val_episodes": 77,
+  "all_task_text_original": true,
+  "fps": 30,
+  "motor_angle_unit": "radians",
+  "source_then_task_equal_weights": true,
+  "official_zero": "user-accepted assumption, not measured",
+  "units_168": "degrees operational assumption",
+  "known_source6_event": {
+    "original_episode": 34,
+    "frames": [
+      106,
+      107
+    ],
+    "joint": "gripper state",
+    "difference_deg": -197.3682022095,
+    "action_deg": -270,
+    "handling": "retained native30Hz without smoothing or unwrap"
+  }
+}

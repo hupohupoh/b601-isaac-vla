@@ -1,5 +1,7 @@
 # B601-DM Isaac VLA
 
+公开B601数据最终版v1已生成：8个来源、27条原作者任务、631段示范、749,606帧，统一30Hz及双相机。任务从1编号，按来源等权、来源内任务等权；训练尚未启动。数据说明见 [`docs/dataset-release-v1.md`](docs/dataset-release-v1.md)，本机传输包为 `D:\B601_full_datasets_20261113\transfer\b601_dataset_v1.tar`。便携读取与采样工具在 `portable_release_assets/training/`，校验结果在 `reports/dataset_release_v1_*.json`。
+
 状态：A800上的SmolVLA与GR00T N1.7基础前向已验证，DM资产静态检查已完成；本机Isaac相机未通过，等待租卡后继续。当前没有B601物理抓放、适配后策略或训练结果。
 
 - 本地：Windows，现有Isaac Sim/Lab；先测试RTX3050 Laptop 4GB。

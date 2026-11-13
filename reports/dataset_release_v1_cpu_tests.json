@@ -1,0 +1,6 @@
+{
+  "tests": 92,
+  "passed": true,
+  "gpu_used": false,
+  "portable_reader_passed": true
+}

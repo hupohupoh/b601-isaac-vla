@@ -14,6 +14,14 @@ from b601_vla import dataset30hz as api
 
 
 class Dataset30HzTests(unittest.TestCase):
+    def test_native_jump_permission_cannot_enable_interpolation_over_jump(self):
+        values = np.array([[0., 0.], [0., -4.]])
+        with self.assertRaises(ValueError):
+            api.check_measured_angle_jumps(values, 30)
+        with self.assertRaises(ValueError):
+            api.check_measured_angle_jumps(values, 25, allow_native_jumps=True)
+        api.check_measured_angle_jumps(values, 30, allow_native_jumps=True)
+
     def test_arm_direction_flip_preserves_signed_motion_and_gripper(self):
         original = np.array([[1., -2., 3., -4., 5., -6., -270.], [-1., 2., -3., 4., -5., 6., 0.]])
         saved = original.copy()

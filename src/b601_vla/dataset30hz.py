@@ -81,6 +81,13 @@ def check_frame_sequence(indices: np.ndarray) -> None:
         raise ValueError("Missing, duplicate or nonzero-start episode frame indices")
 
 
+def check_measured_angle_jumps(states, source_fps, *, allow_native_jumps=False):
+    """Never interpolate unexplained jumps; optionally retain native 30Hz records."""
+    if np.max(np.abs(np.diff(states, axis=0)), initial=0) > math.pi:
+        if not (source_fps == 30 and allow_native_jumps):
+            raise ValueError("Unexplained measured-angle jump > pi; no auto-unwrapping")
+
+
 def rename_camera_keys(row: dict, cameras: dict[str, str]) -> dict:
     result = {}
     for key, value in row.items():

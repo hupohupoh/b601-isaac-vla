@@ -20,7 +20,7 @@ PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT / "src"))
 from b601_vla.dataset30hz import (ceil_div, check_frame_sequence, feature_stats,
     grid_positions, motor_radians, previous_indices, rename_camera_keys,
-    sample_values, video_filter)
+    sample_values, video_filter, check_measured_angle_jumps)
 
 SCALARS = ["timestamp", "frame_index", "episode_index", "index", "task_index"]
 JOINTS = [f"joint_{i}.pos" for i in range(1, 7)] + ["gripper.pos"]
@@ -145,6 +145,9 @@ def convert(root, output, descriptor, profile):
     if len(raw) != info["total_frames"] or len(original_eps) != info["total_episodes"]:
         raise ValueError("Source totals differ from metadata")
     fps = info["fps"]
+    allow_video_gaps = profile.get("allow_video_gaps", False)
+    if allow_video_gaps and fps not in (15, 30):
+        raise ValueError("Video gap preservation requires an integer 30Hz resampling ratio")
     if fps not in [15, 25, 30]:
         raise ValueError("Unsupported source FPS")
     keep = ["action", "observation.state"] + SCALARS
@@ -176,8 +179,8 @@ def convert(root, output, descriptor, profile):
         alpha = np.clip(positions - previous, 0, 1)
         states = motor_radians(np.stack(group["observation.state"])[:, profile["state_indices"]], profile["unit"])
         actions = motor_radians(np.stack(group.action), profile["unit"])
-        if np.max(np.abs(np.diff(states, axis=0)), initial=0) > math.pi:
-            raise ValueError(f"Episode {ep} has unexplained measured-angle jump > pi; no auto-unwrapping")
+        check_measured_angle_jumps(states, fps,
+            allow_native_jumps=profile.get("allow_measured_jump_without_resampling", False))
         count = len(positions)
         offset = len(output_columns["index"])
         cols = {"action": sample_values(actions, positions, linear=False).astype(np.float32),
@@ -204,6 +207,8 @@ def convert(root, output, descriptor, profile):
             if to_frame - from_frame != n:
                 raise ValueError(f"Video/data source lengths differ: {ep} {oldcam}")
             global_start = start - from_frame
+            if allow_video_gaps:
+                global_start = 0
             global_file_first = ceil_div(global_start * 30, fps)
             key = f"videos/{camera}/chunk-{chunk:03d}/file-{file:03d}.mp4"
             video = media.setdefault(key, {"camera": camera, "chunk": chunk, "file": file,
@@ -213,8 +218,8 @@ def convert(root, output, descriptor, profile):
                 raise ValueError("Source video shard has inconsistent global frame origin")
             video["source_frames"] = max(video["source_frames"], to_frame)
             row.update({f"videos/{camera}/chunk_index": chunk, f"videos/{camera}/file_index": file,
-                f"videos/{camera}/from_timestamp": (first_grid - global_file_first) / 30,
-                f"videos/{camera}/to_timestamp": (first_grid - global_file_first + count) / 30})
+                f"videos/{camera}/from_timestamp": (ceil_div(from_frame * 30, fps) if allow_video_gaps else first_grid - global_file_first) / 30,
+                f"videos/{camera}/to_timestamp": ((ceil_div(from_frame * 30, fps) if allow_video_gaps else first_grid - global_file_first) + count) / 30})
             if fps == 30:
                 for k, value in oldrow.items():
                     if k.startswith(f"stats/{oldcam}/"):
@@ -230,8 +235,11 @@ def convert(root, output, descriptor, profile):
         dest = output / key
         dest.parent.mkdir(parents=True, exist_ok=True)
         srcprobe = probe(video["source_path"])
-        if int(srcprobe["nb_frames"]) != video["source_frames"]:
+        actual_source_frames = int(srcprobe["nb_frames"])
+        if (actual_source_frames < video["source_frames"] if allow_video_gaps
+                else actual_source_frames != video["source_frames"]):
             raise ValueError(f"Source shard frame count does not match episodes: {key}")
+        video["source_frames"] = actual_source_frames
         first = ceil_div(video["source_global_start"] * 30, fps)
         expected = ceil_div((video["source_global_start"] + video["source_frames"]) * 30, fps) - first
         if fps == 30:

@@ -1,0 +1,7 @@
+{
+  "archive": "b601_dataset_v1.tar",
+  "bytes": 10940784640,
+  "sha256": "49e21b90c8e7521fd8b72be777491c584d12b532bbe4006416bac7fc1db18a19",
+  "files_verified_inside_archive": 172,
+  "format": "PAX tar; videos/parquet already compressed; no Windows environment or raw duplicates"
+}

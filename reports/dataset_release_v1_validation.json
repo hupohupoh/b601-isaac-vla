@@ -1,0 +1,73 @@
+{
+  "validated": true,
+  "numeric_frames": 749606,
+  "episodes": 631,
+  "tasks": 27,
+  "sources": 8,
+  "videos": 96,
+  "official_boundary_reads": 1262,
+  "action_chunk_shape": [
+    50,
+    7
+  ],
+  "all_raw_files_match_pinned_manifest": 250,
+  "train_only_numeric_stats_verified": true,
+  "source_results": [
+    {
+      "source_id": 1,
+      "original_dataset_number": 1,
+      "frames": 66740,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    },
+    {
+      "source_id": 2,
+      "original_dataset_number": 3,
+      "frames": 43607,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    },
+    {
+      "source_id": 3,
+      "original_dataset_number": 4,
+      "frames": 34012,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    },
+    {
+      "source_id": 4,
+      "original_dataset_number": 5,
+      "frames": 42222,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    },
+    {
+      "source_id": 5,
+      "original_dataset_number": 6,
+      "frames": 60265,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    },
+    {
+      "source_id": 6,
+      "original_dataset_number": 7,
+      "frames": 275323,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    },
+    {
+      "source_id": 7,
+      "original_dataset_number": 8,
+      "frames": 58148,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    },
+    {
+      "source_id": 8,
+      "original_dataset_number": 9,
+      "frames": 169289,
+      "all_numeric_rows_reconstructed": true,
+      "all_original_task_text_retained": true
+    }
+  ]
+}

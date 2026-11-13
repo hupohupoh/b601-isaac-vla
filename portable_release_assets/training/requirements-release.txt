@@ -1,0 +1,5 @@
+# Tested data/reader stack. Install an appropriate torch build separately for
+# the server; this file deliberately does not select any CUDA wheel/index.
+lerobot[dataset]==0.7.0
+av==15.1.0
+pyarrow==26.0.1

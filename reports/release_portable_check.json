@@ -1,0 +1,222 @@
+{
+  "status": "passed",
+  "started_utc": "2026-11-13T15:34:34.057363+00:00",
+  "release_root": "D:\\B601_full_datasets_20261113\\final\\b601_dataset_v1",
+  "hf_home": "D:\\B601_full_datasets_20261113\\processing_cache\\huggingface",
+  "hf_datasets_cache": "D:\\B601_full_datasets_20261113\\processing_cache\\datasets",
+  "cpu_threads": 2,
+  "cuda_visible_devices": "",
+  "gpu_used": false,
+  "training_started": false,
+  "dataset_files_modified": false,
+  "helper_sha256": "39b05a5ae9251b55c30d51bb66ba5c86b0ccfee04c103fe9909f3f04fc18ea81",
+  "cli_check": {
+    "status": "passed",
+    "total_episodes": 631,
+    "total_frames": 749606,
+    "task_count": 27,
+    "source_count": 8,
+    "train_episodes": 554,
+    "val_episodes": 77,
+    "train_frames": 670341,
+    "val_frames": 79265,
+    "source_probability_mass": {
+      "1": 0.125,
+      "2": 0.125,
+      "3": 0.125,
+      "4": 0.12500000000000003,
+      "5": 0.125,
+      "6": 0.125,
+      "7": 0.125,
+      "8": 0.125
+    },
+    "task_probability_mass": {
+      "1": 0.125,
+      "2": 0.125,
+      "3": 0.125,
+      "4": 0.00625,
+      "5": 0.00625,
+      "6": 0.00625,
+      "7": 0.00625,
+      "8": 0.00625,
+      "9": 0.00625,
+      "10": 0.00625,
+      "11": 0.00625,
+      "12": 0.00625,
+      "13": 0.00625,
+      "14": 0.00625,
+      "15": 0.00625,
+      "16": 0.00625,
+      "17": 0.00625,
+      "18": 0.00625,
+      "19": 0.00625,
+      "20": 0.00625,
+      "21": 0.00625,
+      "22": 0.00625,
+      "23": 0.00625,
+      "24": 0.125,
+      "25": 0.125,
+      "26": 0.125,
+      "27": 0.125
+    },
+    "reader_samples": 8,
+    "training_started": false,
+    "gpu_used": false
+  },
+  "cli_check_elapsed_s": 7.859,
+  "train_reader": {
+    "frames": 670341,
+    "episodes": 554,
+    "validation_episodes_present": 0,
+    "load_elapsed_s": 5.437,
+    "stats_arrays_numpy": true
+  },
+  "batch": {
+    "batch_size": 2,
+    "num_workers": 0,
+    "keys": [
+      "action",
+      "action_is_pad",
+      "observation.images.external",
+      "observation.images.wrist",
+      "observation.state",
+      "task"
+    ],
+    "shapes": {
+      "observation.state": [
+        2,
+        7
+      ],
+      "action": [
+        2,
+        50,
+        7
+      ],
+      "observation.images.external": [
+        2,
+        3,
+        480,
+        640
+      ],
+      "observation.images.wrist": [
+        2,
+        3,
+        480,
+        640
+      ],
+      "action_is_pad": [
+        2,
+        50
+      ]
+    },
+    "task_text_matches": true,
+    "auxiliary_metadata_excluded": true,
+    "cpu_tensors_only": true,
+    "elapsed_s": 1.016,
+    "selected_rows": [
+      {
+        "dataset_index": 28078,
+        "episode_index": 61,
+        "task_index": 0,
+        "task_id": 1,
+        "source_id": 1,
+        "task_matches_config": true
+      },
+      {
+        "dataset_index": 30375,
+        "episode_index": 64,
+        "task_index": 0,
+        "task_id": 1,
+        "source_id": 1,
+        "task_matches_config": true
+      }
+    ]
+  },
+  "official_reader_rows_audited": [
+    {
+      "dataset_index": 0,
+      "episode_index": 0,
+      "task_index": 0,
+      "task_id": 1,
+      "source_id": 1,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 95762,
+      "episode_index": 144,
+      "task_index": 1,
+      "task_id": 2,
+      "source_id": 2,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 191525,
+      "episode_index": 310,
+      "task_index": 23,
+      "task_id": 24,
+      "source_id": 5,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 287288,
+      "episode_index": 370,
+      "task_index": 24,
+      "task_id": 25,
+      "source_id": 6,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 383051,
+      "episode_index": 411,
+      "task_index": 24,
+      "task_id": 25,
+      "source_id": 6,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 478814,
+      "episode_index": 469,
+      "task_index": 25,
+      "task_id": 26,
+      "source_id": 7,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 574577,
+      "episode_index": 554,
+      "task_index": 26,
+      "task_id": 27,
+      "source_id": 8,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 670340,
+      "episode_index": 630,
+      "task_index": 26,
+      "task_id": 27,
+      "source_id": 8,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 28078,
+      "episode_index": 61,
+      "task_index": 0,
+      "task_id": 1,
+      "source_id": 1,
+      "task_matches_config": true
+    },
+    {
+      "dataset_index": 30375,
+      "episode_index": 64,
+      "task_index": 0,
+      "task_id": 1,
+      "source_id": 1,
+      "task_matches_config": true
+    }
+  ],
+  "actual_container_codecs_seen": [
+    "h264",
+    "libdav1d"
+  ],
+  "finished_utc": "2026-11-13T15:35:18.881551+00:00"
+}

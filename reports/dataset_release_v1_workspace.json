@@ -1,0 +1,248 @@
+{
+  "moves": [
+    {
+      "from": "D:\\B601_full_datasets_20261113\\01_Harshmuriki__rebot_pick_place_wrist_v3",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\01_Harshmuriki__rebot_pick_place_wrist_v3"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\03_bowenszhu__rebot-b601-t1-pick-place",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\03_bowenszhu__rebot-b601-t1-pick-place"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\04_adrfm__sort_b601_simple_filtered",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\04_adrfm__sort_b601_simple_filtered"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\05_Wangzhaowu__rebot_b601_rs_single_arm_block_stacking",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\05_Wangzhaowu__rebot_b601_rs_single_arm_block_stacking"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\06_youjiang97__organize_test_tube_0",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\06_youjiang97__organize_test_tube_0"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\07_ehalicki__b601_towel_fold",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\07_ehalicki__b601_towel_fold"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\08_chenproject35__pick-and-place-b601-60ep-yaw0-v2",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\08_chenproject35__pick-and-place-b601-60ep-yaw0-v2"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\09_userresu2026__b601-dm-icehockey-v1",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\09_userresu2026__b601-dm-icehockey-v1"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\download_manifest.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\download_manifest.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\processed_30hz_motor_angles_v1",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\processed_30hz_motor_angles_v1"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\processed_30hz_gripper_negative_v2",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\processed_30hz_gripper_negative_v2"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\processed_30hz_action_directions_v3",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\processed_30hz_action_directions_v3"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\gripper_upper_zero_sources_168",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\gripper_upper_zero_sources_168"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\task_label_review",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\task_labels"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\gripper_command_research",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\source_research"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\_tools",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\runtime_support\\_tools"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\processing_cache",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\runtime_support\\processing_cache"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\.release_work",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\build_work"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\processing_debug",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\processing_debug"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\dataset_audit.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\dataset_audit.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\download_datasets.py",
+      "to": "D:\\B601_full_datasets_20261113\\tools\\legacy\\download_datasets.py"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\download_status.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\download_status.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\gripper_definitions.jsonl",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\gripper_definitions.jsonl"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\gripper_gui_checks.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\gripper_gui_checks.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\gripper_gui_preview.png",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\gripper_gui_preview.png"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\gripper_source_review.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\gripper_source_review.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\joint_ranges.csv",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\joint_ranges.csv"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\metadata_git_hash_check.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\metadata_git_hash_check.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\README.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\earlier_plans\\README.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\release_build_final.log",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\release_build_final.log"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\release_build_sources.log",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\release_build_sources.log"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\release_letterbox_cache.log",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\release_letterbox_cache.log"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\release_regression_final.log",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\release_regression_final.log"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\release_regression_tests.log",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\release_regression_tests.log"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\release_validation.log",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\release_validation.log"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\verification_summary.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\verification_summary.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\video_probe.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\video_probe.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\video_probe_partial.json",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\checks\\video_probe_partial.json"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\数据处理预案.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\earlier_plans\\数据处理预案.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\数据处理预案_初稿留档.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\earlier_plans\\数据处理预案_初稿留档.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\查看v2夹爪.cmd",
+      "to": "D:\\B601_full_datasets_20261113\\tools\\legacy\\查看v2夹爪.cmd"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\查看修正后夹爪.cmd",
+      "to": "D:\\B601_full_datasets_20261113\\tools\\legacy\\查看修正后夹爪.cmd"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\查看原始夹爪.cmd",
+      "to": "D:\\B601_full_datasets_20261113\\tools\\legacy\\查看原始夹爪.cmd"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\查看夹爪.cmd",
+      "to": "D:\\B601_full_datasets_20261113\\tools\\legacy\\查看夹爪.cmd"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\gripper_upper_zero_sources_168\\处理说明.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\intermediate_versions\\gripper_upper_zero_sources_168\\处理说明.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\processed_30hz_action_directions_v3\\处理结果.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\intermediate_versions\\processed_30hz_action_directions_v3\\处理结果.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\processed_30hz_gripper_negative_v2\\处理结果.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\intermediate_versions\\processed_30hz_gripper_negative_v2\\处理结果.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\processed_30hz_motor_angles_v1\\处理结果.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\intermediate_versions\\processed_30hz_motor_angles_v1\\处理结果.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\intermediate_versions\\gripper_upper_zero_sources_168\\08_chenproject35__pick-and-place-b601-60ep-yaw0-v2\\README.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\intermediate_versions\\gripper_upper_zero_sources_168\\08_chenproject35__pick-and-place-b601-60ep-yaw0-v2\\README.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\source_research\\README.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\source_research\\README.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\source_research\\关节方向调查.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\source_research\\关节方向调查.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\source_research\\调查结论.md",
+      "to": "D:\\B601_full_datasets_20261113\\documents\\processing_history\\source_research\\调查结论.md"
+    },
+    {
+      "from": "D:\\B601_full_datasets_20261113\\archive\\checks\\gripper_definitions.jsonl",
+      "to": "D:\\B601_full_datasets_20261113\\archive\\raw_datasets\\gripper_definitions.jsonl"
+    }
+  ],
+  "removed_disposable_or_verified_cache_paths": [
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-000.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-001.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-002.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-003.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-004.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-005.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-006.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-007.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-008.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left\\000-009.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-000.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-001.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-002.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-003.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-004.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-005.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-006.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-007.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-008.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist\\000-009.mp4",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.external_left",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7\\observation.images.wrist",
+    "D:\\B601_full_datasets_20261113\\.release_work\\letterbox_source7",
+    "D:\\B601_full_datasets_20261113\\gripper_gui.log",
+    "D:\\B601_full_datasets_20261113\\archive\\build_work\\sources_168_30hz\\01_Harshmuriki__rebot_pick_place_wrist_v3.incomplete\\processing",
+    "D:\\B601_full_datasets_20261113\\archive\\build_work\\sources_168_30hz\\01_Harshmuriki__rebot_pick_place_wrist_v3.incomplete",
+    "D:\\B601_full_datasets_20261113\\archive\\build_work\\sources_168_30hz"
+  ],
+  "redundant_cache_bytes_removed": 2321019640,
+  "original_raw_bytes_unchanged": true,
+  "historical_absolute_paths": "Some old reports retain capture-time paths. Runtime release paths are portable and relative."
+}
