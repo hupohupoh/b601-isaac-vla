@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "target_fps": 30,
+  "angle_unit": "radians",
+  "coordinate_policy": "preserve source zero, sign, motor gearing and joint order; never claim a DM calibration",
+  "gripper_policy": "motor angle, not normalized width; do not wrap or clip",
+  "profiles": [
+    {"number": 3, "enabled": true, "unit": "radians", "state_indices": [0,1,2,3,4,5,6], "cameras": {"scene": "external", "wrist": "wrist"}, "camera_roles": {"external": "third_person", "wrist": "wrist_mounted"}, "gripper_open_direction": "increasing", "evidence": "Dataset README explicitly specifies radians, raw-reference profile 08, post-limit action targets and J7 increasing as gripper opens. Reference is retained, not mapped to DM."},
+    {"number": 5, "enabled": true, "unit": "degrees", "state_indices": [0,1,2,3,4,5,6], "cameras": {"main": "external", "wrist": "wrist"}, "camera_roles": {"external": "third_person", "wrist": "wrist_mounted"}, "gripper_open_direction": "increasing", "gripper_closed_source_angle": 0.0, "gripper_open_source_angle": 310.12, "evidence": "README and all per-episode recording configs: degrees, effective absolute position targets, gripper_closed_deg=0 and gripper_open_deg=310.12. Preserve original right-arm coordinates."},
+    {"number": 7, "enabled": true, "unit": "degrees", "state_indices": [0,1,2,3,4,5,6], "cameras": {"zed_left": "external_left", "zed_right": "external_right", "wrist_cam": "wrist"}, "camera_roles": {"external_left": "third_person_stereo_left", "external_right": "third_person_stereo_right", "wrist": "wrist_mounted"}, "gripper_open_direction": "decreasing", "gripper_closed_source_angle": 0.0, "gripper_open_source_angle": -270.0, "evidence": "Nested robot_config identifies Damiao, force_pos and [-270,0] motor limits. Compatible historical official driver explicitly uses degrees and closed calibration zero. Historical source reference 0da98afd639dc3e4977f10591ee940ab833e1361 is supporting evidence, not a recorded capture SHA. Recorded actions already contain the leader -6 mapping; do not apply it again. Full audit: gripper_source_review.json."},
+    {"number": 1, "enabled": false, "cameras": {"overhead_image": "wrist", "wrist_image": "external"}, "reason": "No capture config or explicit motor-angle definition; [-270,0] values alone do not establish a calibration. Camera alias candidates only, pending wider visual review."},
+    {"number": 4, "enabled": false, "cameras": {"side": "external", "wrist": "wrist"}, "reason": "Unconfirmed gripper/action mapping: action about 0..46.4 versus measured about -0.15..256.63, plus action/state J3/J4/J5 sign differences. No automatic sign or gearing correction."},
+    {"number": 6, "enabled": false, "cameras": {"front": "wrist", "side": "external"}, "reason": "No capture config or explicit motor-angle definition; preserve raw data and skip numeric conversion. Camera alias candidates only."},
+    {"number": 8, "enabled": false, "cameras": {"cam_front": "external", "cam_wrist": "wrist"}, "reason": "Capture driver, motor family and gripper reference are not documented sufficiently to establish a conversion."},
+    {"number": 9, "enabled": false, "cameras": {"front": "wrist", "side": "external"}, "reason": "Unconfirmed action/state coordinates and gearing; measured gripper is negative while action is about 0..45. Do not infer a -6 transform from correlation."}
+  ]
+}
