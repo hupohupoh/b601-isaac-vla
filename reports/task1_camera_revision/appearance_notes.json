@@ -1,0 +1,16 @@
+{
+  "texture_source": "source1 episode0 external frame0 and wrist frame140; local crops, no generated labels",
+  "box_dimensions_m": [
+    0.12,
+    0.045,
+    0.07
+  ],
+  "box_yaw_degrees": 15,
+  "box_center": [
+    0.4095460879146855,
+    0.04297930342401278,
+    0.07000000000000006
+  ],
+  "plate_diameter_m": 0.3,
+  "status": "image-based estimates for REVIEW ONLY; not measured; dynamics and grasp criteria must be revised before evaluation"
+}

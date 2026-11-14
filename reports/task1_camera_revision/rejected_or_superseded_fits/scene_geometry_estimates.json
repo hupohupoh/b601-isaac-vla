@@ -1,0 +1,41 @@
+{
+  "box_bottom_pixel": [
+    350,
+    230
+  ],
+  "box_initial_xy": [
+    0.4617492472484415,
+    0.0633776044926472
+  ],
+  "plate_center_pixel": [
+    391,
+    300
+  ],
+  "plate_xy": [
+    0.5994642063709991,
+    0.20130376247496234
+  ],
+  "tape_world_corners": [
+    [
+      0.30007383889613237,
+      -0.24318904632524516,
+      0.03600000000000003
+    ],
+    [
+      0.14907740584108448,
+      0.5645981743736923,
+      0.03600000000000003
+    ],
+    [
+      0.7393714422884973,
+      -0.23550935587122623,
+      0.03600000000000003
+    ],
+    [
+      0.6539213040319615,
+      0.6606782292619237,
+      0.03600000000000003
+    ]
+  ],
+  "note": "Camera fit from manual robot landmarks; object/table geometry inverse projected assuming original table height. No metric calibration or dynamics validation."
+}

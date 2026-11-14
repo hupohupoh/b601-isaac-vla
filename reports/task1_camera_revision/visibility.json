@@ -1,0 +1,100 @@
+[
+  {
+    "frame": 0,
+    "camera": "previous_camera",
+    "visible_box_pixels": 3805,
+    "unoccluded_box_pixels": 3805,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 0,
+    "camera": "candidate_camera",
+    "visible_box_pixels": 1344,
+    "unoccluded_box_pixels": 1344,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 50,
+    "camera": "previous_camera",
+    "visible_box_pixels": 3805,
+    "unoccluded_box_pixels": 3805,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 50,
+    "camera": "candidate_camera",
+    "visible_box_pixels": 1344,
+    "unoccluded_box_pixels": 1344,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 100,
+    "camera": "previous_camera",
+    "visible_box_pixels": 3805,
+    "unoccluded_box_pixels": 3805,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 100,
+    "camera": "candidate_camera",
+    "visible_box_pixels": 1344,
+    "unoccluded_box_pixels": 1344,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 120,
+    "camera": "previous_camera",
+    "visible_box_pixels": 3046,
+    "unoccluded_box_pixels": 3805,
+    "visible_fraction": 0.8005256241787122
+  },
+  {
+    "frame": 120,
+    "camera": "candidate_camera",
+    "visible_box_pixels": 1344,
+    "unoccluded_box_pixels": 1344,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 140,
+    "camera": "previous_camera",
+    "visible_box_pixels": 1170,
+    "unoccluded_box_pixels": 3805,
+    "visible_fraction": 0.30749014454664914
+  },
+  {
+    "frame": 140,
+    "camera": "candidate_camera",
+    "visible_box_pixels": 1344,
+    "unoccluded_box_pixels": 1344,
+    "visible_fraction": 1.0
+  },
+  {
+    "frame": 160,
+    "camera": "previous_camera",
+    "visible_box_pixels": 2419,
+    "unoccluded_box_pixels": 3805,
+    "visible_fraction": 0.635742444152431
+  },
+  {
+    "frame": 160,
+    "camera": "candidate_camera",
+    "visible_box_pixels": 1124,
+    "unoccluded_box_pixels": 1344,
+    "visible_fraction": 0.8363095238095238
+  },
+  {
+    "frame": 170,
+    "camera": "previous_camera",
+    "visible_box_pixels": 2606,
+    "unoccluded_box_pixels": 3805,
+    "visible_fraction": 0.6848883048620237
+  },
+  {
+    "frame": 170,
+    "camera": "candidate_camera",
+    "visible_box_pixels": 1045,
+    "unoccluded_box_pixels": 1344,
+    "visible_fraction": 0.7775297619047619
+  }
+]

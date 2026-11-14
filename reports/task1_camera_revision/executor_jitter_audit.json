@@ -1,0 +1,41 @@
+[
+  {
+    "model": "base",
+    "seed": 0,
+    "protocol": "dataset_v2",
+    "configured_velocity_limit": null,
+    "configured_acceleration_limit": null,
+    "maximum_target_change_deg_per_frame": 55.66342577315181,
+    "maximum_chunk_boundary_change_deg": 55.66342577315181,
+    "maximum_inside_chunk_change_deg": 30.752943813455335,
+    "maximum_observed_change_deg_per_frame": 28.50110216108842,
+    "maximum_observed_frame_average_speed_deg_s": 855.0330648326526,
+    "maximum_tracking_error_deg": 36.0956923705048
+  },
+  {
+    "model": "004000",
+    "seed": 0,
+    "protocol": "dataset_v2",
+    "configured_velocity_limit": null,
+    "configured_acceleration_limit": null,
+    "maximum_target_change_deg_per_frame": 17.582061225582553,
+    "maximum_chunk_boundary_change_deg": 17.582061225582553,
+    "maximum_inside_chunk_change_deg": 14.561362253820224,
+    "maximum_observed_change_deg_per_frame": 10.568744438638005,
+    "maximum_observed_frame_average_speed_deg_s": 317.06233315914017,
+    "maximum_tracking_error_deg": 7.393612083216662
+  },
+  {
+    "model": "005000",
+    "seed": 0,
+    "protocol": "dataset_v2",
+    "configured_velocity_limit": null,
+    "configured_acceleration_limit": null,
+    "maximum_target_change_deg_per_frame": 18.97412891051202,
+    "maximum_chunk_boundary_change_deg": 18.97412891051202,
+    "maximum_inside_chunk_change_deg": 15.602190875776373,
+    "maximum_observed_change_deg_per_frame": 10.904325292939072,
+    "maximum_observed_frame_average_speed_deg_s": 327.1297587881722,
+    "maximum_tracking_error_deg": 7.216125682560175
+  }
+]
