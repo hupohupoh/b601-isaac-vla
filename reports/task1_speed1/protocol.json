@@ -1,0 +1,12 @@
+{
+  "reference_limit": 1,
+  "reference_velocity_rad_s": 1,
+  "reference_acceleration_rad_s2": 1,
+  "finger_limits_unchanged": true,
+  "seed": 0,
+  "steps": 900,
+  "execution_horizon": 50,
+  "device": "cpu",
+  "threads": 8,
+  "note": "Same final scene and torque/PD; only arm reference velocity and acceleration changed."
+}

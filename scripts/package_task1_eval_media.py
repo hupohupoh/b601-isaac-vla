@@ -35,6 +35,8 @@ def main():
     parser.add_argument('--root', type=Path, required=True)
     args = parser.parse_args()
     models = ['base', '004000', '005000']
+    protocol_path=args.root/'protocol.json'
+    limit=json.loads(protocol_path.read_text()).get('reference_limit',.2) if protocol_path.exists() else .2
     rows = {name: json.loads((args.root / f'{name}_seed0/trajectory.json').read_text()) for name in models}
     lengths = {len(value) for value in rows.values()}
     if len(lengths) != 1:
@@ -72,7 +74,7 @@ def main():
                 angles = np.degrees(row[key][:6])
                 label(image, f'{title:10s} ' + ' '.join(f'{v:8.1f}' for v in angles), 14, y, .65, color)
             label(image, f'Gripper goal / actual (motor rad): {row["action"][6]:.3f} / {row["state"][6]:.3f}', 14, 668, .65)
-            label(image, 'Reference v <= 0.2 rad/s | a <= 0.2 rad/s^2 | total torque caps 18/7 Nm', 14, 701, .65)
+            label(image, f'Reference v <= {limit:g} rad/s | a <= {limit:g} rad/s^2 | total torque caps 18/7 Nm', 14, 701, .65)
             feedback.write(image)
     finally:
         comparison.close()

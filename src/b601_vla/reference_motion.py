@@ -1,4 +1,5 @@
 """Ruckig reference generator; this is not an actuator or feedback simulator."""
+import os
 import numpy as np
 from ruckig import Ruckig,InputParameter,OutputParameter,Result
 
@@ -9,8 +10,10 @@ class ReferenceMotion:
         self.input.current_velocity=[0.]*7;self.input.current_acceleration=[0.]*7
         self.input.target_position=list(initial)
         self.input.target_velocity=[0.]*7;self.input.target_acceleration=[0.]*7
-        self.input.max_velocity=[.2]*6+[.016]
-        self.input.max_acceleration=[.2]*6+[.1]
+        self.arm_limit=float(os.environ.get("B601_REFERENCE_LIMIT", ".2"))
+        if not 0 < self.arm_limit <= 1:raise ValueError("Reference limit must be in (0,1]")
+        self.input.max_velocity=[self.arm_limit]*6+[.016]
+        self.input.max_acceleration=[self.arm_limit]*6+[.1]
         self.input.max_jerk=[float('inf')]*7
 
     def set_target(self,position):self.input.target_position=list(position)

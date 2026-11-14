@@ -2,7 +2,7 @@
 
 Only audits completed trajectories; no model calls, no scene changes, no IK.
 """
-import argparse,json,sys
+import argparse,json,sys,os
 from pathlib import Path
 import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
@@ -14,6 +14,7 @@ def audit(directory):
     protocol_path=directory.parent/'protocol.json'
     protocol=json.loads(protocol_path.read_text()) if protocol_path.exists() else {}
     scene=result.get('scene_path',protocol.get('scene_path'))
+    os.environ['B601_REFERENCE_LIMIT']=str(protocol.get('reference_limit',.2))
     e=B601MuJoCoEnv(scene=scene,render=False,jitter=result['jitter_m'],max_steps=result['steps'],
         camera_profile=result.get('camera_profile','full'),actuation_profile=result.get('actuation_profile','legacy'));e.reset(seed=result['seed'])
     duration=0.;longest=0.;deepest=(0.,None)
