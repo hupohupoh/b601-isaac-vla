@@ -1,0 +1,158 @@
+[
+  {
+    "cached_model": "004000",
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.0,
+    "grasped": false,
+    "sustained_grasp_s": 0.0,
+    "stable_release_s": 0.0,
+    "steps": 1350,
+    "sim_time": 45.00000000000903,
+    "box_position": [
+      0.4095460879146855,
+      0.04297930342401278,
+      0.06948460634436116
+    ],
+    "plate_distance_m": 0.24725599295418937,
+    "actuation_profile": "seeed_official",
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_seeed_actuators_final.xml",
+    "reference_position": [
+      0.1925822159636051,
+      -1.3772023288230875,
+      -0.8984733539131925,
+      -0.015634807277029407,
+      0.061751895845540195,
+      -0.19634692350172533,
+      0.019333701734896666
+    ],
+    "reference_velocity": [
+      0.13757234806500462,
+      -0.0008660647759198732,
+      -0.044670397885783544,
+      0.007307658608684639,
+      0.005740882352693641,
+      -0.06411221783371886,
+      -0.006174473983481841
+    ],
+    "reference_acceleration": [
+      0.2,
+      0.2,
+      -0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.0
+    ],
+    "actual_joint_velocity": [
+      0.12329798548957954,
+      -0.04298760957052996,
+      -0.0037867583735835446,
+      -0.022205461861479467,
+      -0.004252324112024001,
+      -0.062266799823871524
+    ],
+    "total_joint_torque": [
+      0.12701717637825571,
+      5.894145400608345,
+      -7.588382172425999,
+      -2.0879989919561437,
+      0.01772698217574146,
+      -0.049658219432365126
+    ],
+    "max_reference_velocity_rad_s": 0.2,
+    "max_reference_acceleration_rad_s2": 0.2,
+    "max_actual_velocity_rad_s": 0.33622251300685024,
+    "max_actual_acceleration_rad_s2": 138.9231696970696,
+    "max_total_joint_torque_nm": [
+      0.14258250897094737,
+      7.816273175263595,
+      7.91093117656378,
+      2.2526102262747543,
+      0.07842065431169477,
+      0.0862991273494925
+    ],
+    "max_servo_tracking_error_rad": 0.053525394308461094,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 1.0428541405814131,
+    "max_penetration_m": 0.0005419415641934461
+  },
+  {
+    "cached_model": "005000",
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.0,
+    "grasped": false,
+    "sustained_grasp_s": 0.0,
+    "stable_release_s": 0.0,
+    "steps": 1350,
+    "sim_time": 45.00000000000903,
+    "box_position": [
+      0.4095460879146855,
+      0.04297930342401278,
+      0.06948460634436116
+    ],
+    "plate_distance_m": 0.24725599295418937,
+    "actuation_profile": "seeed_official",
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_seeed_actuators_final.xml",
+    "reference_position": [
+      0.1231849907432059,
+      -1.6682601782783546,
+      -0.9886112545026602,
+      -0.1632362682634432,
+      -0.23074797393776122,
+      -0.2113413770315902,
+      0.024523658237230194
+    ],
+    "reference_velocity": [
+      0.01380957682705342,
+      0.0812793660662528,
+      0.036714963271828244,
+      0.04109458587127357,
+      0.012255531495072067,
+      -0.0034423450268901614,
+      -0.003133886779849368
+    ],
+    "reference_acceleration": [
+      0.0,
+      0.2,
+      0.0,
+      0.2,
+      0.2,
+      0.2,
+      0.0
+    ],
+    "actual_joint_velocity": [
+      0.03868921437862355,
+      0.04393933213481017,
+      0.010698532969053457,
+      -0.011219581685069958,
+      -0.0018558967673781817,
+      -0.02601414785742488
+    ],
+    "total_joint_torque": [
+      0.023075412895272374,
+      8.20012226773362,
+      -7.092067136906586,
+      -2.0022932182399447,
+      -0.10046791517988268,
+      -0.02006346101854513
+    ],
+    "max_reference_velocity_rad_s": 0.2,
+    "max_reference_acceleration_rad_s2": 0.2,
+    "max_actual_velocity_rad_s": 0.33622251300685024,
+    "max_actual_acceleration_rad_s2": 138.9231696970696,
+    "max_total_joint_torque_nm": [
+      0.16082433268531604,
+      9.959862572434782,
+      7.838680885389555,
+      2.2150522835331263,
+      0.11609100338965965,
+      0.06862873052355183
+    ],
+    "max_servo_tracking_error_rad": 0.04457587971213256,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 1.0784146329265334,
+    "max_penetration_m": 0.0005419415641934461
+  }
+]

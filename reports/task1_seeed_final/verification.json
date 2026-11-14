@@ -1,0 +1,18 @@
+{
+  "camera_appearance_unchanged": true,
+  "episodes": 3,
+  "frames_per_episode": 900,
+  "all_actual_states_finite": true,
+  "reference_limits_pass": true,
+  "joint_total_torque_caps_pass": true,
+  "action_replay_endpoint_errors_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "tests": "2 official actuation + 3 sim environment tests passed",
+  "video_codec": "h264",
+  "video_frames": 900,
+  "video_fps": 30,
+  "server_cleanup": "own CPU inference service and own SSH tunnel stopped"
+}

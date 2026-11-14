@@ -1,0 +1,27 @@
+{
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_seeed_actuators_final.xml",
+  "scene_sha256": "7ff6b4195617241af8fa55241aa8df82c9017c45a43fdc8af0bf2aef8c35caf1",
+  "actuation_profile": "seeed_official",
+  "arm_total_torque_cap_nm": [
+    18,
+    18,
+    18,
+    7,
+    7,
+    7
+  ],
+  "models": [
+    "base",
+    "004000",
+    "005000"
+  ],
+  "seed": 0,
+  "jitter_m": 0,
+  "max_steps": 900,
+  "simulation_fps": 30,
+  "execution_horizon": 50,
+  "inference_device": "cpu",
+  "inference_threads": 8,
+  "interop_threads": 1,
+  "note": "Single engineering episode per model; fixed initialization. Not a success-rate benchmark. No GPU allocated. Raw model actions -> Ruckig reference -> MuJoCo native position actuator -> actual dynamics feedback."
+}

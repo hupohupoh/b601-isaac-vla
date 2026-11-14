@@ -9,7 +9,8 @@ class SimulationTests(unittest.TestCase):
     def test_box_in_plate_without_any_grasp_is_not_task_success(self):
         env=B601MuJoCoEnv(render=False)
         env.reset(seed=0)
-        env.data.qpos[env.box_adr:env.box_adr+3]=[.6,.1,.076]
+        base=env.data.geom('plate_base').xpos
+        env.data.qpos[env.box_adr:env.box_adr+3]=[base[0],base[1],base[2]+env.model.geom('plate_base').size[1]+env.model.geom('purple_box_geom').size[2]]
         env.max_z=.2  # Even a prior bounce above the lift threshold is insufficient.
         for _ in range(90):env.step(env.initial_state)
         self.assertFalse(env.check_success())

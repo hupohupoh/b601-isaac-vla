@@ -1,0 +1,7 @@
+# Extra packages for the existing project processing environment; do not alter Isaac environments.
+mujoco==3.8.0
+ruckig==0.19.4
+numpy==2.2.6
+scipy==1.17.0
+opencv-python-headless==4.13.0.90
+av==15.1.0

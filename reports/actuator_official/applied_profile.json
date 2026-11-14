@@ -1,0 +1,41 @@
+{
+  "seeed_repository": "Seeed-Projects/Borot-Arm_Mujoco",
+  "commit": "7456d8bc3cc6d9c470680988543f90bc8f3b03b0",
+  "arm_kp": [
+    10,
+    10,
+    8,
+    4,
+    3,
+    2
+  ],
+  "arm_kd": [
+    1.2,
+    1.2,
+    0.9,
+    0.35,
+    0.25,
+    0.2
+  ],
+  "arm_total_torque_cap_nm": [
+    18,
+    18,
+    18,
+    7,
+    7,
+    7
+  ],
+  "torque_cap_basis": "min(official torque demo 18Nm, Seeed peak torque 27Nm/7Nm); rated9Nm cap rejected after gravity demand9.89Nm caused saturation",
+  "trajectory_max_velocity_rad_s": 0.2,
+  "trajectory_max_acceleration_rad_s2": 0.2,
+  "trajectory_basis": "Seeed MoveIt max_velocity=1, max_acceleration=1, default scaling factors=.2",
+  "finger_reference_max_velocity_m_s": 0.016,
+  "finger_reference_max_acceleration_m_s2": 0.1,
+  "gripper_kp": 1800,
+  "gripper_kd": 18,
+  "gripper_force_cap_n": 32,
+  "gravity_compensation": "native body.gravcomp + joint.actuatorgravcomp, counted in joint total force clamp",
+  "motor_model": "MuJoCo built-in position servo; no custom torque callback; Ruckig is only reference trajectory generation",
+  "not_identified": "Not a measured reproduction of DM firmware POS_VEL or electrical parameters",
+  "archived_test_stage": "task1_official_v4 used9/3Nm; not final profile"
+}

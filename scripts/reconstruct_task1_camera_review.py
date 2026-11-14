@@ -11,7 +11,7 @@ OUT=Path('reports/task1_camera_revision')
 def fit_robot_camera():
     frames=[0,100,140,160,200,250,300,350]
     uv=np.array([[374,75],[378,72],[360,137],[341,161],[337,195],[410,246],[420,218],[370,75]],float)
-    env=B601MuJoCoEnv(render=False);states=episode_zero()[0];points=[]
+    env=B601MuJoCoEnv(render=False,actuation_profile='legacy');states=episode_zero()[0];points=[]
     for frame in frames:
         env.data.qpos[env.qadr]=states[frame,:6];mujoco.mj_forward(env.model,env.data)
         points.append(env.data.geom('gripper_base_visual1').xpos.copy())
@@ -46,8 +46,8 @@ def compare_views():
             for i,frame in enumerate(video.decode(video=0)):
                 if i in wanted:cv2.imwrite(str(OUT/'real'/f'{cam}_{i:03}.png'),frame.to_ndarray(format='bgr24'))
                 if i>=max(wanted):break
-    old=B601MuJoCoEnv(render=False)
-    new=B601MuJoCoEnv(scene='assets/b601_dm/mjcf/scene_task1_camera_review.xml',render=False)
+    old=B601MuJoCoEnv(render=False,actuation_profile='legacy')
+    new=B601MuJoCoEnv(scene='assets/b601_dm/mjcf/scene_task1_camera_review.xml',render=False,actuation_profile='legacy')
     states=episode_zero()[0];renderer_old=mujoco.Renderer(old.model,height=360,width=640)
     renderer_new=mujoco.Renderer(new.model,height=360,width=640)
     OUT.mkdir(exist_ok=True);records=[]

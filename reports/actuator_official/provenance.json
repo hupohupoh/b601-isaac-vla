@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/Seeed-Projects/Borot-Arm_Mujoco",
+  "commit": "7456d8bc3cc6d9c470680988543f90bc8f3b03b0",
+  "retrieved_beijing": "2026-11-14",
+  "copied_reference_hashes": {
+    "arm.yaml": "6fbf23a53b29b6b5d0d9ecad72bb415c9ac58edb090b9e9dab9a2b04298d4680",
+    "config_seeed_b601_dm_follower.py": "ae4c8a3628ac9ae2e1eabc3adff69f4d343fb0d92a3d557d9f0242f05504fd8e",
+    "driver_params.yaml": "4c46f7566ced3f3136412576e916bbb2b33ef17a844f8561a8f83f0d205756ed",
+    "joint_limits.yaml": "2628391fd073f9afd95f3a15a678ca6c3cb6e62e017af6fe9ac1db9d9e30f701",
+    "mujoco_physics_grasp.launch.py": "7bc822f9d07fe4d8b99b6998c5dacec27a87c1c0edc1983b6fe2224652019ec1",
+    "mujoco_physics_grasp.py": "4a4679db64d2729b98819d35a4dc535b668e676389888dbd38df483387896c04",
+    "mujoco_torque_control.py": "a843dc5d7d917ed2a4ad771108c960ca0658ebabf45ca0b19ba07d82e4ea5fc2",
+    "rebotarm_hardware.yaml": "05338b949404080d9f52dd64048dddf21724988e52fc073ac12515c23f5a398b",
+    "seeed_b601_dm_follower.py": "1298058988580890701199b0eba75048e186306590dcff78300761c58f5af12d"
+  },
+  "mujoco_version": "3.8.0",
+  "ruckig_version": "0.19.4",
+  "sources": [
+    "https://www.seeedstudio.com/DM4340P-Actuator-p-6663.html",
+    "https://mujoco.readthedocs.io/en/3.8.0/XMLreference.html#actuator-position",
+    "https://mujoco.readthedocs.io/en/3.8.0/XMLreference.html#body-joint-actuatorgravcomp",
+    "https://docs.ruckig.com/installation.html"
+  ],
+  "runtime_inference_device": "FINAL cpu, CUDA_VISIBLE_DEVICES empty; 8 intra-op threads, 1 interop thread; archived initial stage used 2 intra-op threads",
+  "gpu_state": "all five GPU cards busy at launch; none allocated to this run"
+}

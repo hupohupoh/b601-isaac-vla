@@ -11,7 +11,11 @@ from b601_vla.sim_env import B601MuJoCoEnv
 def audit(directory):
     result=json.loads((directory/'result.json').read_text())
     records=json.loads((directory/'trajectory.json').read_text())
-    e=B601MuJoCoEnv(render=False,jitter=result['jitter_m'],max_steps=600,camera_profile=result.get('camera_profile','full'));e.reset(seed=result['seed'])
+    protocol_path=directory.parent/'protocol.json'
+    protocol=json.loads(protocol_path.read_text()) if protocol_path.exists() else {}
+    scene=result.get('scene_path',protocol.get('scene_path'))
+    e=B601MuJoCoEnv(scene=scene,render=False,jitter=result['jitter_m'],max_steps=result['steps'],
+        camera_profile=result.get('camera_profile','full'),actuation_profile=result.get('actuation_profile','legacy'));e.reset(seed=result['seed'])
     duration=0.;longest=0.;deepest=(0.,None)
     try:
         for row in records:

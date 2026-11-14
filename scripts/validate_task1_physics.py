@@ -10,7 +10,8 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from b601_vla.sim_env import B601MuJoCoEnv,episode_zero
 
 def run(seed,render=False):
-    e=B601MuJoCoEnv(render=render,jitter=.005,max_steps=1000);e.reset(seed=seed)
+    # Historical v2 sanity check, not acceptance of the new actuator profile.
+    e=B601MuJoCoEnv(render=render,jitter=.005,max_steps=1000,actuation_profile='legacy');e.reset(seed=seed)
     m=e.model;d=e.data;kin=mujoco.MjData(m);kin.qpos[:]=d.qpos
     kin.qpos[e.qadr]=episode_zero()[0][175,:6];mujoco.mj_forward(m,kin)
     bid=m.body('end_link').id;rot=kin.xmat[bid].reshape(3,3).copy();q=e.initial_state[:6].copy()

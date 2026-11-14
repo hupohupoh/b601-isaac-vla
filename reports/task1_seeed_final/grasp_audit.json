@@ -1,0 +1,44 @@
+[
+  {
+    "model": "004000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.016956736366869007,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  }
+]

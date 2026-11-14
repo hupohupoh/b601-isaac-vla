@@ -1,0 +1,16 @@
+{
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_seeed_actuators.xml",
+  "status": "archived rated-torque-cap experiment; insufficient shoulder torque for some poses",
+  "torque_caps_nm": [
+    9,
+    9,
+    9,
+    3,
+    3,
+    3
+  ],
+  "execution_horizon": 50,
+  "max_steps": 1350,
+  "inference_device": "cpu",
+  "threads": 2
+}
