@@ -1,0 +1,24 @@
+{
+  "camera_profile": "dataset",
+  "native_camera_shape": [
+    360,
+    640,
+    3
+  ],
+  "letterbox_top_bottom": 60,
+  "camera_alignment": "approximate fit to initial box/plate centroids, not measured intrinsics/extrinsics",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "max_steps": 600,
+  "jitter_xy_m": 0.005,
+  "strict_grasp_duration_s": 0.2,
+  "code_hashes": {
+    "assets/b601_dm/mjcf/scene_task1_eval_dataset.xml": "006a4e1f199805aabf767881bbdde51caaaf305a7c20c558b6321287b6f20d13",
+    "src/b601_vla/sim_env.py": "6dc6d3159f05f10a619c723302e9d17cfb276f7ebdf9794e0ee07baaf5a925bf",
+    "scripts/eval_task1_closed_loop.py": "3cde0d2b7d75cfc47f2610998668a9560bb12b5b01dbcf3f6028c9a454601484"
+  },
+  "note": "v1 was frozen and completed before v2. Physics/actuation unchanged; v2 adds camera layout correction and sustained-grasp success check."
+}

@@ -1,0 +1,52 @@
+{
+  "status": "aborted",
+  "samples": [
+    {
+      "index": 4,
+      "uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 7997,
+      "utilization": 0
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 7997,
+      "utilization": 0
+    },
+    {
+      "index": 4,
+      "uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 7997,
+      "utilization": 0
+    }
+  ],
+  "command": [
+    "environments/smolvla-train-py312/bin/python",
+    "scripts/serve_smolvla_eval.py",
+    "--project",
+    "/data/user/wangminghang/sirui_pj/b601_isaac_vla"
+  ],
+  "advisory_lock_only": true,
+  "external_jobs_can_start": true,
+  "allow_existing_zero_util": true,
+  "no_occupancy_stop": true,
+  "gpu_uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+  "preflight_process_sm_utilization": {
+    "4050": 0,
+    "758706": 0,
+    "1175449": 0
+  },
+  "baseline_resident_pids": [
+    758706,
+    1175449
+  ],
+  "memory_fraction": 0.15,
+  "pid": 1197266,
+  "error": "Interrupted by signal 15"
+}

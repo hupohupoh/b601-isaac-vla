@@ -1,0 +1,842 @@
+[
+  {
+    "model": "004000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 1,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005675544178832692,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 10,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 11,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 12,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 13,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 14,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0006671411324838202,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 15,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 16,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 17,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0006155928506298015,
+    "deepest_contact": [
+      "link2_collision",
+      "link4_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 18,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0007270227318641755,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 19,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 2,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 3,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 4,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 5,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0007292043187793131,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 6,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 7,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 8,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0007271495743753143,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "004000",
+    "seed": 9,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.000573937495654809,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 1,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 10,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 11,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 12,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 13,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 14,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.001059453145375607,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 15,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 16,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 17,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 18,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 19,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 2,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 3,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 4,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 5,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0006208391704392975,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 6,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 7,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 8,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934322,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "005000",
+    "seed": 9,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.000848667216537894,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.05486291018303104,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 1,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.050033038024754534,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 10,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.05076393970815054,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 11,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.00373582509794209,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 12,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.04529622899401828,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 13,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0014575475164541806,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 14,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005671267938715134,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 15,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.027175217167372742,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 16,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.04980937657919998,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 17,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.05223350632198839,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 18,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.04887093473454372,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 19,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.007525496079087694,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 2,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.05337494478060325,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 3,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.05115363028768151,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 4,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.05533063120228899,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 5,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.05792866234007117,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 6,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.047712233615471396,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 7,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005672336002279372,
+    "deepest_contact": [
+      "link2_collision",
+      "link5_collision"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 8,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.023311275008002827,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "base",
+    "seed": 9,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.053717978041932526,
+    "deepest_contact": [
+      "desk_surface",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  }
+]

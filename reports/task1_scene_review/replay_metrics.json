@@ -1,0 +1,22 @@
+{
+  "final": {
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.0275484749931095,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.4797567404871402,
+      0.06577607782492544,
+      0.06902140497587249
+    ],
+    "plate_distance_m": 0.12501887180470997,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.1906112213611304,
+    "max_penetration_m": 0.015555189124249408
+  },
+  "success_seen": false,
+  "trajectory_length": 448,
+  "calibration_episode": 0
+}

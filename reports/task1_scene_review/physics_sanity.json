@@ -1,0 +1,68 @@
+[
+  {
+    "seed": 0,
+    "controller": "privileged_IK_physics_sanity_not_VLA",
+    "uses_object_ground_truth": true,
+    "success": true,
+    "lifted": true,
+    "lift_m": 0.12856350204658223,
+    "grasped": true,
+    "sustained_grasp_s": 4.633333333333327,
+    "stable_release_s": 3.63333333333333,
+    "steps": 480,
+    "sim_time": 16.00000000000201,
+    "box_position": [
+      0.599441055997763,
+      0.10008046281164332,
+      0.07541324403624727
+    ],
+    "plate_distance_m": 0.000564705818718256,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.025627674345418572,
+    "max_penetration_m": 0.005190094581111232
+  },
+  {
+    "seed": 1,
+    "controller": "privileged_IK_physics_sanity_not_VLA",
+    "uses_object_ground_truth": true,
+    "success": true,
+    "lifted": true,
+    "lift_m": 0.128962063058823,
+    "grasped": true,
+    "sustained_grasp_s": 4.633333333333327,
+    "stable_release_s": 3.63333333333333,
+    "steps": 480,
+    "sim_time": 16.00000000000201,
+    "box_position": [
+      0.5994274905600624,
+      0.10009592024742484,
+      0.07543221857141652
+    ],
+    "plate_distance_m": 0.0005804892356311941,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.0255324596740365,
+    "max_penetration_m": 0.005193450676421781
+  },
+  {
+    "seed": 2,
+    "controller": "privileged_IK_physics_sanity_not_VLA",
+    "uses_object_ground_truth": true,
+    "success": true,
+    "lifted": true,
+    "lift_m": 0.12930906139991283,
+    "grasped": true,
+    "sustained_grasp_s": 4.633333333333327,
+    "stable_release_s": 3.63333333333333,
+    "steps": 480,
+    "sim_time": 16.00000000000201,
+    "box_position": [
+      0.599453991974695,
+      0.10010258914731084,
+      0.07543745972067309
+    ],
+    "plate_distance_m": 0.0005555621448978084,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.025432494855873955,
+    "max_penetration_m": 0.005194144936054519
+  }
+]

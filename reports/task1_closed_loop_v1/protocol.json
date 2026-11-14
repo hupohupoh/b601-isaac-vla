@@ -1,0 +1,49 @@
+{
+  "task": "Pick up the purple box and place it in white plate",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "jitter_xy_m": 0.005,
+  "max_steps": 600,
+  "control_hz": 30,
+  "action_chunk": 50,
+  "models": [
+    "base",
+    "004000",
+    "005000"
+  ],
+  "synchronous_simulation": true,
+  "success_audit": "both finger bodies in contact while box center rises >3cm for >=0.2s; then released fully inside plate and still >=1s",
+  "code_hashes": {
+    "assets/b601_dm/mjcf/scene_task1_eval.xml": "39aa1310188986ac648f43863504daa7fd745a930196a3759b20bf4ee8f2c780",
+    "src/b601_vla/sim_env.py": "6cf5edf853ae41236892e63442ceb4461451ce3ee102766673a36f57e2f27f72",
+    "scripts/eval_task1_closed_loop.py": "55eabf4be6e249313905ccc3fd24882bc8a72137448d6d1a55b843015ebb508b",
+    "scripts/serve_smolvla_eval.py": "aa35161069b1fd1973501593f2f3e5cfbb5d8ed7c4d94cce5201ce3791acab5e"
+  },
+  "packages": {
+    "mujoco": "3.8.0",
+    "numpy": "2.2.6",
+    "cv2": "4.13.0",
+    "scipy": "1.17.0"
+  },
+  "scene_scope": "approximate reconstruction, not calibrated digital twin"
+}

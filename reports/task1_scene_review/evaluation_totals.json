@@ -1,0 +1,62 @@
+[
+  {
+    "run": "task1_closed_loop_v1",
+    "model": "base",
+    "episodes": 20,
+    "success": 0,
+    "average_clipped_steps": 384.45,
+    "severe_contact_episodes_over_1cm": 15,
+    "simulation_seconds_per_episode": 20,
+    "warm_mean_request_s": 0.29919148815628305
+  },
+  {
+    "run": "task1_closed_loop_v1",
+    "model": "004000",
+    "episodes": 20,
+    "success": 0,
+    "average_clipped_steps": 53.25,
+    "severe_contact_episodes_over_1cm": 0,
+    "simulation_seconds_per_episode": 20,
+    "warm_mean_request_s": 0.31354798288942365
+  },
+  {
+    "run": "task1_closed_loop_v1",
+    "model": "005000",
+    "episodes": 20,
+    "success": 0,
+    "average_clipped_steps": 51.75,
+    "severe_contact_episodes_over_1cm": 0,
+    "simulation_seconds_per_episode": 20,
+    "warm_mean_request_s": 0.3003400214815006
+  },
+  {
+    "run": "task1_closed_loop_dataset_v2",
+    "model": "base",
+    "episodes": 3,
+    "success": 0,
+    "average_clipped_steps": 376.3333333333333,
+    "severe_contact_episodes_over_1cm": 3,
+    "simulation_seconds_per_episode": 20,
+    "warm_mean_request_s": 0.29675605831046903
+  },
+  {
+    "run": "task1_closed_loop_dataset_v2",
+    "model": "004000",
+    "episodes": 3,
+    "success": 0,
+    "average_clipped_steps": 7.666666666666667,
+    "severe_contact_episodes_over_1cm": 0,
+    "simulation_seconds_per_episode": 20,
+    "warm_mean_request_s": 0.343283304158831
+  },
+  {
+    "run": "task1_closed_loop_dataset_v2",
+    "model": "005000",
+    "episodes": 3,
+    "success": 0,
+    "average_clipped_steps": 8.0,
+    "severe_contact_episodes_over_1cm": 0,
+    "simulation_seconds_per_episode": 20,
+    "warm_mean_request_s": 0.35271087917499244
+  }
+]

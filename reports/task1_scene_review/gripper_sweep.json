@@ -1,0 +1,173 @@
+[
+  {
+    "kp": 150,
+    "force": 3,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.0020776244861445,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.4924816680205999,
+      0.04006009386073252,
+      0.06238976116932049
+    ],
+    "plate_distance_m": 0.123097457567639,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.18442992593699403,
+    "max_penetration_m": 0.015065644514736548
+  },
+  {
+    "kp": 150,
+    "force": 10,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.0020776244861445,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.49321620680002337,
+      0.0382020627791192,
+      0.060729640190139975
+    ],
+    "plate_distance_m": 0.12337651127719285,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.1876283111469207,
+    "max_penetration_m": 0.015065644514736548
+  },
+  {
+    "kp": 150,
+    "force": 30,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.0020776244861445,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.49321620680002337,
+      0.0382020627791192,
+      0.060729640190139975
+    ],
+    "plate_distance_m": 0.12337651127719285,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.1876283111469207,
+    "max_penetration_m": 0.015065644514736548
+  },
+  {
+    "kp": 500,
+    "force": 3,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.023819598950743134,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.48130946271027497,
+      0.059555487791699814,
+      0.06710883594041475
+    ],
+    "plate_distance_m": 0.12539219357635845,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.19552179087623078,
+    "max_penetration_m": 0.00845342528607479
+  },
+  {
+    "kp": 500,
+    "force": 10,
+    "success": false,
+    "lifted": true,
+    "lift_m": 0.1737959422974704,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.5513624039566267,
+      0.224430055451396,
+      0.0660523917290651
+    ],
+    "plate_distance_m": 0.13359810795260477,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.18724337520818535,
+    "max_penetration_m": 0.007961443825983357
+  },
+  {
+    "kp": 500,
+    "force": 30,
+    "success": false,
+    "lifted": true,
+    "lift_m": 0.17440446111838367,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.5008666318037135,
+      0.2587423795815608,
+      0.06845284617463117
+    ],
+    "plate_distance_m": 0.18715386120824984,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.1910116116191326,
+    "max_penetration_m": 0.008224962104290051
+  },
+  {
+    "kp": 1500,
+    "force": 3,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.003654594686433421,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.5088673379614798,
+      0.03303177227597003,
+      0.0625861684176506
+    ],
+    "plate_distance_m": 0.11309246488924309,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.19508234546516545,
+    "max_penetration_m": 0.010611415454977957
+  },
+  {
+    "kp": 1500,
+    "force": 10,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.006070569556707206,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.5040396883320357,
+      0.028666100256719968,
+      0.06872652575705383
+    ],
+    "plate_distance_m": 0.11956967286062618,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.1830832696858946,
+    "max_penetration_m": 0.0075615874513443315
+  },
+  {
+    "kp": 1500,
+    "force": 30,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.006070569556707206,
+    "stable_release_s": 0.0,
+    "steps": 508,
+    "sim_time": 16.934000000001493,
+    "box_position": [
+      0.503720029512722,
+      0.027357425992302686,
+      0.06812867809827422
+    ],
+    "plate_distance_m": 0.12061001730990217,
+    "clipped_action_steps": 0,
+    "max_tracking_error_rad": 0.19015314898004487,
+    "max_penetration_m": 0.007796137909764675
+  }
+]
