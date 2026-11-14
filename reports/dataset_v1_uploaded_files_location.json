@@ -1,0 +1,13 @@
+{
+  "moves": [
+    {
+      "from": "/data/user/wangminghang/sirui_pj/b601_dataset_v1.tar",
+      "to": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/archives/b601_dataset_v1.tar"
+    },
+    {
+      "from": "/data/user/wangminghang/sirui_pj/b601_dataset_v1.tar.sha256",
+      "to": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/archives/b601_dataset_v1.tar.sha256"
+    }
+  ],
+  "release_root": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/b601_dataset_v1"
+}

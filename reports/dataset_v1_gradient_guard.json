@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "index": 0,
+      "uuid": "GPU-dcc14f60-792f-6662-b6bc-50a53482d881",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 15,
+      "utilization": 0
+    },
+    {
+      "index": 0,
+      "uuid": "GPU-dcc14f60-792f-6662-b6bc-50a53482d881",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 15,
+      "utilization": 0
+    },
+    {
+      "index": 0,
+      "uuid": "GPU-dcc14f60-792f-6662-b6bc-50a53482d881",
+      "name": "NVIDIA A800 80GB PCIe",
+      "total_mib": 81920,
+      "used_mib": 15,
+      "utilization": 0
+    }
+  ],
+  "command": [
+    "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/smolvla-train-py312/bin/python",
+    "/data/user/wangminghang/sirui_pj/b601_isaac_vla/scripts/check_b601_v1_model.py",
+    "--project",
+    "/data/user/wangminghang/sirui_pj/b601_isaac_vla"
+  ],
+  "advisory_lock_only": true,
+  "external_jobs_can_start": true,
+  "gpu_uuid": "GPU-dcc14f60-792f-6662-b6bc-50a53482d881",
+  "pid": 598573,
+  "returncode": 0,
+  "elapsed_s": 31.2
+}

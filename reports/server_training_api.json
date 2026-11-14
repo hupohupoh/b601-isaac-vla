@@ -1,0 +1,423 @@
+{
+  "audit_type": "read-only source/metadata API audit; no torch import, model load, GPU call, installation, or training",
+  "audit_date": "2026-11-14",
+  "remote_project": "/data/user/wangminghang/sirui_pj/b601_isaac_vla",
+  "resource_limits": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": 2,
+    "MKL_NUM_THREADS": 2,
+    "OPENBLAS_NUM_THREADS": 2,
+    "nice": 10,
+    "PYTHONDONTWRITEBYTECODE": 1
+  },
+  "existing_environment": {
+    "path": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/smolvla-py312",
+    "python": "3.12.13",
+    "include_system_site_packages": false,
+    "source_commit": "45a0756dfda4010eef6c0bfb2a95c5dd23c03fc6",
+    "source_modified_paths": [],
+    "versions": {
+      "lerobot": "0.7.1",
+      "torch": "2.9.0+cu128",
+      "torchvision": "0.24.0+cu128",
+      "numpy": "2.2.6",
+      "transformers": "5.22.2",
+      "huggingface-hub": "2.4.0",
+      "accelerate": "1.15.0",
+      "safetensors": "0.8.0",
+      "draccus": "0.11.6"
+    },
+    "missing": [
+      "datasets",
+      "pandas",
+      "pyarrow",
+      "av",
+      "torchcodec",
+      "jsonlines",
+      "trackio"
+    ],
+    "status": "P0 model inference environment is not a dataset/training-ready environment; do not change it"
+  },
+  "paths": {
+    "release_root": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/b601_dataset_v1",
+    "lerobot_dataset_root": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/b601_dataset_v1/dataset",
+    "info_json": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/b601_dataset_v1/dataset/meta/info.json",
+    "base_model": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/models/SmolVLA-base",
+    "local_vlm": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/models/SmolVLM2-500M-Video-Instruct",
+    "planned_training_environment": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/smolvla-train-py312"
+  },
+  "final_dataset_static_metadata": {
+    "codebase_version": "v3.0",
+    "fps": 30,
+    "total_episodes": 631,
+    "total_frames": 749606,
+    "features": {
+      "action": {
+        "dtype": "float32",
+        "shape": [
+          7
+        ],
+        "names": [
+          "joint_1.pos",
+          "joint_2.pos",
+          "joint_3.pos",
+          "joint_4.pos",
+          "joint_5.pos",
+          "joint_6.pos",
+          "gripper.pos"
+        ]
+      },
+      "observation.state": {
+        "dtype": "float32",
+        "shape": [
+          7
+        ],
+        "names": [
+          "joint_1.pos",
+          "joint_2.pos",
+          "joint_3.pos",
+          "joint_4.pos",
+          "joint_5.pos",
+          "joint_6.pos",
+          "gripper.pos"
+        ]
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "observation.images.external": {
+        "dtype": "video",
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channels"
+        ],
+        "info": {
+          "video.height": 480,
+          "video.width": 640,
+          "video.pix_fmt": "yuv420p",
+          "video.fps": 30,
+          "video.channels": 3,
+          "video.is_depth_map": false,
+          "has_audio": false,
+          "video.codecs": [
+            "av1",
+            "h264"
+          ]
+        }
+      },
+      "observation.images.wrist": {
+        "dtype": "video",
+        "shape": [
+          480,
+          640,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channels"
+        ],
+        "info": {
+          "video.height": 480,
+          "video.width": 640,
+          "video.pix_fmt": "yuv420p",
+          "video.fps": 30,
+          "video.channels": 3,
+          "video.is_depth_map": false,
+          "has_audio": false,
+          "video.codecs": [
+            "av1",
+            "h264"
+          ]
+        }
+      },
+      "task_id": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_id": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "source_episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    },
+    "reader_batch_load_tested": false,
+    "note": "Read info.json only; archive/file hash validation and new training environment setup belong to the coordinator."
+  },
+  "official_extras": {
+    "dataset": [
+      "datasets>=4.8.0,<6.0.0",
+      "pandas>=2.0.0,<3.0.0",
+      "pyarrow>=21.0.0,<30.0.0",
+      "lerobot[av-dep] (av>=15.0.0,<16.0.0)",
+      "torchcodec>=0.3.0,<0.18.0 on Linux x86_64",
+      "jsonlines>=4.0.0,<5.0.0"
+    ],
+    "training": [
+      "lerobot[dataset]",
+      "trackio[gpu]>=0.44.0,<1.0.0 on non-macOS",
+      "lerobot[accelerate-dep] (accelerate>=1.14.0,<2.0.0)"
+    ],
+    "smolvla": [
+      "lerobot[transformers-dep] (transformers>=5.22.0,<5.23.0)",
+      "num2words>=0.5.14,<0.6.0",
+      "lerobot[accelerate-dep]"
+    ],
+    "trackio_disabled_exception": "Native train imports TrackioLogger but actual package import is guarded by TYPE_CHECKING or _trackio_available; TrackioLogger.__init__ requires trackio only when cfg.trackio.enable and cfg.trackio.project. TrackioConfig.enable defaults false. With explicit enable=false, actual Trackio package/gradio/NVML dependencies are not needed.",
+    "pyav_exception": "For a deliberately minimal PyAV training profile, select dataset.video_backend='pyav' explicitly and install data packages manually alongside lerobot[smolvla], rather than pulling the full dataset/training extras. Torchcodec is not called on that decoder path.",
+    "wandb": "Native 0.7.1 lerobot_train.py contains zero wandb references; Trackio is the native logging config."
+  },
+  "compatibility": {
+    "existing_conflicts_with_datasets_4_8_0": [
+      {
+        "requirement": "huggingface-hub>=0.25.0,<2.0",
+        "installed": "2.4.0"
+      },
+      {
+        "requirement": "fsspec[http]>=2023.1.0,<=2026.2.0",
+        "installed": "2026.9.0"
+      },
+      {
+        "requirement": "httpx<1.0.0",
+        "note": "Remove old httpx2/httpcore2 distributions when rebuilding the HTTP stack; install standard httpx/httpcore."
+      }
+    ],
+    "shared_hub_intersection": "huggingface-hub>=1.31.0,<2.0 (LeRobot and Transformers require >=1.31,<3; datasets4.8 requires <2)",
+    "coordinator_planned_pins": {
+      "datasets": "4.8.0",
+      "pandas": "2.3.3",
+      "pyarrow": "26.0.1",
+      "av": "15.1.0",
+      "jsonlines": "4.0.0",
+      "huggingface-hub": "1.31.0",
+      "fsspec": "2026.2.0",
+      "httpx": "0.28.1",
+      "httpcore": "1.0.9",
+      "torch": "2.9.0+cu128",
+      "torchvision": "0.24.0+cu128",
+      "transformers": "5.22.2",
+      "tokenizers": "0.23.3",
+      "numpy": "2.2.6",
+      "safetensors": "0.8.0",
+      "accelerate": "1.15.0"
+    },
+    "exact_metadata_checks": [
+      "HFHub1.31.0 requires httpx>=0.23,<1, fsspec>=2023.5, click>=8.4.2,<9; current Smol click8.5.1 fits.",
+      "httpx0.28.1 requires httpcore==1.*; httpcore1.0.9 requires h11>=0.16.",
+      "pandas2.3.3 on Python>=3.12 requires numpy>=1.26; numpy2.2.6 fits.",
+      "datasets4.8.0 requires pyarrow>=21, dill>=0.3,<0.4.2, multiprocess<0.70.20, httpx<1, fsspec<=2026.2.0, Hub<2; let the new environment resolver supply these small transitive packages."
+    ],
+    "status": "Constraint compatibility verified from installed distribution metadata and official PyPI metadata; new environment import/reader validation not performed by this agent."
+  },
+  "api": {
+    "native_entry": {
+      "console": "lerobot-train",
+      "module": "lerobot.scripts.lerobot_train:main",
+      "train": "train(cfg: TrainPipelineConfig)",
+      "source_line": 529,
+      "warning": "Do not call train() or --execute while all GPUs are occupied; import-only is a separate CPU check."
+    },
+    "dataset": {
+      "class": "lerobot.datasets.LeRobotDataset",
+      "signature": "LeRobotDataset(repo_id, root=None, episodes=None, delta_timestamps=None, video_backend=None, return_uint8=False, ..., token=None)",
+      "native_factory": "lerobot.datasets.factory.make_train_eval_datasets(cfg)",
+      "factory_line": 226,
+      "format": "LeRobotDatasetMetadata.CODEBASE_VERSION='v3.0' (datasets/dataset_metadata.py:64)",
+      "video_backend": "pyav"
+    },
+    "dataloader": {
+      "function": "lerobot.scripts.lerobot_train.make_dataloaders",
+      "line": 325,
+      "signature": "make_dataloaders(cfg, dataset, eval_dataset, step, parallel_dims)",
+      "default_sampler": "EpisodeAwareSampler; native map-style sampler shuffles episodes and does not implement the project's equal-8-source sampling contract. A project adapter must preserve the chosen sampler."
+    },
+    "policy_factory": {
+      "function": "lerobot.policies.factory.make_policy",
+      "line": 255,
+      "signature": "make_policy(cfg, ds_meta=None, env_cfg=None, rename_map=None, defer_weight_load=False, pretrained_path=None)",
+      "feature_caveat": "When ds_meta is supplied it replaces output_features, but replaces input_features only if empty. Loading the base config leaves six-state/three-camera inputs unless explicitly replaced.",
+      "strict_caveat": "make_policy calls from_pretrained without strict=True, so the inherited default is strict=False."
+    },
+    "strict_loading": {
+      "function": "lerobot.policies.smolvla.modeling_smolvla.SmolVLAPolicy.from_pretrained",
+      "definition": "lerobot/policies/pretrained.py:160",
+      "signature": "from_pretrained(pretrained_name_or_path, *, config=None, ..., local_files_only=False, strict=False, **kwargs)",
+      "recommended": "SmolVLAPolicy.from_pretrained(local_base, config=adapted_base_config, local_files_only=True, strict=True)",
+      "training_mode": "from_pretrained ends in eval(); training path must call policy.train().",
+      "status": "7-D strict load not executed in this audit."
+    },
+    "processors": {
+      "function": "lerobot.policies.factory.make_pre_post_processors",
+      "line": 158,
+      "signature": "make_pre_post_processors(policy_cfg, pretrained_path=None, pretrained_revision=None, dataset_stats=..., dataset_meta=..., preprocessor_overrides=..., postprocessor_overrides=...)",
+      "fresh_recommended": "make_pre_post_processors(policy_cfg=adapted_config, pretrained_path=None, dataset_stats=training_stats)",
+      "smolvla_factory": "lerobot.policies.smolvla.processor_smolvla.make_smolvla_pre_post_processors(config, dataset_stats=None):33",
+      "steps": [
+        "rename",
+        "add batch dimension",
+        "append task newline",
+        "tokenize using config.vlm_model_name",
+        "device transfer",
+        "normalize by dataset stats"
+      ],
+      "post_steps": [
+        "unnormalize action by dataset stats",
+        "move to CPU"
+      ],
+      "base_processor_warning": "Never reuse six-dimensional base statistics. Native train updates normalizer/unnormalizer feature+stats overrides when not resuming, but a loaded base tokenizer processor still needs its tokenizer_name redirected to the local VLM. A fresh processor uses the adapted config local path directly."
+    },
+    "optimizer": {
+      "factory": "lerobot.optim.factory.make_optimizer_and_scheduler(cfg, policy):25",
+      "config": "SmolVLAConfig.get_optimizer_preset():135",
+      "type": "AdamWConfig",
+      "preset": {
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "eps": 1e-8,
+        "weight_decay": 1e-10,
+        "grad_clip_norm": 10,
+        "fused": null
+      },
+      "note": "TrainPipelineConfig.validate installs policy optimizer/scheduler presets when use_policy_training_preset=true and not resuming."
+    },
+    "scheduler": {
+      "config": "SmolVLAConfig.get_scheduler_preset():145",
+      "type": "CosineDecayWithWarmupSchedulerConfig",
+      "definition": "lerobot/optim/schedulers.py:133",
+      "preset": {
+        "peak_lr": 0.0001,
+        "decay_lr": 0.0000025,
+        "num_warmup_steps": 1000,
+        "num_decay_steps": 30000
+      },
+      "note": "build(optimizer, num_training_steps) scales warmup and decay down when training steps <30000; preserve this actual scheduler logic instead of assuming fixed 1000-step warmup."
+    }
+  },
+  "seven_dimensional_adaptation": {
+    "preserve": "Start with the complete base SmolVLAConfig.from_pretrained(local_base), preserving architecture fields, max_state_dim=max_action_dim=32, expert width/layers, attention mode and pretrained weights.",
+    "explicit_input_features": {
+      "observation.state": {
+        "type": "STATE",
+        "shape": [
+          7
+        ]
+      },
+      "observation.images.external": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          480,
+          640
+        ]
+      },
+      "observation.images.wrist": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          480,
+          640
+        ]
+      }
+    },
+    "explicit_output_features": {
+      "action": {
+        "type": "ACTION",
+        "shape": [
+          7
+        ]
+      }
+    },
+    "feature_builder": "lerobot.utils.feature_utils.dataset_to_policy_features(train_meta.features) provides CHW visual features from raw HWC video metadata; then select only state/external/wrist and action.",
+    "local_vlm_overrides": {
+      "load_vlm_weights": false,
+      "vlm_model_name": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/models/SmolVLM2-500M-Video-Instruct",
+      "empty_cameras": 0,
+      "compile_model": false
+    },
+    "rationale": "The complete SmolVLA checkpoint already contains VLM weights. False avoids redundant backbone downloads; local config/tokenizer files are present. Camera streams share the VLM encoder and changing names/count does not require new learned camera tensors.",
+    "observed_safetensors_header_shapes": {
+      "model.state_proj.weight": [
+        960,
+        32
+      ],
+      "model.action_in_proj.weight": [
+        720,
+        32
+      ],
+      "model.action_out_proj.weight": [
+        32,
+        720
+      ]
+    },
+    "required_checks": [
+      "Keep max state/action dimensions at 32; do not resize projections to 7.",
+      "Replace both input_features and output_features; do not just change output shape.",
+      "Use real train-split seven-dimensional state/action stats; do not pad or copy base six-dimensional stats.",
+      "Create fresh pre/postprocessors with the local tokenizer, save them with the resulting checkpoint.",
+      "Perform exact strict weight load and one guarded training preflight only after a GPU becomes free; not performed here."
+    ],
+    "conclusion": "Architecture/source/header evidence supports shared maxdim32 weights with seven-dimensional state/action, but actual 7-D strict load and training remain untested."
+  },
+  "source_references": [
+    "https://github.com/huggingface/lerobot/tree/45a0756dfda4010eef6c0bfb2a95c5dd23c03fc6",
+    "https://pypi.org/pypi/datasets/4.8.0/json",
+    "https://pypi.org/pypi/huggingface-hub/1.31.0/json",
+    "https://pypi.org/pypi/trackio/0.44.0/json",
+    "https://pypi.org/pypi/httpx/0.28.1/json",
+    "https://pypi.org/pypi/httpcore/1.0.9/json",
+    "https://pypi.org/pypi/pandas/2.3.3/json"
+  ]
+}

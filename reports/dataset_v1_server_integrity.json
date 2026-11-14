@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "archive_sha256": "49e21b90c8e7521fd8b72be777491c584d12b532bbe4006416bac7fc1db18a19",
+  "archive_bytes": 10940784640,
+  "archive_members": 172,
+  "package_files_sha256_verified": 171,
+  "release_root": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/b601_dataset_v1",
+  "newly_extracted": true,
+  "frames": 749606,
+  "episodes": 631,
+  "tasks": 27,
+  "fps": 30,
+  "gpu_used": false,
+  "training_started": false,
+  "elapsed_s": 34.823
+}

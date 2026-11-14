@@ -1,0 +1,6 @@
+{
+  "environment": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/smolvla-train-py312",
+  "baseline_unchanged": true,
+  "status": "installed_and_pip_check_passed",
+  "gpu_used": false
+}

@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "real_native_make_dataloaders": true,
+  "training_sampler": "WeightedRandomSampler",
+  "val_indices": 160,
+  "val_batches": 40,
+  "model_keys": [
+    "action",
+    "action_is_pad",
+    "observation.images.external",
+    "observation.images.wrist",
+    "observation.state",
+    "task"
+  ],
+  "state_shape": [
+    4,
+    7
+  ],
+  "action_shape": [
+    4,
+    50,
+    7
+  ],
+  "source_balanced_validation": {
+    "1": 20,
+    "2": 20,
+    "3": 20,
+    "4": 20,
+    "5": 20,
+    "6": 20,
+    "7": 20,
+    "8": 20
+  },
+  "cuda_initialized": false,
+  "optimizer_updates": 0,
+  "large_model_constructed": false
+}

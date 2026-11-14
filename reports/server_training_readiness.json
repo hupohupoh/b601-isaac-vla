@@ -1,0 +1,40 @@
+{
+  "status": "ready_for_100_step_smoke",
+  "archive_sha256": "49e21b90c8e7521fd8b72be777491c584d12b532bbe4006416bac7fc1db18a19",
+  "archive_bytes": 10940784640,
+  "package_file_hashes_verified": 171,
+  "data": {
+    "episodes": 631,
+    "frames": 749606,
+    "tasks": 27,
+    "train_episodes": 554,
+    "val_episodes": 77,
+    "source_probability_mass": {
+      "1": 0.125,
+      "2": 0.125,
+      "3": 0.125,
+      "4": 0.12500000000000003,
+      "5": 0.125,
+      "6": 0.125,
+      "7": 0.125,
+      "8": 0.125
+    }
+  },
+  "model": {
+    "strict_seven_dimensional_load": true,
+    "real_data_forward_backward": "passed",
+    "optimizer_updates": 0,
+    "loss": 0.6694822311401367,
+    "finite_gradient_norm": 23.18596839904785,
+    "peak_memory_allocated_bytes": 1463530496
+  },
+  "native_loader_hooks": "passed",
+  "cpu_regression_tests": 102,
+  "formal_training_started": false,
+  "smoke_training_started": false,
+  "recommended_steps": {
+    "smoke": 100,
+    "first_experiment": 5000
+  },
+  "first_experiment_requires_smoke_pass": true
+}

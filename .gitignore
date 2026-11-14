@@ -10,6 +10,8 @@ reports/**/*.mp4
 reports/**/*.npy
 reports/**/*.npz
 sources/
+datasets/
+outputs/
 .env
 .env.*
 !.env.example
