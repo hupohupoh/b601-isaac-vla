@@ -202,6 +202,11 @@ def prepare(args, *, apis=None, helper=None):
         require_single_gpu_uuid()
     _offline_runtime(args.project_root, args.check_only)
     apis = _load_apis() if apis is None else apis
+    if not args.check_only and "B601_GPU_MEMORY_FRACTION" in os.environ:
+        fraction = float(os.environ["B601_GPU_MEMORY_FRACTION"])
+        if not math.isfinite(fraction) or not 0 < fraction <= 1:
+            raise ValueError("GPU memory fraction must be finite and in (0,1]")
+        apis.torch.cuda.set_per_process_memory_fraction(fraction, device=0)
     helper = _load_release_helper(args.release_root) if helper is None else helper
     manifest = helper.read_release_config(args.release_root)
     policy_config, base, vlm = _policy_config(args, manifest, apis)

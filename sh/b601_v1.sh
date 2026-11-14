@@ -4,6 +4,8 @@ set -euo pipefail
 ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="$ROOT/environments/smolvla-train-py312/bin/python"
 MODE="${1:-check}"
+GPU_ARGS=()
+if [[ -n "${B601_GPU_UUID:-}" ]]; then GPU_ARGS=(--gpu-uuid "$B601_GPU_UUID"); fi
 export HF_HOME="$ROOT/cache/huggingface"
 export HF_DATASETS_CACHE="$ROOT/cache/datasets"
 export TORCH_HOME="$ROOT/cache/torch"
@@ -30,6 +32,8 @@ PY
     fi
     # A true process performs no GPU work; this validates the idle-card rule first.
     "$PY" "$ROOT/scripts/gpu_guard.py" --samples 2 --interval 1 --timeout 10 \
+      --allow-existing-zero-util --memory-fraction 1.0 \
+      "${GPU_ARGS[@]}" \
       --report "$ROOT/reports/b601_v1_${MODE}_availability.json" -- /bin/true
     RUN="smolvla_b601_v1_${MODE}_$(date -u +%Y%m%dT%H%M%SZ)_$$"
     if [[ "$MODE" == smoke ]]; then
@@ -39,6 +43,8 @@ PY
     fi
     REPORT="$ROOT/logs/${RUN}_guard.json"
     nohup "$PY" "$ROOT/scripts/gpu_guard.py" --samples 3 --interval 3 --timeout "$LIMIT" \
+      --allow-existing-zero-util --memory-fraction 1.0 \
+      "${GPU_ARGS[@]}" \
       --report "$REPORT" -- "$PY" "$ROOT/scripts/train_b601_v1.py" \
       --project-root "$ROOT" --run-name "$RUN" --steps "$STEPS" --batch-size "$BATCH" \
       --eval-freq "$FREQ" --save-freq "$FREQ" \
