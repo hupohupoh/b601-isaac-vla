@@ -130,6 +130,8 @@ def main():
     parser.add_argument('--allow-existing-zero-util', action='store_true',
                         help='Explicit user override: allow resident processes on a zero-utilization card')
     parser.add_argument('--memory-fraction', type=float, default=0.15)
+    parser.add_argument('--no-occupancy-stop', action='store_true',
+                        help='Check availability only at startup; do not stop for other GPU jobs later')
     parser.add_argument('command', nargs=argparse.REMAINDER)
     args = parser.parse_args()
     command = args.command[1:] if args.command[:1] == ['--'] else args.command
@@ -141,7 +143,8 @@ def main():
     args.report.parent.mkdir(parents=True, exist_ok=True)
     report = {'status': 'not_started', 'samples': [], 'command': command,
               'advisory_lock_only': True, 'external_jobs_can_start': True,
-              'allow_existing_zero_util': args.allow_existing_zero_util}
+              'allow_existing_zero_util': args.allow_existing_zero_util,
+              'no_occupancy_stop': args.no_occupancy_stop}
     child = None
     lock_file = None
     interrupted = None
@@ -206,6 +209,9 @@ def main():
                 check_stop()
                 if time.monotonic() - start > args.timeout:
                     raise TimeoutError('Smoke process exceeded time limit')
+                if args.no_occupancy_stop:
+                    time.sleep(args.interval)
+                    continue
                 rows, processes = snapshot()
                 if sum(row['uuid'] == preferred for row in rows) != 1:
                     raise NoIdleGPU('Selected GPU missing or duplicated during monitoring')

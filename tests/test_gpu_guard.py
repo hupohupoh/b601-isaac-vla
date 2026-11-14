@@ -182,6 +182,15 @@ class GPUGuardLifecycleTests(unittest.TestCase):
         self.assertEqual(launch.call_args.kwargs['env']['B601_GPU_MEMORY_FRACTION'], '1.0')
         self.assertEqual(json.loads(self.report.read_text())['memory_fraction'], 1.0)
 
+    def test_startup_only_mode_does_not_query_other_processes_after_launch(self):
+        self.child.returncode = 0
+        self.child.poll.side_effect = [None, 0]
+        result, _, _, snapshots = self.run_main([self.idle] * 3,
+            extra=('--no-occupancy-stop',))
+        self.assertEqual(result, 0)
+        self.assertEqual(snapshots.call_count, 3)
+        self.assertTrue(json.loads(self.report.read_text())['no_occupancy_stop'])
+
     def test_time_limit_stops_only_own_child(self):
         with mock.patch.object(guard.time, 'monotonic', side_effect=[0, 181]):
             result, _, stop, _ = self.run_main([self.idle] * 3)

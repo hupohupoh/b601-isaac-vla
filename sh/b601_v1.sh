@@ -18,8 +18,15 @@ case "$MODE" in
   check)
     CUDA_VISIBLE_DEVICES= "$PY" "$ROOT/scripts/train_b601_v1.py" --project-root "$ROOT" --run-name b601_v1_check --check-only
     ;;
-  smoke|train)
-    if [[ "$MODE" == train ]]; then
+  smoke|train|resume)
+    KIND="$MODE"
+    EXTRA_TRAIN_ARGS=()
+    if [[ "$MODE" == resume ]]; then
+      KIND=train
+      if [[ -z "${2:-}" ]]; then printf '%s\n' 'resume requires a checkpoint directory'; exit 2; fi
+      EXTRA_TRAIN_ARGS=(--resume-checkpoint "$2")
+    fi
+    if [[ "$MODE" != smoke ]]; then
       "$PY" - "$ROOT" <<'PY'
 import json,sys
 from pathlib import Path
@@ -34,7 +41,7 @@ PY
     "$PY" "$ROOT/scripts/gpu_guard.py" --samples 2 --interval 1 --timeout 10 \
       --allow-existing-zero-util --memory-fraction 1.0 \
       "${GPU_ARGS[@]}" \
-      --report "$ROOT/reports/b601_v1_${MODE}_availability.json" -- /bin/true
+      --report "$ROOT/reports/b601_v1_${KIND}_availability.json" -- /bin/true
     RUN="smolvla_b601_v1_${MODE}_$(date -u +%Y%m%dT%H%M%SZ)_$$"
     if [[ "$MODE" == smoke ]]; then
       STEPS=100; BATCH=4; FREQ=100; LIMIT=1800
@@ -44,15 +51,16 @@ PY
     REPORT="$ROOT/logs/${RUN}_guard.json"
     nohup "$PY" "$ROOT/scripts/gpu_guard.py" --samples 3 --interval 3 --timeout "$LIMIT" \
       --allow-existing-zero-util --memory-fraction 1.0 \
+      --no-occupancy-stop \
       "${GPU_ARGS[@]}" \
       --report "$REPORT" -- "$PY" "$ROOT/scripts/train_b601_v1.py" \
       --project-root "$ROOT" --run-name "$RUN" --steps "$STEPS" --batch-size "$BATCH" \
-      --eval-freq "$FREQ" --save-freq "$FREQ" \
+      --eval-freq "$FREQ" --save-freq "$FREQ" "${EXTRA_TRAIN_ARGS[@]}" \
       > "$ROOT/logs/${RUN}_launcher.log" 2>&1 < /dev/null &
     JOB_PID=$!
-    printf '%s\n' "$JOB_PID" > "$ROOT/reports/b601_v1_${MODE}_latest.pid"
-    printf '%s\n' "$REPORT" > "$ROOT/reports/b601_v1_${MODE}_latest_report.txt"
-    printf '%s\n' "$ROOT/logs/${RUN}_guard.log" > "$ROOT/reports/b601_v1_${MODE}_latest_log.txt"
+    printf '%s\n' "$JOB_PID" > "$ROOT/reports/b601_v1_${KIND}_latest.pid"
+    printf '%s\n' "$REPORT" > "$ROOT/reports/b601_v1_${KIND}_latest_report.txt"
+    printf '%s\n' "$ROOT/logs/${RUN}_guard.log" > "$ROOT/reports/b601_v1_${KIND}_latest_log.txt"
     printf 'Run: %s\nGuard PID: %s\nTraining log: %s\nGuard report: %s\n' \
       "$RUN" "$JOB_PID" "$ROOT/logs/${RUN}_guard.log" "$REPORT"
     ;;
@@ -86,5 +94,5 @@ os.kill(pid,signal.SIGTERM)
 print('Stop requested for this project guard; it will clean up only its own training child.')
 PY
     ;;
-  *) printf 'Usage: bash %s {check|smoke|train|status|stop-smoke|stop-train}\n' "$0"; exit 64 ;;
+  *) printf 'Usage: bash %s {check|smoke|train|resume CHECKPOINT|status|stop-smoke|stop-train}\n' "$0"; exit 64 ;;
 esac

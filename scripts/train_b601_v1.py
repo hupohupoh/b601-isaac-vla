@@ -12,8 +12,8 @@ For an independent CPU model check:
 
 Native training still owns optimizer/AMP/evaluation/checkpoint/processor saving.
 Four temporary, restored hooks replace only data selection, loaders, strict
-policy loading and fresh processors. Exact weighted-sampler resume and multi-GPU
-training are intentionally unsupported by this first entry point.
+policy loading and processors. Resume restores native model/optimizer/scheduler
+state but not the exact weighted-sampler cursor. Multi-GPU is unsupported.
 """
 import argparse
 from collections import Counter, defaultdict
@@ -46,6 +46,7 @@ def parse_args(argv=None):
     parser.add_argument("--eval-freq", type=int, default=100)
     parser.add_argument("--save-freq", type=int, default=100)
     parser.add_argument("--check-only", action="store_true")
+    parser.add_argument("--resume-checkpoint", type=Path)
     args = parser.parse_args(argv)
     for name in ("steps", "batch_size", "eval_freq", "save_freq"):
         if type(getattr(args, name)) is not int or getattr(args, name) <= 0:
@@ -260,7 +261,8 @@ def _policy_class(ctx):
 
 def strict_policy(ctx):
     policy = _policy_class(ctx).from_pretrained(
-        str(ctx.base_model), config=ctx.cfg.policy, strict=True, local_files_only=True, token=False,
+        str(ctx.cfg.checkpoint_path / 'pretrained_model' if ctx.cfg.resume else ctx.base_model),
+        config=ctx.cfg.policy, strict=True, local_files_only=True, token=False,
     )
     policy.to(ctx.cfg.policy.device)
     return policy
@@ -293,8 +295,9 @@ def build_hooks(native, ctx):
         return ctx.train, ctx.val
 
     def loader_factory(cfg, dataset, eval_dataset, step, parallel_dims):
-        if dataset is not ctx.train or eval_dataset is not ctx.val or step != 0 or cfg.resume:
-            raise ValueError("Only a fresh run on the prepared fixed datasets is supported")
+        expected_step = getattr(ctx, 'resume_step', 0)
+        if dataset is not ctx.train or eval_dataset is not ctx.val or step != expected_step:
+            raise ValueError("Unexpected dataset or restored training step")
         if getattr(parallel_dims, "dp_world_size", 1) != 1:
             raise ValueError("Weighted sampler supports a single data-parallel worker")
         original_class = ctx.apis.torch.utils.data.DataLoader
@@ -323,13 +326,18 @@ def build_hooks(native, ctx):
             cfg.max_eval_samples = previous_cap
 
     def policy_factory(cfg, ds_meta=None, env_cfg=None, rename_map=None, defer_weight_load=False, pretrained_path=None):
-        if cfg is not ctx.cfg.policy or ds_meta is not ctx.train.meta or env_cfg or rename_map or defer_weight_load or pretrained_path:
-            raise ValueError("Unexpected policy factory options; only strict local fresh fine-tuning is supported")
+        expected_path = ctx.cfg.checkpoint_path / 'pretrained_model' if ctx.cfg.resume else None
+        if cfg is not ctx.cfg.policy or ds_meta is not ctx.train.meta or env_cfg or rename_map or defer_weight_load or pretrained_path != expected_path:
+            raise ValueError("Unexpected policy factory options for strict local training")
         return strict_policy(ctx)
 
     def processor_factory(policy_cfg, pretrained_path=None, pretrained_revision=None, **kwargs):
         if policy_cfg is not ctx.cfg.policy:
             raise ValueError("Unexpected processor policy configuration")
+        if ctx.cfg.resume:
+            return ctx.apis.make_pre_post_processors(policy_cfg=policy_cfg,
+                pretrained_path=str(ctx.cfg.checkpoint_path / 'pretrained_model'),
+                pretrained_revision=pretrained_revision, **kwargs)
         return fresh_processors(ctx)
 
     return {"make_train_eval_datasets": datasets_factory, "make_dataloaders": loader_factory,
@@ -339,6 +347,20 @@ def build_hooks(native, ctx):
 @contextmanager
 def install_training_hooks(native, ctx):
     hooks = build_hooks(native, ctx)
+    if ctx.cfg.resume:
+        restore = native.resume_after_prepare
+
+        def verified_restore(cfg, accelerator, policy, optimizer, scheduler, ema=None):
+            restore(cfg, accelerator, policy, optimizer, scheduler, ema)
+            optimizer_steps = {int(v['step'].item()) for v in optimizer.state.values() if 'step' in v}
+            raw_scheduler = getattr(scheduler, 'scheduler', scheduler)
+            if optimizer_steps != {ctx.resume_step} or raw_scheduler.last_epoch != ctx.resume_step:
+                raise ValueError('Restored optimizer/scheduler step differs from checkpoint')
+            print(json.dumps({'resume_state_verified': True, 'step': ctx.resume_step,
+                'optimizer_steps': sorted(optimizer_steps), 'scheduler_last_epoch': raw_scheduler.last_epoch,
+                'learning_rates': [g['lr'] for g in optimizer.param_groups]}), flush=True)
+
+        hooks['resume_after_prepare'] = verified_restore
     originals = {key: getattr(native, key) for key in hooks}
     try:
         for key, value in hooks.items():
@@ -434,7 +456,10 @@ def _write_plan(ctx, checked):
     plan = {"status": "cpu_check_passed", "check_only": ctx.args.check_only,
             "project_root": str(ctx.args.project_root), "release_root": str(ctx.args.release_root),
             "native_config_json": str(native_config), "native_eval_split_is_manifest_marker_only": True,
-            "steps_cap": MAX_STEPS, "resume_supported": False, "multi_gpu_supported": False,
+            "steps_cap": MAX_STEPS, "resume_supported": True,
+            "resume_checkpoint": str(ctx.cfg.checkpoint_path) if ctx.cfg.resume else None,
+            "resume_step": getattr(ctx, 'resume_step', 0), "sample_exact_resume": False,
+            "multi_gpu_supported": False,
             "training_launch_requirement": "Coordinating gpu_guard launcher; UUID validation is not a GPU reservation",
             "checks": checked}
     path = directory / f"{ctx.args.run_name}.plan.json"
@@ -447,17 +472,71 @@ def _import_native_train():
     return lerobot_train
 
 
+def configure_resume(ctx):
+    """Restore native config/state; retain fixed data and weighted sampling distribution.
+
+    Weighted sampler uses its own seeded generator and restarts its draw sequence,
+    retaining the distribution but repeating the old prefix rather than restoring
+    an exact cursor. Native resume restores optimizer, scheduler and global RNG.
+    """
+    import draccus
+    checkpoint = ctx.args.resume_checkpoint.resolve()
+    allowed = (ctx.args.project_root / 'outputs/train').resolve()
+    if not checkpoint.is_relative_to(allowed):
+        raise ValueError('Resume checkpoint must be inside this project outputs/train')
+    for relative in ('pretrained_model/model.safetensors', 'pretrained_model/train_config.json',
+                     'pretrained_model/policy_preprocessor.json', 'pretrained_model/policy_postprocessor.json',
+                     'training_state/training_step.json', 'training_state/optimizer_state.safetensors',
+                     'training_state/scheduler_state.json', 'training_state/rng_state.safetensors'):
+        if not (checkpoint / relative).is_file():
+            raise FileNotFoundError(checkpoint / relative)
+    metadata = _read_json(checkpoint / 'training_state/training_step.json')
+    if metadata['batch_size'] != ctx.args.batch_size or metadata['dp_world_size'] != 1:
+        raise ValueError('Resume must preserve saved batch size and single-GPU topology')
+    if not 0 < metadata['step'] < ctx.args.steps:
+        raise ValueError('Resume step must be positive and below total requested steps')
+    cfg = draccus.decode(ctx.apis.TrainPipelineConfig,
+                         _read_json(checkpoint / 'pretrained_model/train_config.json'))
+    if cfg.checkpoint_format.value != 'safetensors':
+        raise ValueError('Only the existing unsharded safetensors checkpoint is supported')
+    for key, feature in ctx.cfg.policy.input_features.items():
+        if key not in cfg.policy.input_features or _shape(cfg.policy.input_features[key]) != _shape(feature):
+            raise ValueError('Checkpoint camera/state interface differs from current release')
+    if _shape(cfg.policy.output_features['action']) != (7,) or cfg.steps != ctx.args.steps:
+        raise ValueError('Resume requires seven actions and unchanged scheduler training budget')
+    if cfg.dataset.root != str(ctx.args.release_root / 'dataset') or cfg.dataset.episodes != ctx.cfg.dataset.episodes:
+        raise ValueError('Checkpoint data selection differs from current fixed training split')
+    cfg.output_dir = ctx.cfg.output_dir
+    cfg.job_name = ctx.args.run_name
+    cfg.resume = True
+    cfg.checkpoint_path = checkpoint
+    cfg.policy.device = 'cpu' if ctx.args.check_only else 'cuda'
+    ctx.cfg = cfg
+    ctx.resume_step = metadata['step']
+    print(json.dumps({'resume_checkpoint': str(checkpoint), 'restored_step': ctx.resume_step,
+                      'total_steps': cfg.steps, 'sample_exact_resume': False}), flush=True)
+
+
 def main(argv=None):
     args = parse_args(argv)
     ctx = prepare(args)
+    if args.resume_checkpoint is not None:
+        configure_resume(ctx)
     checked = check_context(ctx)
     path = _write_plan(ctx, checked)
     print(json.dumps({"status": "cpu_check_passed", "check_only": args.check_only, "plan": str(path)}, indent=2), flush=True)
     if args.check_only:
         return 0
     native = _import_native_train()
-    with install_training_hooks(native, ctx):
-        native.train(ctx.cfg)
+    saved_argv = sys.argv
+    try:
+        if ctx.cfg.resume:
+            # Native validate resolves checkpoint_path from this CLI field again.
+            sys.argv = [saved_argv[0], '--config_path=' + str(ctx.cfg.checkpoint_path / 'pretrained_model/train_config.json')]
+        with install_training_hooks(native, ctx):
+            native.train(ctx.cfg)
+    finally:
+        sys.argv = saved_argv
     return 0
 
 

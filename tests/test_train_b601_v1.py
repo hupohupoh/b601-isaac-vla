@@ -248,6 +248,37 @@ class TrainingAdapterTests(unittest.TestCase):
         self.assertFalse(checked["large_model_constructed"])
         self.policy_class.from_pretrained.assert_not_called()
 
+    def test_resume_loads_checkpoint_weights_not_base_and_saved_processors(self):
+        ctx = self.prepare()
+        ctx.cfg.resume = True
+        ctx.cfg.checkpoint_path = self.project / 'outputs/train/old/checkpoints/002000'
+        ctx.resume_step = 2000
+        self.api.strict_policy(ctx)
+        self.assertEqual(self.policy_class.from_pretrained.call_args.args[0],
+            str(ctx.cfg.checkpoint_path / 'pretrained_model'))
+        native = types.SimpleNamespace(make_dataloaders=mock.Mock())
+        hook = self.api.build_hooks(native, ctx)['make_pre_post_processors']
+        hook(ctx.cfg.policy, pretrained_path=ctx.cfg.checkpoint_path / 'pretrained_model',
+             preprocessor_overrides={'device_processor': {'device': 'cuda'}})
+        kwargs = self.apis.make_pre_post_processors.call_args.kwargs
+        self.assertEqual(kwargs['pretrained_path'], str(ctx.cfg.checkpoint_path / 'pretrained_model'))
+        self.assertNotIn('dataset_stats', kwargs)
+
+    def test_resume_verifier_accepts_accelerated_scheduler_wrapper(self):
+        ctx = self.prepare()
+        ctx.cfg.resume = True
+        ctx.resume_step = 2000
+        names = ('make_train_eval_datasets', 'make_dataloaders', 'make_policy', 'make_pre_post_processors', 'resume_after_prepare')
+        native = types.SimpleNamespace(**{k: mock.Mock() for k in names})
+        restore = native.resume_after_prepare
+        opt = types.SimpleNamespace(state={0: {'step': types.SimpleNamespace(item=lambda: 2000)}},
+                                    param_groups=[{'lr': 6.631457847577869e-05}])
+        scheduler = types.SimpleNamespace(scheduler=types.SimpleNamespace(last_epoch=2000))
+        with self.api.install_training_hooks(native, ctx), contextlib.redirect_stdout(io.StringIO()):
+            native.resume_after_prepare(ctx.cfg, None, self.policy, opt, scheduler)
+        restore.assert_called_once()
+        self.assertIs(native.resume_after_prepare, restore)
+
     def test_check_only_never_imports_native_train_or_constructs_policy(self):
         args = ["--project-root", str(self.project), "--run-name", "test-run", "--check-only"]
         with mock.patch.object(self.api, "_load_apis", return_value=self.apis), mock.patch.object(self.api, "_load_release_helper", return_value=self.helper), mock.patch.object(self.api, "_import_native_train") as native, contextlib.redirect_stdout(io.StringIO()), mock.patch.dict(os.environ):

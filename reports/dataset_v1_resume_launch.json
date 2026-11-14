@@ -1,0 +1,24 @@
+{
+  "run": "smolvla_b601_v1_resume_20261114T032711Z_2506628",
+  "status": "running",
+  "gpu_index": 4,
+  "gpu_uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+  "resume_verification": {
+    "resume_state_verified": true,
+    "step": 2000,
+    "optimizer_steps": [
+      2000
+    ],
+    "scheduler_last_epoch": 2000,
+    "learning_rates": [
+      6.631457847577869e-05
+    ]
+  },
+  "no_occupancy_stop": true,
+  "restored_step": 2000,
+  "total_steps": 5000,
+  "latest_step": 2039,
+  "sample_exact_resume": false,
+  "weighted_sampler_resume": "independent seed42 sequence restarted, distribution preserved",
+  "captured_beijing": "2026-11-14T11:29:04.631635+08:00"
+}
