@@ -7,7 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from b601_vla.sim_env import B601MuJoCoEnv
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--models',nargs='+',default=['base','004000','005000']);p.add_argument('--seeds',nargs='+',type=int,default=[0,1,2]);p.add_argument('--steps',type=int,default=600);p.add_argument('--out',type=Path,default=Path('reports/task1_closed_loop'));p.add_argument('--jitter',type=float,default=.005);p.add_argument('--camera-profile',choices=['dataset','full'],default='dataset');p.add_argument('--actuation-profile',choices=['legacy','seeed_official'],default='seeed_official');p.add_argument('--execution-horizon',type=int,default=10);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser();p.add_argument('--server-url',default='http://127.0.0.1:18065');p.add_argument('--models',nargs='+',default=['base','004000','005000']);p.add_argument('--seeds',nargs='+',type=int,default=[0,1,2]);p.add_argument('--steps',type=int,default=600);p.add_argument('--out',type=Path,default=Path('reports/task1_closed_loop'));p.add_argument('--jitter',type=float,default=.005);p.add_argument('--camera-profile',choices=['dataset','full'],default='dataset');p.add_argument('--actuation-profile',choices=['legacy','seeed_official'],default='seeed_official');p.add_argument('--execution-horizon',type=int,default=10);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     if not 1<=a.execution_horizon<=50:raise ValueError('execution-horizon must be in [1,50]')
     if any(a.out.glob('*_seed*/result.json')):
         raise FileExistsError('Completed results already exist; use a new --out directory')
@@ -24,7 +24,7 @@ def main():
                 while not done:
                     b=io.BytesIO();np.savez_compressed(b,model=model,seed=seed,reset=e.steps==0,state=obs['observation.state'],task=e.task,external=obs['observation.images.external'],wrist=obs['observation.images.wrist'])
                     t=time.perf_counter()
-                    with urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:18065',data=b.getvalue(),method='POST'),timeout=180) as res:result=json.load(res)
+                    with urllib.request.urlopen(urllib.request.Request(a.server_url,data=b.getvalue(),method='POST'),timeout=180) as res:result=json.load(res)
                     latencies.append(time.perf_counter()-t)
                     for action in result['actions'][:a.execution_horizon]:
                         obs,_,terminated,truncated,info=e.step(action)

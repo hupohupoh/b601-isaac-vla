@@ -1,0 +1,19 @@
+{
+  "reference_limit": 1,
+  "models": [
+    "smolvla_004000",
+    "smolvla_005000",
+    "act_004000",
+    "act_005000"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "jitter_m": 0.005,
+  "steps": 900,
+  "fps": 30,
+  "execution_horizon": 50,
+  "note": "Same accepted scene; \u00b15mm initialization jitter; small engineering comparison, not real-world success rate."
+}

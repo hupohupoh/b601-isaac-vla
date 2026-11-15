@@ -1,0 +1,136 @@
+{
+  "smolvla": {
+    "status": "passed",
+    "returncode": 0,
+    "run": "smolvla_b601_purple_20261115T023017Z_2889999",
+    "evaluations": [
+      {
+        "step": 500,
+        "eval_loss": 0.2566
+      },
+      {
+        "step": 1000,
+        "eval_loss": 0.248
+      },
+      {
+        "step": 1500,
+        "eval_loss": 0.1835
+      },
+      {
+        "step": 2000,
+        "eval_loss": 0.1954
+      },
+      {
+        "step": 2500,
+        "eval_loss": 0.1874
+      },
+      {
+        "step": 3000,
+        "eval_loss": 0.1746
+      },
+      {
+        "step": 3500,
+        "eval_loss": 0.1733
+      },
+      {
+        "step": 4000,
+        "eval_loss": 0.1682
+      },
+      {
+        "step": 4500,
+        "eval_loss": 0.1789
+      },
+      {
+        "step": 5000,
+        "eval_loss": 0.1732
+      }
+    ],
+    "best_validation": {
+      "step": 4000,
+      "eval_loss": 0.1682
+    },
+    "checkpoints": [
+      {
+        "step": "004000",
+        "path": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/smolvla_b601_purple_20261115T023017Z_2889999/checkpoints/004000/pretrained_model",
+        "bytes": 1197789256,
+        "sha256": "ec5106566bd9ae1a60cb974e50b1b5622a102f7fc0840c0372b94a9149fd4640",
+        "processors_present": true
+      },
+      {
+        "step": "005000",
+        "path": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/smolvla_b601_purple_20261115T023017Z_2889999/checkpoints/005000/pretrained_model",
+        "bytes": 1197789256,
+        "sha256": "d463322b89b59aff3ff509f7154ae614192c6cd30c2c3b0798a2f46f487e1bbc",
+        "processors_present": true
+      }
+    ]
+  },
+  "act": {
+    "status": "passed",
+    "returncode": 0,
+    "run": "act_b601_purple_train_20261115T023537Z_2944391",
+    "evaluations": [
+      {
+        "step": 500,
+        "eval_loss": 0.337
+      },
+      {
+        "step": 1000,
+        "eval_loss": 0.3103
+      },
+      {
+        "step": 1500,
+        "eval_loss": 0.2827
+      },
+      {
+        "step": 2000,
+        "eval_loss": 0.2815
+      },
+      {
+        "step": 2500,
+        "eval_loss": 0.286
+      },
+      {
+        "step": 3000,
+        "eval_loss": 0.286
+      },
+      {
+        "step": 3500,
+        "eval_loss": 0.2705
+      },
+      {
+        "step": 4000,
+        "eval_loss": 0.2606
+      },
+      {
+        "step": 4500,
+        "eval_loss": 0.2707
+      },
+      {
+        "step": 5000,
+        "eval_loss": 0.2701
+      }
+    ],
+    "best_validation": {
+      "step": 4000,
+      "eval_loss": 0.2606
+    },
+    "checkpoints": [
+      {
+        "step": "004000",
+        "path": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/act_b601_purple_train_20261115T023537Z_2944391/checkpoints/004000/pretrained_model",
+        "bytes": 206503156,
+        "sha256": "1174c1bc9ead094d9c6ce458063ec452ccbef7a79c835dc36264e1b833ca770f",
+        "processors_present": true
+      },
+      {
+        "step": "005000",
+        "path": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/act_b601_purple_train_20261115T023537Z_2944391/checkpoints/005000/pretrained_model",
+        "bytes": 206503156,
+        "sha256": "3dde2afd99687c68f42aaaea43f41918e4c4edc4e26488a2e773afaec1b01e1d",
+        "processors_present": true
+      }
+    ]
+  }
+}

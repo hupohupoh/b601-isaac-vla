@@ -1,0 +1,79 @@
+{
+  "description": "Original ep0 commands, same final actuators and camera-review geometry; hold final action after demo ends; no IK or grasp aids",
+  "frames": 448,
+  "success": false,
+  "lifted": false,
+  "lift_m": 0.0037749933477539688,
+  "grasped": false,
+  "sustained_grasp_s": 0.0,
+  "stable_release_s": 0.0,
+  "steps": 900,
+  "sim_time": 29.99999999999425,
+  "box_position": [
+    0.4107625506527063,
+    0.04179688014161435,
+    0.06951890073616913
+  ],
+  "plate_distance_m": 0.24708452072626813,
+  "actuation_profile": "seeed_official",
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_seeed_actuators_final.xml",
+  "reference_position": [
+    -0.07679449021816254,
+    2.1507192965484482e-16,
+    -0.05585053563117981,
+    0.13089969754219055,
+    -0.0017453292384743712,
+    -0.01745329238474353,
+    -1.8296853805373357e-17
+  ],
+  "reference_velocity": [
+    0.0,
+    1.3877787807814457e-17,
+    0.0,
+    2.168404344971009e-19,
+    0.0,
+    1.0408340855860843e-17,
+    -1.1783498845728204e-18
+  ],
+  "reference_acceleration": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "actual_joint_velocity": [
+    3.3778538666448025e-15,
+    -1.8436894543416137e-23,
+    -1.5816113478411228e-15,
+    3.64873523158874e-15,
+    4.9077765640339927e-17,
+    8.424045994395198e-16
+  ],
+  "total_joint_torque": [
+    2.7755575615628914e-15,
+    -1.1640674943066642,
+    -7.561589115221821,
+    -2.209280583427393,
+    -0.00012840400737648905,
+    0.0003158404561844257
+  ],
+  "max_reference_velocity_rad_s": 1.0,
+  "max_reference_acceleration_rad_s2": 1.0000000000000138,
+  "max_actual_velocity_rad_s": 0.9967650731937268,
+  "max_actual_acceleration_rad_s2": 138.92323856798828,
+  "max_total_joint_torque_nm": [
+    0.6865990599158249,
+    13.082956180927365,
+    8.00943143492584,
+    2.5221581568032105,
+    0.1801636755852299,
+    0.1536476384768438
+  ],
+  "max_servo_tracking_error_rad": 0.2254934294874067,
+  "clipped_action_steps": 0,
+  "max_tracking_error_rad": 1.094224837090378,
+  "max_penetration_m": 0.009579206391778637
+}

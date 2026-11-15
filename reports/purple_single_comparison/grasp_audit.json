@@ -1,0 +1,170 @@
+[
+  {
+    "model": "act_004000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "act_004000",
+    "seed": 1,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "act_004000",
+    "seed": 2,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "act_005000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0032400201710242396,
+    "deepest_contact": [
+      "plate_base",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "act_005000",
+    "seed": 1,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.00324191701317126,
+    "deepest_contact": [
+      "plate_base",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "act_005000",
+    "seed": 2,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0033729768142179775,
+    "deepest_contact": [
+      "plate_base",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.005608872573340806,
+    "deepest_contact": [
+      "plate_base",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 1,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 2,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "smolvla_005000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.006231784430005535,
+    "deepest_contact": [
+      "plate_base",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "smolvla_005000",
+    "seed": 1,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  },
+  {
+    "model": "smolvla_005000",
+    "seed": 2,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0005419415641934461,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "episodes": 12,
+  "finite_states": true,
+  "reference_limits_pass": true,
+  "total_torque_caps_pass": true,
+  "action_replay_endpoint_error_m_max": 0.0,
+  "reference_demo_grasp_pass": false,
+  "inference_cleanup_done": true
+}
