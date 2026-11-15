@@ -1,0 +1,122 @@
+[
+  {
+    "sample": 0,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 1,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 2,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 3,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 4,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 5,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 6,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 7,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 8,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 9,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 10,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 11,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 12,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 13,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 14,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 15,
+    "own_memory_mib": 9644,
+    "own_sm_percent": "-"
+  },
+  {
+    "sample": 16,
+    "own_memory_mib": 11584,
+    "own_sm_percent": "23"
+  },
+  {
+    "sample": 17,
+    "own_memory_mib": 12838,
+    "own_sm_percent": "68"
+  },
+  {
+    "sample": 18,
+    "own_memory_mib": 12852,
+    "own_sm_percent": "94"
+  },
+  {
+    "sample": 19,
+    "own_memory_mib": 12852,
+    "own_sm_percent": "78"
+  },
+  {
+    "sample": 20,
+    "own_memory_mib": 12852,
+    "own_sm_percent": "98"
+  },
+  {
+    "sample": 21,
+    "own_memory_mib": 12852,
+    "own_sm_percent": "83"
+  },
+  {
+    "sample": 22,
+    "own_memory_mib": 12852,
+    "own_sm_percent": "85"
+  },
+  {
+    "sample": 23,
+    "own_memory_mib": 12852,
+    "own_sm_percent": "75"
+  }
+]

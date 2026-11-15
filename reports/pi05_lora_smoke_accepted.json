@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "smoke_run": "pi05_b601_purple_lora_smoke_20261115T073904Z_1966371",
+  "checkpoint": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/pi05_b601_purple_lora_smoke_20261115T073904Z_1966371/checkpoints/000020/pretrained_model",
+  "adapter_tensor_count": 80,
+  "adapter_reload_exact": true,
+  "saved_processors_loaded": true,
+  "gpu_forward_backward_smoke_passed": true,
+  "validation_loss": 0.282,
+  "last_training_log": "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 20/20 [01:12<00:00,  1.45s/step]INFO 2026-11-15 02:45:52 ot_train.py:894 step:20 smpl:160 ep:0 epch:0.00 loss:0.273 grdn:0.060 lr:2.4e-05 data_s:0.007 prep_s:0.004 updt_s:1.441 step_s:1.454 smp/s:6 mem_gb:11.46",
+  "source_id": 1,
+  "train_episodes": 90,
+  "val_episodes": 10,
+  "batch_size": 8,
+  "workers": 8,
+  "rank": 16
+}
