@@ -7,14 +7,14 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from b601_vla.sim_env import B601MuJoCoEnv
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--server-url',default='http://127.0.0.1:18065');p.add_argument('--models',nargs='+',default=['base','004000','005000']);p.add_argument('--seeds',nargs='+',type=int,default=[0,1,2]);p.add_argument('--steps',type=int,default=600);p.add_argument('--out',type=Path,default=Path('reports/task1_closed_loop'));p.add_argument('--jitter',type=float,default=.005);p.add_argument('--camera-profile',choices=['dataset','full'],default='dataset');p.add_argument('--actuation-profile',choices=['legacy','seeed_official'],default='seeed_official');p.add_argument('--execution-horizon',type=int,default=10);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser();p.add_argument('--scene',type=Path);p.add_argument('--server-url',default='http://127.0.0.1:18065');p.add_argument('--models',nargs='+',default=['base','004000','005000']);p.add_argument('--seeds',nargs='+',type=int,default=[0,1,2]);p.add_argument('--steps',type=int,default=600);p.add_argument('--out',type=Path,default=Path('reports/task1_closed_loop'));p.add_argument('--jitter',type=float,default=.005);p.add_argument('--camera-profile',choices=['dataset','full'],default='dataset');p.add_argument('--actuation-profile',choices=['legacy','seeed_official'],default='seeed_official');p.add_argument('--execution-horizon',type=int,default=10);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     if not 1<=a.execution_horizon<=50:raise ValueError('execution-horizon must be in [1,50]')
     if any(a.out.glob('*_seed*/result.json')):
         raise FileExistsError('Completed results already exist; use a new --out directory')
     summaries=[]
     for model in a.models:
         for seed in a.seeds:
-            e=B601MuJoCoEnv(jitter=a.jitter,max_steps=a.steps,camera_profile=a.camera_profile,actuation_profile=a.actuation_profile);obs,info=e.reset(seed=seed)
+            e=B601MuJoCoEnv(scene=a.scene,jitter=a.jitter,max_steps=a.steps,camera_profile=a.camera_profile,actuation_profile=a.actuation_profile);obs,info=e.reset(seed=seed)
             directory=a.out/f'{model}_seed{seed}';directory.mkdir(exist_ok=True)
             writers={cam:cv2.VideoWriter(str(directory/f'{cam}.mp4'),cv2.VideoWriter_fourcc(*'mp4v'),30,(640,480)) for cam in ('external','wrist')}
             if not all(w.isOpened() for w in writers.values()):raise RuntimeError('Video writer unavailable')

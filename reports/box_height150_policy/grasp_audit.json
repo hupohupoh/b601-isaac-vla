@@ -1,0 +1,16 @@
+[
+  {
+    "model": "smolvla_004000",
+    "seed": 0,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.007286992127917378,
+    "deepest_contact": [
+      "purple_box_geom",
+      "gripper_base_collision"
+    ],
+    "action_replay_error_m": 0.0
+  }
+]

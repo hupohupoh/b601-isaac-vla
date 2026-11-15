@@ -1,0 +1,43 @@
+{
+  "reference_limit": 1,
+  "source_episode": 0,
+  "original_source_episode": 0,
+  "demo_frames": 448,
+  "simulation_frames": 900,
+  "jitter_m": 0.005,
+  "seed": 0,
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_box_height150.xml",
+  "policy_recording": "reports\\box_height150_policy\\smolvla_004000_seed0",
+  "policy": "single-task SmolVLA 004000",
+  "columns": [
+    "demonstration commands through native actuators",
+    "SmolVLA closed loop",
+    "real demonstration cameras"
+  ],
+  "direct_qpos_replay": false,
+  "demo_end": "hold last action; continue actual physics",
+  "real_end": "freeze final real frame",
+  "verification": {
+    "six_views.mp4": {
+      "frames": 900,
+      "fps": "30",
+      "codec": "h264"
+    },
+    "demo_physics_external.mp4": {
+      "frames": 900,
+      "fps": "30",
+      "codec": "h264"
+    },
+    "demo_physics_wrist.mp4": {
+      "frames": 900,
+      "fps": "30",
+      "codec": "h264"
+    }
+  },
+  "box_height_m": 0.105,
+  "original_box_height_m": 0.07,
+  "bottom_z_unchanged_m": 0.035,
+  "mass_unchanged_kg": 0.04,
+  "inference_device": "cpu",
+  "note": "New model inference on taller geometry; prior recording used CUDA, so not a strict cross-device stochastic ablation."
+}

@@ -1,5 +1,5 @@
 """Record real demonstration commands through native actuators, beside a policy and real cameras."""
-import os,sys,json
+import os,sys,json,argparse
 from pathlib import Path
 os.environ['B601_REFERENCE_LIMIT']='1'
 import av,cv2,numpy as np
@@ -10,10 +10,11 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 def main():
-    out=ROOT/'reports/demo_smolvla_real_comparison';out.mkdir(exist_ok=True)
+    parser=argparse.ArgumentParser();parser.add_argument('--out',type=Path,default=ROOT/'reports/demo_smolvla_real_comparison');parser.add_argument('--policy',type=Path,default=ROOT/'reports/purple_single_comparison/smolvla_004000_seed0');args=parser.parse_args()
+    out=args.out;out.mkdir(parents=True,exist_ok=True)
     output=out/'six_views.mp4'
     if output.exists():raise FileExistsError('Completed comparison already exists')
-    policy=ROOT/'reports/purple_single_comparison/smolvla_004000_seed0'
+    policy=args.policy
     result=json.loads((policy/'result.json').read_text())
     real={}
     for cam in ['external','wrist']:
