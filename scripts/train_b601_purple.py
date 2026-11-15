@@ -30,11 +30,18 @@ def single_helper(args):
         if a.shape[1]!=7 or not np.isfinite(a).all():raise ValueError('Bad numeric features')
         stats[key]={'min':a.min(0),'max':a.max(0),'mean':a.mean(0),'std':a.std(0),'count':np.array([len(a)])}
         for quantile in [.01,.10,.50,.90,.99]:stats[key][f'q{round(quantile*100):02d}']=np.quantile(a,quantile,axis=0)
+    def numeric_tree(value):
+        # Arrow nested list columns may contain object arrays of arrays.
+        if isinstance(value,np.ndarray):
+            return numeric_tree(value.tolist())
+        if isinstance(value,(list,tuple)):
+            return [numeric_tree(item) for item in value]
+        return float(value)
     # Aggregate only this task's training episodes for visual statistics.
     train_meta=selected[selected.episode_index.isin(train_ids)]
     for cam in ['external','wrist']:
         key='observation.images.'+cam;prefix='stats/'+key+'/'
-        values=lambda name:[np.asarray(v,dtype=float).tolist() for v in train_meta[prefix+name]]
+        values=lambda name:[numeric_tree(v) for v in train_meta[prefix+name]]
         means=np.array(values('mean'));stds=np.array(values('std'));weights=np.array([np.asarray(v).item() for v in train_meta[prefix+'count']]);weights=weights/weights.sum()
         mean=np.average(means,axis=0,weights=weights)
         stats[key]={'mean':mean,'std':np.sqrt(np.maximum(0,np.average(stds**2+means**2,axis=0,weights=weights)-mean**2)),
