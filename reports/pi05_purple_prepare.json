@@ -1,0 +1,130 @@
+{
+  "status": "cpu_check_passed",
+  "check_only": true,
+  "project_root": "/data/user/wangminghang/sirui_pj/b601_isaac_vla",
+  "release_root": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/datasets/b601_dataset_v1",
+  "native_config_json": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/reports/training_plans/pi05_b601_purple_prepare.train_config.json",
+  "native_eval_split_is_manifest_marker_only": true,
+  "steps_cap": 5000,
+  "resume_supported": true,
+  "resume_checkpoint": null,
+  "resume_step": 0,
+  "sample_exact_resume": false,
+  "multi_gpu_supported": false,
+  "training_launch_requirement": "Coordinating gpu_guard launcher; UUID validation is not a GPU reservation",
+  "checks": {
+    "state_dim": 7,
+    "action_dim": 7,
+    "camera_keys": [
+      "observation.images.external",
+      "observation.images.wrist"
+    ],
+    "train_frames": 60354,
+    "val_frames": 6386,
+    "source_probability_mass": {
+      "1": 1.0000000000000009
+    },
+    "validation_selection": {
+      "seed": 42,
+      "frames_per_source": 160,
+      "source_frame_counts": {
+        "1": 160
+      },
+      "task_frame_counts": {
+        "1": 160
+      },
+      "sample_count": 160,
+      "replacement_for_short_tasks": false
+    },
+    "shift": {
+      "passed": true,
+      "delta_timestamps": [
+        0.0,
+        0.03333333333333333,
+        0.06666666666666667,
+        0.1,
+        0.13333333333333333,
+        0.16666666666666666,
+        0.2,
+        0.23333333333333334,
+        0.26666666666666666,
+        0.3,
+        0.3333333333333333,
+        0.36666666666666664,
+        0.4,
+        0.43333333333333335,
+        0.4666666666666667,
+        0.5,
+        0.5333333333333333,
+        0.5666666666666667,
+        0.6,
+        0.6333333333333333,
+        0.6666666666666666,
+        0.7,
+        0.7333333333333333,
+        0.7666666666666667,
+        0.8,
+        0.8333333333333334,
+        0.8666666666666667,
+        0.9,
+        0.9333333333333333,
+        0.9666666666666667,
+        1.0,
+        1.0333333333333334,
+        1.0666666666666667,
+        1.1,
+        1.1333333333333333,
+        1.1666666666666667,
+        1.2,
+        1.2333333333333334,
+        1.2666666666666666,
+        1.3,
+        1.3333333333333333,
+        1.3666666666666667,
+        1.4,
+        1.4333333333333333,
+        1.4666666666666666,
+        1.5,
+        1.5333333333333334,
+        1.5666666666666667,
+        1.6,
+        1.6333333333333333
+      ],
+      "boundary_checks": [
+        {
+          "train_row": 0,
+          "episode_index": 0,
+          "padded_steps": 0
+        },
+        {
+          "train_row": 447,
+          "episode_index": 0,
+          "padded_steps": 49
+        },
+        {
+          "train_row": 60353,
+          "episode_index": 99,
+          "padded_steps": 49
+        }
+      ],
+      "labels_changed": false
+    },
+    "policy_loader_plan": {
+      "architecture": "PI05",
+      "strict": true,
+      "assets": {
+        "model_config": false,
+        "model_weights": false,
+        "tokenizer": false
+      },
+      "scope": "Data/config CPU check only; model loading and forward/backward NOT tested",
+      "ready_for_training": false,
+      "quantiles": "single-task train-only q01/q99",
+      "relative_actions": false,
+      "empty_cameras": 1,
+      "gradient_checkpointing": true
+    },
+    "large_model_constructed": false,
+    "optimizer_updates": 0
+  }
+}
