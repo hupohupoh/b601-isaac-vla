@@ -1,0 +1,89 @@
+[
+  {
+    "model": "smolvla_004000",
+    "seed": 0,
+    "jitter_m": 0.005,
+    "camera_profile": "dataset",
+    "execution_horizon": 50,
+    "inference_device": "cpu",
+    "inference_threads": 8,
+    "success": false,
+    "lifted": true,
+    "lift_m": 0.09213451740099098,
+    "grasped": true,
+    "sustained_grasp_s": 1.2666666666666673,
+    "stable_release_s": 0.0,
+    "steps": 900,
+    "sim_time": 29.99999999999425,
+    "box_position": [
+      0.4396631776946015,
+      -0.015633750054363252,
+      0.10949865523699016
+    ],
+    "plate_distance_m": 0.2694406300253288,
+    "actuation_profile": "seeed_official",
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_height150mm_camera_upright.xml",
+    "reference_position": [
+      0.21214897092583912,
+      -1.4870536446156337,
+      -1.0105537111418548,
+      0.21493695899554122,
+      0.3686665386232922,
+      -0.6663038009347387,
+      0.028257987456609113
+    ],
+    "reference_velocity": [
+      -0.20139170502427267,
+      -0.2801937403172864,
+      -0.05573192429218703,
+      -0.14913620083811593,
+      -0.014217325926687854,
+      -0.29002090228625793,
+      0.009161384205280154
+    ],
+    "reference_acceleration": [
+      0.0,
+      -1.0,
+      0.0,
+      -1.0,
+      0.0,
+      -1.0,
+      -0.018860017320162303
+    ],
+    "actual_joint_velocity": [
+      -0.14971588843312142,
+      -0.25186536816736754,
+      -0.004157092061808799,
+      -0.10068715989264813,
+      -0.031201003799649747,
+      -0.13481081795570773
+    ],
+    "total_joint_torque": [
+      -0.17774380066261886,
+      6.256062331282365,
+      -7.41856296595658,
+      -1.8881141839422804,
+      0.19162141062626817,
+      -0.11065033623142188
+    ],
+    "max_reference_velocity_rad_s": 0.7697993159072309,
+    "max_reference_acceleration_rad_s2": 1.0,
+    "max_actual_velocity_rad_s": 0.6688956850060384,
+    "max_actual_acceleration_rad_s2": 138.9231952788926,
+    "max_total_joint_torque_nm": [
+      1.0296218335760763,
+      10.08687377349753,
+      8.093410565616196,
+      2.319053907311167,
+      0.4653215411056089,
+      0.20210180746650408
+    ],
+    "max_servo_tracking_error_rad": 0.26074188815831056,
+    "clipped_action_steps": 31,
+    "max_tracking_error_rad": 0.6171081007906174,
+    "max_penetration_m": 0.01284467985782009,
+    "wall_s": 118.09401950007305,
+    "requests": 18,
+    "mean_request_s": 5.683171883303051
+  }
+]

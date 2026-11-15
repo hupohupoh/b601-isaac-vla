@@ -1,0 +1,12 @@
+{
+  "reference_limit": 1,
+  "box_height_m": 0.15,
+  "bottom_z_m": 0.035,
+  "seed": 0,
+  "jitter_m": 0.005,
+  "steps": 900,
+  "execution_horizon": 50,
+  "model": "smolvla_004000",
+  "inference_device": "cpu",
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_height150mm_camera_upright.xml"
+}
