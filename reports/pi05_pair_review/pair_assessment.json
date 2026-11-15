@@ -1,0 +1,63 @@
+{
+  "decision": "Suitable candidate pair, but do not launch naive shared-DM-action training before reference/tool mapping verification",
+  "sources": [
+    {
+      "id": 1,
+      "repo": "Harshmuriki/rebot_pick_place_wrist_v3",
+      "episodes": 100,
+      "frames": 66740,
+      "train_episodes": 90,
+      "train_frames": 60354,
+      "val_episodes": 10,
+      "val_frames": 6386
+    },
+    {
+      "id": 2,
+      "repo": "bowenszhu/rebot-b601-t1-pick-place",
+      "episodes": 50,
+      "frames": 43607,
+      "train_episodes": 45,
+      "train_frames": 39437,
+      "val_episodes": 5,
+      "val_frames": 4170
+    }
+  ],
+  "total_episodes": 150,
+  "total_frames": 110347,
+  "train_episodes": 135,
+  "train_frames": 99791,
+  "val_episodes": 15,
+  "val_frames": 10556,
+  "source2": {
+    "robot": "B601-RS",
+    "reference": "profile08; raw minus reference; private rig repository",
+    "tool_length_measured_cm": 24,
+    "original_camera_mapping": {
+      "scene": "external",
+      "wrist": "wrist"
+    },
+    "protocol_url": "https://github.com/bowenszhu/rebot-il-vla-benchmark/blob/main/protocols/t1_protocol.json",
+    "private_reference_evidence": "https://github.com/bowenszhu/rebot-il-vla-benchmark/blob/main/rebot_bench/rig.py"
+  },
+  "processed_action_ranges_rad": {
+    "source1_j2": [
+      -2.9671,
+      0.0017
+    ],
+    "source1_j3": [
+      -3.4907,
+      0.0122
+    ],
+    "source2_j2": [
+      -0.0025,
+      2.343
+    ],
+    "source2_j3": [
+      -0.0111,
+      2.2457
+    ]
+  },
+  "range_interpretation": "Evidence of different reference conventions; not sufficient alone to identify a safe sign/offset transform",
+  "recommended_training": "PI05 LoRA, retain two task strings; initially 50/50 source sampling; per-source validation; mapping gate before formal training",
+  "formal_training_started": false
+}

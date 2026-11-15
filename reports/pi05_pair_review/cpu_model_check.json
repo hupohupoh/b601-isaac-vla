@@ -1,0 +1,19 @@
+{
+  "strict_pretrained_load": true,
+  "total_parameters": 4144757520,
+  "trainable_parameters": 1352704,
+  "trainable_percent": 0.03263650511453804,
+  "dtypes": {
+    "torch.bfloat16": 255,
+    "torch.float32": 638
+  },
+  "processor_loaded": true,
+  "normalized_action_shape": [
+    1,
+    50,
+    7
+  ],
+  "elapsed_s": 162.7918967679143,
+  "gpu_used": false,
+  "forward_backward_tested": false
+}
