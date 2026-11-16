@@ -1,0 +1,107 @@
+{
+  "reference_limit": 1,
+  "box_height_m": 0.15,
+  "reference_pose": "previous SmolVLA actual state frame60 (t=2.03s), preview kinematics only; rollout initial state unchanged",
+  "direction_definition": "left = negative image u; back = negative image v (away from fingers) at fixed reference wrist pose",
+  "anchor_previous_seed": 0,
+  "anchor_previous_jitter_m": 0.005,
+  "reference_wrist_uv": [
+    421.61782693944014,
+    253.2460461089227
+  ],
+  "world_left_xy": [
+    -0.025369640525710318,
+    0.9996781388725055
+  ],
+  "world_back_xy": [
+    0.9932244415338102,
+    0.11621191307198667
+  ],
+  "positions": [
+    {
+      "id": 1,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p1.xml",
+      "position_m": [
+        0.4109157047879,
+        0.04067717056165148,
+        0.11000000000000006
+      ],
+      "left_m": 0.0,
+      "back_m": 0.0,
+      "reference_wrist_uv": [
+        421.61782693944014,
+        253.2460461089227
+      ]
+    },
+    {
+      "id": 2,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p2.xml",
+      "position_m": [
+        0.4274306327071106,
+        0.05592471748540975,
+        0.11000000000000006
+      ],
+      "left_m": 0.013280077182554115,
+      "back_m": 0.016966798236924027,
+      "reference_wrist_uv": [
+        398.5203429829802,
+        231.39637140642185
+      ]
+    },
+    {
+      "id": 3,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p3.xml",
+      "position_m": [
+        0.4184332306300634,
+        0.060117217832048625,
+        0.11000000000000006
+      ],
+      "left_m": 0.01851147081351834,
+      "back_m": 0.008041641816596999,
+      "reference_wrist_uv": [
+        388.9913511542752,
+        242.75172416747174
+      ]
+    },
+    {
+      "id": 4,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p4.xml",
+      "position_m": [
+        0.4217880704687769,
+        0.07291573705809275,
+        0.11000000000000006
+      ],
+      "left_m": 0.030884712206918467,
+      "back_m": 0.011735413709016835,
+      "reference_wrist_uv": [
+        368.21092042286455,
+        238.22041836805556
+      ]
+    },
+    {
+      "id": 5,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p5.xml",
+      "position_m": [
+        0.43951632838111837,
+        0.05793250435916684,
+        0.11000000000000006
+      ],
+      "left_m": 0.013872213945765485,
+      "back_m": 0.02915006464159046,
+      "reference_wrist_uv": [
+        398.0834308162419,
+        216.62942621806008
+      ]
+    }
+  ],
+  "round_seeds": [
+    101,
+    202
+  ],
+  "model": "smolvla_004000",
+  "steps": 900,
+  "fps": 30,
+  "execution_horizon": 50,
+  "jitter_m": 0,
+  "note": "Same five positions in both rounds. New model noise seed per round; no extra position jitter. Direction constraint is placement at reference pose, not guaranteed after robot motion."
+}

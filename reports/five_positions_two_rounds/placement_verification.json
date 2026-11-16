@@ -1,0 +1,6 @@
+{
+  "reference_wrist_projection_not_right_or_forward": true,
+  "minimum_position_separation_m": 0.008,
+  "only_box_initial_position_changed": true,
+  "two_rounds_same_positions": true
+}

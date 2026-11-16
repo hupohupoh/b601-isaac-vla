@@ -1,0 +1,25 @@
+{
+  "episodes": 10,
+  "all_states_finite": true,
+  "reference_and_torque_limits_pass": true,
+  "all_action_replay_endpoint_errors_m": 0,
+  "videos": {
+    "round_1_ten_views.mp4": {
+      "frames": 900,
+      "fps": 30,
+      "size": [
+        3200,
+        1080
+      ]
+    },
+    "round_2_ten_views.mp4": {
+      "frames": 900,
+      "fps": 30,
+      "size": [
+        3200,
+        1080
+      ]
+    }
+  },
+  "own_service_cleanup_done": true
+}

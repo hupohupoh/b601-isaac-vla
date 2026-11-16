@@ -1,0 +1,152 @@
+[
+  {
+    "model": "smolvla_004000",
+    "seed": 101,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.0066473346752598935,
+    "deepest_contact": [
+      "purple_box_geom",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p1"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 202,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.011742721461812248,
+    "deepest_contact": [
+      "purple_box_geom",
+      "gripper_base_collision"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p1"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 101,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.010555608638655234,
+    "deepest_contact": [
+      "plate_base",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p2"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 202,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.7999999999999999,
+    "grasped": true,
+    "strict_success": false,
+    "deepest_penetration_m": 0.009760192110233953,
+    "deepest_contact": [
+      "purple_box_geom",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p2"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 101,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.36666666666666664,
+    "grasped": true,
+    "strict_success": false,
+    "deepest_penetration_m": 0.010839490684001621,
+    "deepest_contact": [
+      "plate_base",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p3"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 202,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.01035570228901235,
+    "deepest_contact": [
+      "desk_surface",
+      "purple_box_geom"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p3"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 101,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.006995763091357763,
+    "deepest_contact": [
+      "purple_box_geom",
+      "gripper_base_collision"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p4"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 202,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.011042385945620861,
+    "deepest_contact": [
+      "purple_box_geom",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p4"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 101,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.3333333333333333,
+    "grasped": true,
+    "strict_success": false,
+    "deepest_penetration_m": 0.012216455455534942,
+    "deepest_contact": [
+      "purple_box_geom",
+      "finger_right_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p5"
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 202,
+    "geometric_success": false,
+    "sustained_grasp_s": 0.0,
+    "grasped": false,
+    "strict_success": false,
+    "deepest_penetration_m": 0.013536340642809343,
+    "deepest_contact": [
+      "purple_box_geom",
+      "finger_left_rubber_pad"
+    ],
+    "action_replay_error_m": 0.0,
+    "position": "p5"
+  }
+]
