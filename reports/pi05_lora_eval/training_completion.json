@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "elapsed_s": 6633.677,
+  "run": "pi05_b601_purple_lora_train_20261115T075029Z_2002597",
+  "evaluations": [
+    {
+      "step": 500,
+      "loss": 0.0839
+    },
+    {
+      "step": 1000,
+      "loss": 0.0598
+    },
+    {
+      "step": 1500,
+      "loss": 0.0537
+    },
+    {
+      "step": 2000,
+      "loss": 0.054
+    },
+    {
+      "step": 2500,
+      "loss": 0.0558
+    },
+    {
+      "step": 3000,
+      "loss": 0.0483
+    },
+    {
+      "step": 3500,
+      "loss": 0.047
+    },
+    {
+      "step": 4000,
+      "loss": 0.0472
+    },
+    {
+      "step": 4500,
+      "loss": 0.0498
+    },
+    {
+      "step": 5000,
+      "loss": 0.0478
+    }
+  ],
+  "best": {
+    "step": 3500,
+    "loss": 0.047
+  },
+  "final": {
+    "step": 5000,
+    "loss": 0.0478
+  },
+  "checkpoint_checks": [
+    {
+      "step": 3500,
+      "path": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/pi05_b601_purple_lora_train_20261115T075029Z_2002597/checkpoints/003500/pretrained_model",
+      "adapter_tensors": 80,
+      "adapter_bytes": 5424240,
+      "adapter_sha256": "24d14eb7f990ba4eb2c44de3004fd127b0a64510108d09f82f7dff029782615a",
+      "finite": true,
+      "saved_processors": true
+    },
+    {
+      "step": 5000,
+      "path": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/pi05_b601_purple_lora_train_20261115T075029Z_2002597/checkpoints/005000/pretrained_model",
+      "adapter_tensors": 80,
+      "adapter_bytes": 5424240,
+      "adapter_sha256": "35ef31ae6ad840349169f808bba7a01fa4719a526028dce42c87323b69c4638d",
+      "finite": true,
+      "saved_processors": true
+    }
+  ],
+  "training_final_metadata": {
+    "step": 5000,
+    "dp_world_size": 1,
+    "batch_size": 8,
+    "grad_accum_steps": 1,
+    "mixed_precision": "bf16",
+    "parallelism": {
+      "dp_replicate": 1,
+      "dp_shard": 1,
+      "ring_degree": 1,
+      "ulysses_degree": 1
+    }
+  },
+  "physical_success_not_implied": true
+}

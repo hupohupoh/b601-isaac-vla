@@ -1,0 +1,12 @@
+{
+  "rollouts": 6,
+  "saved_action_replay_max_error_m": 0.0,
+  "finite_states": true,
+  "reference_limits_pass": true,
+  "total_torque_caps_pass": true,
+  "videos_verified_frames": 900,
+  "videos_verified_fps": 30,
+  "videos_codec": "h264",
+  "native_demo_success": false,
+  "inference_cleanup_done": true
+}

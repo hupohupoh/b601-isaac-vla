@@ -1,5 +1,5 @@
 {
-  "status": "running",
+  "status": "complete",
   "run": "pi05_b601_purple_lora_train_20261115T075029Z_2002597",
   "pid": 2002965,
   "gpu_uuid": "GPU-ff6331c7-ae4d-c456-f7ec-e01e01020d26",
@@ -9,6 +9,9 @@
   "workers": 8,
   "rank": 16,
   "max_shared_util_percent": 4,
-  "checked_step": 52,
-  "last_training_log": "Training:   1%|          | 50/5000 [01:49<1:42:23,  1.24s/step]INFO 2026-11-15 02:55:38 ot_train.py:894 step:50 smpl:400 ep:1 epch:0.01 loss:0.307 grdn:0.065 lr:9.3e-06 data_s:0.007 prep_s:0.005 updt_s:1.213 step_s:1.226 smp/s:7 mem_gb:11.46"
+  "checked_step": 5000,
+  "last_training_log": "Training: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 5000/5000 [1:47:14<00:00,  1.10s/step]INFO 2026-11-15 04:41:03 ot_train.py:894 step:5K smpl:40K ep:60 epch:0.66 loss:0.046 grdn:0.155 lr:1.0e-05 data_s:0.007 prep_s:0.003 updt_s:1.094 step_s:1.106 smp/s:7 mem_gb:11.52",
+  "final_eval_loss": 0.0478,
+  "best_eval_loss": 0.047,
+  "best_step": 3500
 }

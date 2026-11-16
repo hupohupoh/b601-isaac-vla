@@ -1,0 +1,19 @@
+{
+  "reference_limit": 1,
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_height150mm_camera_upright.xml",
+  "models": [
+    "pi05_003500",
+    "pi05_005000"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "jitter_m": 0.005,
+  "steps": 900,
+  "execution_horizon": 50,
+  "height_m": 0.15,
+  "camera": "upright external revision",
+  "note": "Six engineering rollouts, not real-world success benchmark"
+}

@@ -1,0 +1,39 @@
+{
+  "reference_limit": 1,
+  "source_episode": 0,
+  "original_source_episode": 0,
+  "demo_frames": 448,
+  "simulation_frames": 900,
+  "jitter_m": 0.005,
+  "seed": 0,
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_task1_height150mm_camera_upright.xml",
+  "policy_recording": "reports\\pi05_lora_eval\\pi05_003500_seed0",
+  "policy_frames": 900,
+  "policy_end": "freeze final frame if episode ended early",
+  "policy": "Pi0.5 LoRA 3500",
+  "columns": [
+    "demonstration commands through native actuators",
+    "Pi0.5 LoRA 3500 closed loop",
+    "real demonstration cameras"
+  ],
+  "direct_qpos_replay": false,
+  "demo_end": "hold last action; continue actual physics",
+  "real_end": "freeze final real frame",
+  "verification": {
+    "six_views.mp4": {
+      "frames": 900,
+      "fps": "30",
+      "codec": "h264"
+    },
+    "demo_physics_external.mp4": {
+      "frames": 900,
+      "fps": "30",
+      "codec": "h264"
+    },
+    "demo_physics_wrist.mp4": {
+      "frames": 900,
+      "fps": "30",
+      "codec": "h264"
+    }
+  }
+}
