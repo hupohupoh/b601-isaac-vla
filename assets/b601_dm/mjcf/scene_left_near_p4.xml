@@ -1,0 +1,227 @@
+<mujoco model="b601_task1_seeed_native_servo_final">
+  <compiler angle="radian" coordinate="local" eulerseq="xyz" meshdir="../meshes" />
+  <option timestep="0.002" gravity="0 0 -9.81" iterations="100" noslip_iterations="20" integrator="implicitfast" />
+
+  <visual>
+    <headlight diffuse=".15 .15 .15" ambient=".2 .2 .2" specular="0.15 0.15 0.15" />
+    <rgba haze="0.15 0.18 0.20 1" />
+    <global azimuth="135" elevation="-25" />
+  </visual>
+
+  <asset>
+
+    <mesh name="base_link_mesh" file="collision/base_link.STL" />
+    <mesh name="link1_mesh" file="collision/link1.STL" />
+    <mesh name="link2_mesh" file="collision/link2.STL" />
+    <mesh name="link3_mesh" file="collision/link3.STL" />
+    <mesh name="link4_mesh" file="collision/link4.STL" />
+    <mesh name="link5_mesh" file="collision/link5.STL" />
+    <mesh name="link6_mesh" file="collision/link6.STL" />
+    <mesh name="gripper_base_mesh" file="collision/gripper_base.stl" />
+
+
+    <mesh name="left_finger_front_mesh" file="mujoco_collision/left_finger_front.stl" />
+    <mesh name="left_finger_mid_mesh" file="mujoco_collision/left_finger_mid.stl" />
+    <mesh name="left_finger_rear_mesh" file="mujoco_collision/left_finger_rear.stl" />
+    <mesh name="right_finger_front_mesh" file="mujoco_collision/right_finger_front.stl" />
+    <mesh name="right_finger_mid_mesh" file="mujoco_collision/right_finger_mid.stl" />
+    <mesh name="right_finger_rear_mesh" file="mujoco_collision/right_finger_rear.stl" />
+
+
+    <mesh name="left_finger_carriage_mesh" file="shared/colored_left_finger_carriage_grey.stl" />
+    <mesh name="left_finger_stop_mesh" file="shared/colored_left_finger_travel_stop_yellow.stl" />
+    <mesh name="right_finger_carriage_mesh" file="shared/colored_right_finger_carriage_grey.stl" />
+    <mesh name="right_finger_stop_mesh" file="shared/colored_right_finger_travel_stop_yellow.stl" />
+
+
+    <mesh name="base_link_matte_black" file="visual/colored_base_link_matte_black.stl" />
+    <mesh name="base_link_silver_trim" file="visual/colored_base_link_silver_trim.stl" />
+    <mesh name="link1_anodized_grey" file="visual/colored_link1_anodized_grey.stl" />
+    <mesh name="link1_matte_black" file="visual/colored_link1_matte_black.stl" />
+    <mesh name="link2_anodized_grey" file="visual/colored_link2_anodized_grey.stl" />
+    <mesh name="link2_matte_black" file="visual/colored_link2_matte_black.stl" />
+    <mesh name="link2_seeed_yellow" file="visual/colored_link2_seeed_yellow.stl" />
+    <mesh name="link3_anodized_grey" file="visual/colored_link3_anodized_grey.stl" />
+    <mesh name="link3_matte_black" file="visual/colored_link3_matte_black.stl" />
+    <mesh name="link3_seeed_yellow" file="visual/colored_link3_seeed_yellow.stl" />
+    <mesh name="link4_anodized_grey" file="visual/colored_link4_anodized_grey.stl" />
+    <mesh name="link4_matte_black" file="visual/colored_link4_matte_black.stl" />
+    <mesh name="link4_seeed_yellow" file="visual/colored_link4_seeed_yellow.stl" />
+    <mesh name="link5_anodized_grey" file="visual/colored_link5_anodized_grey.stl" />
+    <mesh name="link5_matte_black" file="visual/colored_link5_matte_black.stl" />
+    <mesh name="link6_matte_black" file="visual/colored_link6_matte_black.stl" />
+    <mesh name="gripper_base_metal" file="visual/colored_gripper_base_metal.stl" />
+    <mesh name="gripper_base_seeed_yellow" file="visual/colored_gripper_base_seeed_yellow.stl" />
+    <mesh name="left_finger_finger_black" file="visual/colored_left_finger_finger_black.stl" />
+    <mesh name="right_finger_finger_black" file="visual/colored_right_finger_finger_black.stl" />
+
+
+    <material name="matte_black" rgba="0.18 0.18 0.18 1" />
+    <material name="hardware_black" rgba="0.08 0.08 0.08 1" />
+    <material name="metal_silver" rgba="0.75 0.77 0.78 1" />
+    <material name="anodized_grey" rgba="0.48 0.50 0.52 1" />
+    <material name="seeed_yellow" rgba="0.95 0.76 0.12 1" />
+    <material name="orange_pad" rgba="0.95 0.42 0.10 1" />
+
+    <texture name="floor_wood" type="2d" builtin="flat" rgb1="0.86 0.75 0.58" width="512" height="512" />
+    <material name="table_wood_mat" texture="review_wood" specular="0.1" roughness="0.8" texrepeat="4 4" />
+    <material name="tape_yellow_mat" rgba="0.96 0.88 0.15 1" />
+    <material name="purple_box_mat" rgba="0.28 0.18 0.40 1" specular="0.2" roughness="0.6" />
+    <material name="white_plate_mat" rgba="0.94 0.94 0.96 1" specular="0.3" roughness="0.4" />
+    <material name="plate_rim_mat" rgba="0.20 0.40 0.75 1" />
+  <texture name="review_wood" type="2d" file="../textures/review_wood.png" /><texture name="review_plate" type="2d" file="../textures/review_plate.png" /><texture name="review_box" type="2d" file="../textures/review_box.png" /><material name="review_plate_mat" texture="review_plate" rgba="1 1 1 1" specular=".05" /><material name="review_box_mat" texture="review_box" rgba="1 1 1 1" specular=".05" /></asset>
+
+  <default>
+    <joint damping="0.8" armature="0.01" limited="true" />
+    <geom contype="0" conaffinity="0" friction="0.8 0.1 0.1" solref=".006 1" />
+  </default>
+
+  <worldbody>
+
+    <light name="top_light" pos="0.35 0.0 1.6" dir="0 0 -1" diffuse=".35 .35 .35" specular="0.2 0.2 0.2" />
+    <light name="side_light" pos="0.1 -0.8 1.2" dir="0.3 0.8 -0.8" diffuse=".15 .15 .15" />
+
+
+    <geom name="desk_surface" type="plane" size="1.2 1.2 0.02" pos="0.35 0 0.035" material="table_wood_mat" contype="1" conaffinity="1" friction="1.2 0.1 0.01" />
+
+
+    <body name="white_plate" pos="0.5994642063709991 0.20130376247496234 .037">
+      <geom name="plate_base" type="cylinder" size=".15 .004" material="review_plate_mat" contype="1" conaffinity="1" friction="1.0 0.1 0.01" />
+      <site name="plate_center" pos="0 0 0.008" size="0.01" rgba="0 1 0 0" />
+    <geom name="plate_rim_0" type="capsule" size=".003" fromto="0.151 0.0 0.01 0.14970817406744535 0.019709455025227786 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_1" type="capsule" size=".003" fromto="0.14970817406744535 0.019709455025227786 0.01 0.14585479976964932 0.03908167581048063 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_2" type="capsule" size=".003" fromto="0.14585479976964932 0.03908167581048063 0.01 0.1395058094092043 0.05778519828712855 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_3" type="capsule" size=".003" fromto="0.1395058094092043 0.05778519828712855 0.01 0.13076983597145025 0.07549999999999998 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_4" type="capsule" size=".003" fromto="0.13076983597145025 0.07549999999999998 0.01 0.11979635438397651 0.09192297578031682 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_5" type="capsule" size=".003" fromto="0.11979635438397651 0.09192297578031682 0.01 0.10677312395916869 0.10677312395916869 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_6" type="capsule" size=".003" fromto="0.10677312395916869 0.10677312395916869 0.01 0.09192297578031682 0.11979635438397651 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_7" type="capsule" size=".003" fromto="0.09192297578031682 0.11979635438397651 0.01 0.07550000000000001 0.13076983597145023 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_8" type="capsule" size=".003" fromto="0.07550000000000001 0.13076983597145023 0.01 0.05778519828712857 0.1395058094092043 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_9" type="capsule" size=".003" fromto="0.05778519828712857 0.1395058094092043 0.01 0.03908167581048063 0.14585479976964932 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_10" type="capsule" size=".003" fromto="0.03908167581048063 0.14585479976964932 0.01 0.019709455025227807 0.14970817406744535 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_11" type="capsule" size=".003" fromto="0.019709455025227807 0.14970817406744535 0.01 9.246083333562516e-18 0.151 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_12" type="capsule" size=".003" fromto="9.246083333562516e-18 0.151 0.01 -0.019709455025227793 0.14970817406744535 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_13" type="capsule" size=".003" fromto="-0.019709455025227793 0.14970817406744535 0.01 -0.039081675810480616 0.14585479976964932 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_14" type="capsule" size=".003" fromto="-0.039081675810480616 0.14585479976964932 0.01 -0.05778519828712851 0.13950580940920432 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_15" type="capsule" size=".003" fromto="-0.05778519828712851 0.13950580940920432 0.01 -0.07549999999999997 0.13076983597145025 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_16" type="capsule" size=".003" fromto="-0.07549999999999997 0.13076983597145025 0.01 -0.09192297578031682 0.11979635438397651 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_17" type="capsule" size=".003" fromto="-0.09192297578031682 0.11979635438397651 0.01 -0.10677312395916866 0.10677312395916869 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_18" type="capsule" size=".003" fromto="-0.10677312395916866 0.10677312395916869 0.01 -0.11979635438397648 0.09192297578031684 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_19" type="capsule" size=".003" fromto="-0.11979635438397648 0.09192297578031684 0.01 -0.13076983597145025 0.07549999999999998 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_20" type="capsule" size=".003" fromto="-0.13076983597145025 0.07549999999999998 0.01 -0.1395058094092043 0.057785198287128574 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_21" type="capsule" size=".003" fromto="-0.1395058094092043 0.057785198287128574 0.01 -0.1458547997696493 0.03908167581048067 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_22" type="capsule" size=".003" fromto="-0.1458547997696493 0.03908167581048067 0.01 -0.14970817406744535 0.01970945502522785 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_23" type="capsule" size=".003" fromto="-0.14970817406744535 0.01970945502522785 0.01 -0.151 1.8492166667125033e-17 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_24" type="capsule" size=".003" fromto="-0.151 1.8492166667125033e-17 0.01 -0.14970817406744535 -0.019709455025227817 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_25" type="capsule" size=".003" fromto="-0.14970817406744535 -0.019709455025227817 0.01 -0.14585479976964932 -0.03908167581048064 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_26" type="capsule" size=".003" fromto="-0.14585479976964932 -0.03908167581048064 0.01 -0.13950580940920432 -0.05778519828712854 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_27" type="capsule" size=".003" fromto="-0.13950580940920432 -0.05778519828712854 0.01 -0.13076983597145025 -0.07549999999999996 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_28" type="capsule" size=".003" fromto="-0.13076983597145025 -0.07549999999999996 0.01 -0.11979635438397651 -0.09192297578031682 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_29" type="capsule" size=".003" fromto="-0.11979635438397651 -0.09192297578031682 0.01 -0.10677312395916873 -0.10677312395916862 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_30" type="capsule" size=".003" fromto="-0.10677312395916873 -0.10677312395916862 0.01 -0.09192297578031684 -0.11979635438397647 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_31" type="capsule" size=".003" fromto="-0.09192297578031684 -0.11979635438397647 0.01 -0.07550000000000007 -0.1307698359714502 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_32" type="capsule" size=".003" fromto="-0.07550000000000007 -0.1307698359714502 0.01 -0.05778519828712851 -0.13950580940920432 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_33" type="capsule" size=".003" fromto="-0.05778519828712851 -0.13950580940920432 0.01 -0.039081675810480616 -0.14585479976964932 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_34" type="capsule" size=".003" fromto="-0.039081675810480616 -0.14585479976964932 0.01 -0.019709455025227796 -0.14970817406744535 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_35" type="capsule" size=".003" fromto="-0.019709455025227796 -0.14970817406744535 0.01 -2.7738250000687547e-17 -0.151 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_36" type="capsule" size=".003" fromto="-2.7738250000687547e-17 -0.151 0.01 0.01970945502522774 -0.14970817406744538 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_37" type="capsule" size=".003" fromto="0.01970945502522774 -0.14970817406744538 0.01 0.03908167581048056 -0.14585479976964932 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_38" type="capsule" size=".003" fromto="0.03908167581048056 -0.14585479976964932 0.01 0.05778519828712846 -0.13950580940920432 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_39" type="capsule" size=".003" fromto="0.05778519828712846 -0.13950580940920432 0.01 0.07550000000000001 -0.13076983597145023 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_40" type="capsule" size=".003" fromto="0.07550000000000001 -0.13076983597145023 0.01 0.0919229757803167 -0.1197963543839766 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_41" type="capsule" size=".003" fromto="0.0919229757803167 -0.1197963543839766 0.01 0.10677312395916864 -0.1067731239591687 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_42" type="capsule" size=".003" fromto="0.10677312395916864 -0.1067731239591687 0.01 0.11979635438397647 -0.09192297578031687 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_43" type="capsule" size=".003" fromto="0.11979635438397647 -0.09192297578031687 0.01 0.1307698359714502 -0.07550000000000007 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_44" type="capsule" size=".003" fromto="0.1307698359714502 -0.07550000000000007 0.01 0.13950580940920432 -0.05778519828712852 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_45" type="capsule" size=".003" fromto="0.13950580940920432 -0.05778519828712852 0.01 0.14585479976964927 -0.039081675810480755 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_46" type="capsule" size=".003" fromto="0.14585479976964927 -0.039081675810480755 0.01 0.14970817406744535 -0.019709455025227803 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /><geom name="plate_rim_47" type="capsule" size=".003" fromto="0.14970817406744535 -0.019709455025227803 0.01 0.151 -3.6984333334250065e-17 0.01" material="plate_rim_mat" contype="1" conaffinity="1" /></body>
+
+
+    <body name="purple_box" pos="0.3286624921608239 0.15579987100278953 0.11000000000000006" quat="0.9914448613738104 0 0 0.13052619222005157">
+      <freejoint name="purple_box_joint" />
+
+      <geom name="purple_box_geom" type="box" size="0.06 0.0225 0.075" material="review_box_mat" mass="0.04" contype="1" conaffinity="1" condim="6" friction="5.0 0.5 0.05" solref="0.005 1" solimp="0.95 0.99 0.001" />
+      <site name="purple_box_site" pos="0 0 0" size="0.005" rgba="1 0 1 0" />
+    </body>
+
+
+    <camera name="external" pos="1.0066616728711897 0.13496649455150386 1.9712323083965535" xyaxes="-0.23430665420569904 0.9721627393574241 0.0 -0.9390370973012595 -0.22632284856866575 0.25881904510253806" fovy="25.000000001436486" />
+
+
+    <body name="base_link" pos="0 0 0" gravcomp="1">
+      <inertial pos="-0.000007849 -0.0000011531 0.029841" mass="0.8366" diaginertia="0.00133040 0.00213119 0.00275877" />
+      <geom name="base_link_collision" type="mesh" mesh="base_link_mesh" contype="1" conaffinity="1" />
+      <geom name="base_link_visual1" type="mesh" mesh="base_link_matte_black" material="matte_black" />
+      <geom name="base_link_visual2" type="mesh" mesh="base_link_silver_trim" material="metal_silver" />
+
+      <body name="link1" pos="-0.00008416 0 0.08465" gravcomp="1">
+        <joint name="joint1" type="hinge" axis="0 0 1" range="-2.8 2.8" actuatorgravcomp="true" actuatorfrcrange="-18 18" />
+        <inertial pos="0.0001136146 -0.0006163195 0.0236476373" mass="0.1613" diaginertia="0.00025207 0.00015464 0.00023416" />
+        <geom name="link1_collision" type="mesh" mesh="link1_mesh" contype="1" conaffinity="1" />
+        <geom name="link1_visual1" type="mesh" mesh="link1_anodized_grey" material="anodized_grey" />
+        <geom name="link1_visual2" type="mesh" mesh="link1_matte_black" material="matte_black" />
+
+        <body name="link2" pos="0.020084 0.031625 0.05555" quat="0.7071054825 -0.7071080799 0 0" gravcomp="1">
+          <joint name="joint2" type="hinge" axis="0 0 -1" range="-3.14 0" actuatorgravcomp="true" actuatorfrcrange="-18 18" />
+          <inertial pos="-0.1322562231 -0.0030617036 -0.0308306967" mass="1.3266" diaginertia="0.00073374 0.01255987 0.01281387" />
+          <geom name="link2_collision" type="mesh" mesh="link2_mesh" contype="1" conaffinity="1" />
+          <geom name="link2_visual1" type="mesh" mesh="link2_anodized_grey" material="anodized_grey" />
+          <geom name="link2_visual2" type="mesh" mesh="link2_matte_black" material="matte_black" />
+          <geom name="link2_visual3" type="mesh" mesh="link2_seeed_yellow" material="seeed_yellow" />
+
+          <body name="link3" pos="-0.264 0 0" gravcomp="1">
+            <joint name="joint3" type="hinge" axis="0 0 1" range="-3.14 0" actuatorgravcomp="true" actuatorfrcrange="-18 18" />
+            <inertial pos="0.1210400358 -0.0536211077 -0.0310137855" mass="0.8353" diaginertia="0.00046807 0.00632695 0.00648221" />
+            <geom name="link3_collision" type="mesh" mesh="link3_mesh" contype="1" conaffinity="1" />
+            <geom name="link3_visual1" type="mesh" mesh="link3_anodized_grey" material="anodized_grey" />
+            <geom name="link3_visual2" type="mesh" mesh="link3_matte_black" material="matte_black" />
+            <geom name="link3_visual3" type="mesh" mesh="link3_seeed_yellow" material="seeed_yellow" />
+
+            <body name="link4" pos="0.2426 -0.054 -0.001625" gravcomp="1">
+              <joint name="joint4" type="hinge" axis="0 0 1" range="-1.87 1.57" actuatorgravcomp="true" actuatorfrcrange="-7 7" />
+              <inertial pos="0.0608200956 -0.0511711907 -0.0302994586" mass="0.52" diaginertia="0.00045986 0.00075258 0.00066742" />
+              <geom name="link4_collision" type="mesh" mesh="link4_mesh" contype="1" conaffinity="1" />
+              <geom name="link4_visual1" type="mesh" mesh="link4_anodized_grey" material="anodized_grey" />
+              <geom name="link4_visual2" type="mesh" mesh="link4_matte_black" material="matte_black" />
+              <geom name="link4_visual3" type="mesh" mesh="link4_seeed_yellow" material="seeed_yellow" />
+
+              <body name="link5" pos="0.078308 -0.0375 -0.03" quat="0.7071054825 -0.7071080799 0 0" gravcomp="1">
+                <joint name="joint5" type="hinge" axis="0 0 1" range="-1.57 1.57" actuatorgravcomp="true" actuatorfrcrange="-7 7" />
+                <inertial pos="-0.0050280206 0.0000017387 0.0386233236" mass="0.383" diaginertia="0.00019772 0.00021737 0.00017191" />
+                <geom name="link5_collision" type="mesh" mesh="link5_mesh" contype="1" conaffinity="1" />
+                <geom name="link5_visual1" type="mesh" mesh="link5_anodized_grey" material="anodized_grey" />
+                <geom name="link5_visual2" type="mesh" mesh="link5_matte_black" material="matte_black" />
+
+                <body name="link6" pos="0.028008 0 0.04" quat="0.7071054825 0 0.7071080799 0" gravcomp="1">
+                  <joint name="joint6" type="hinge" axis="0 0 1" range="-3.14 3.14" actuatorgravcomp="true" actuatorfrcrange="-7 7" />
+                  <inertial pos="0.0000037642 -0.0001009088 0.0253308606" mass="0.3663" diaginertia="0.00015554 0.00015554 0.00013966" />
+                  <geom name="link6_collision" type="mesh" mesh="link6_mesh" contype="1" conaffinity="1" />
+                  <geom name="link6_visual" type="mesh" mesh="link6_matte_black" material="matte_black" />
+
+                  <body name="end_link" pos="0 0 0.15539" quat="0.0000327579 0.7071080791 -0.0000327581 0.7071054818" gravcomp="1">
+                    <inertial pos="-0.0737654296 -0.0000095081 0.0000070433" mass="0.5" diaginertia="0.00037354 0.00015830 0.00045353" />
+                    <geom name="gripper_base_collision" type="mesh" mesh="gripper_base_mesh" contype="1" conaffinity="1" />
+                    <geom name="gripper_base_visual1" type="mesh" mesh="gripper_base_metal" material="metal_silver" />
+                    <geom name="gripper_base_visual2" type="mesh" mesh="gripper_base_seeed_yellow" material="seeed_yellow" />
+                    <site name="tcp" pos="-0.105 0 0" size="0.008" rgba="1 0.34 0.16 0" />
+
+
+                    <camera name="wrist" pos="-0.13330560644070433 -0.0399999999999911 0.07310188415529607" quat="0.5883515960618019 0.48231517439219734 -0.2914219146988192 -0.5799032157143369" fovy="34.66851736480607" />
+
+
+                    <body name="finger_left_link" pos="0 0 0" gravcomp="1">
+                      <joint name="finger_left" type="slide" axis="0 1 0" range="0 0.05" damping="2.0" actuatorgravcomp="true" actuatorfrcrange="-32 32" />
+                      <inertial pos="-0.040 0.008 0" mass="0.05" diaginertia="0.00005 0.00005 0.00005" />
+
+                      <geom name="finger_left_rubber_pad" type="box" size="0.022 0.003 0.020" pos="-0.038 0.007 0" condim="6" friction="6.0 0.5 0.05" solref="0.006 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1" material="orange_pad" />
+                      <geom name="finger_left_visual" type="mesh" mesh="left_finger_finger_black" material="hardware_black" />
+                      <geom name="finger_left_carriage" type="mesh" mesh="left_finger_carriage_mesh" material="anodized_grey" />
+                      <geom name="finger_left_stop" type="mesh" mesh="left_finger_stop_mesh" material="seeed_yellow" />
+                    </body>
+
+
+                    <body name="finger_right_link" pos="0 0 0" gravcomp="1">
+                      <joint name="finger_right" type="slide" axis="0 1 0" range="-0.05 0" damping="2.0" actuatorgravcomp="true" actuatorfrcrange="-32 32" />
+                      <inertial pos="-0.040 -0.008 0" mass="0.05" diaginertia="0.00005 0.00005 0.00005" />
+
+                      <geom name="finger_right_rubber_pad" type="box" size="0.022 0.003 0.020" pos="-0.038 -0.007 0" condim="6" friction="6.0 0.5 0.05" solref="0.006 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1" material="orange_pad" />
+                      <geom name="finger_right_visual" type="mesh" mesh="right_finger_finger_black" material="hardware_black" />
+                      <geom name="finger_right_carriage" type="mesh" mesh="right_finger_carriage_mesh" material="anodized_grey" />
+                      <geom name="finger_right_stop" type="mesh" mesh="right_finger_stop_mesh" material="seeed_yellow" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  <geom name="review_tape_0" type="capsule" size=".003" fromto="0.30007383889613237 -0.24318904632524516 0.03600000000000003 0.14907740584108448 0.5645981743736923 0.03600000000000003" material="tape_yellow_mat" contype="0" conaffinity="0" /><geom name="review_tape_1" type="capsule" size=".003" fromto="0.14907740584108448 0.5645981743736923 0.03600000000000003 0.6539213040319615 0.6606782292619237 0.03600000000000003" material="tape_yellow_mat" contype="0" conaffinity="0" /><geom name="review_tape_2" type="capsule" size=".003" fromto="0.6539213040319615 0.6606782292619237 0.03600000000000003 0.7393714422884973 -0.23550935587122623 0.03600000000000003" material="tape_yellow_mat" contype="0" conaffinity="0" /><geom name="review_tape_3" type="capsule" size=".003" fromto="0.7393714422884973 -0.23550935587122623 0.03600000000000003 0.30007383889613237 -0.24318904632524516 0.03600000000000003" material="tape_yellow_mat" contype="0" conaffinity="0" /><geom name="review_black_disc" type="cylinder" size=".035 .003" pos="0.6701076246930354 -0.27740032703124784 0.03700000000000003" rgba=".025 .025 .025 1" contype="0" conaffinity="0" /><geom name="review_cable_0" type="capsule" size=".001" fromto="0.09717574704888804 0.13886565685445246 0.040000000000000036 0.04919367051994472 0.1987382406066724 0.040000000000000036" rgba=".03 .03 .03 1" contype="0" conaffinity="0" /><geom name="review_cable_1" type="capsule" size=".001" fromto="0.04919367051994472 0.1987382406066724 0.040000000000000036 0.06935874396406072 0.28766708904261384 0.040000000000000036" rgba=".03 .03 .03 1" contype="0" conaffinity="0" /><geom name="review_cable_2" type="capsule" size=".001" fromto="0.06935874396406072 0.28766708904261384 0.040000000000000036 0.036455611816393896 0.3761598247163358 0.040000000000000036" rgba=".03 .03 .03 1" contype="0" conaffinity="0" /><geom name="review_cable_3" type="capsule" size=".001" fromto="0.036455611816393896 0.3761598247163358 0.040000000000000036 0.038637703017629144 0.49221126875361665 0.040000000000000036" rgba=".03 .03 .03 1" contype="0" conaffinity="0" /><geom name="review_cable_4" type="capsule" size=".001" fromto="0.038637703017629144 0.49221126875361665 0.040000000000000036 0.0955965682963445 0.6206808220834922 0.040000000000000036" rgba=".03 .03 .03 1" contype="0" conaffinity="0" /></worldbody>
+
+
+  <equality>
+    <joint joint1="finger_left" joint2="finger_right" polycoef="0 -1 0 0 0" solref="0.001 1" solimp="0.99 0.99 0.001" />
+  </equality>
+
+
+  <contact>
+    <exclude body1="base_link" body2="link1" />
+    <exclude body1="link1" body2="link2" />
+    <exclude body1="link2" body2="link3" />
+    <exclude body1="link3" body2="link4" />
+    <exclude body1="link4" body2="link5" />
+    <exclude body1="link5" body2="link6" />
+    <exclude body1="link6" body2="end_link" />
+    <exclude body1="link4" body2="link6" />
+    <exclude body1="finger_left_link" body2="finger_right_link" />
+    <exclude body1="end_link" body2="finger_left_link" />
+    <exclude body1="end_link" body2="finger_right_link" />
+  </contact>
+
+
+  <actuator>
+    <position name="joint1_actuator" joint="joint1" kp="10" kv="1.2" forcerange="-18 18" ctrlrange="-2.8 2.8" />
+    <position name="joint2_actuator" joint="joint2" kp="10" kv="1.2" forcerange="-18 18" ctrlrange="-3.14 0" />
+    <position name="joint3_actuator" joint="joint3" kp="8" kv="0.9" forcerange="-18 18" ctrlrange="-3.14 0" />
+    <position name="joint4_actuator" joint="joint4" kp="4" kv="0.35" forcerange="-7 7" ctrlrange="-1.87 1.57" />
+    <position name="joint5_actuator" joint="joint5" kp="3" kv="0.25" forcerange="-7 7" ctrlrange="-1.57 1.57" />
+    <position name="joint6_actuator" joint="joint6" kp="2" kv="0.2" forcerange="-7 7" ctrlrange="-3.14 3.14" />
+
+    <position name="gripper_actuator" joint="finger_left" kp="1800" kv="18" forcerange="-32 32" ctrlrange="0 0.05" />
+  </actuator>
+</mujoco>

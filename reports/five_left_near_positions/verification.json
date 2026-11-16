@@ -1,0 +1,23 @@
+{
+  "positions": 5,
+  "video_frames": 900,
+  "fps": 30,
+  "resolution": [
+    3200,
+    1080
+  ],
+  "all_positions_left_and_near": true,
+  "original_anchor_excluded": true,
+  "initial_plate_overlap": false,
+  "all_states_finite": true,
+  "reference_limits_pass": true,
+  "total_torque_limits_pass": true,
+  "action_replay_errors_m": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "server_cleanup_done": true
+}

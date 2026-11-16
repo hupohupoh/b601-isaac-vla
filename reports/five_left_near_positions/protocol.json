@@ -1,0 +1,114 @@
+{
+  "reference_limit": 1,
+  "positions": [
+    {
+      "id": 1,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_left_near_p1.xml",
+      "position_m": [
+        0.34500438278851153,
+        0.10052173179682854,
+        0.11000000000000006
+      ],
+      "left_m": 0.06737817798361392,
+      "back_m": 0.06463993349330133,
+      "reference_wrist_uv": [
+        289.24089344757715,
+        347.27769379205375
+      ],
+      "plate_footprint_gap_m": 0.05906421978564369,
+      "offset_distance_m": 0.08902625386445243
+    },
+    {
+      "id": 2,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_left_near_p2.xml",
+      "position_m": [
+        0.3543247260254979,
+        0.12880978881339736,
+        0.11000000000000006
+      ],
+      "left_m": 0.09450392273676175,
+      "back_m": 0.05456314398648048,
+      "reference_wrist_uv": [
+        245.046820704882,
+        328.7290717531931
+      ],
+      "plate_footprint_gap_m": 0.042549376147574564,
+      "offset_distance_m": 0.10473727740014352
+    },
+    {
+      "id": 3,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_left_near_p3.xml",
+      "position_m": [
+        0.3485549411812703,
+        0.19246203823482322,
+        0.11000000000000006
+      ],
+      "left_m": 0.1586614707025402,
+      "back_m": 0.05873353160695449,
+      "reference_wrist_uv": [
+        140.64618111471506,
+        330.25792184261536
+      ],
+      "plate_footprint_gap_m": 0.03473418398351405,
+      "offset_distance_m": 0.16409604167122438
+    },
+    {
+      "id": 4,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_left_near_p4.xml",
+      "position_m": [
+        0.3286624921608239,
+        0.15579987100278953,
+        0.11000000000000006
+      ],
+      "left_m": 0.12441744022612983,
+      "back_m": 0.07963636775919761,
+      "reference_wrist_uv": [
+        183.2974641637956,
+        366.1922503329832
+      ],
+      "plate_footprint_gap_m": 0.06038261126986283,
+      "offset_distance_m": 0.14148790458669958
+    },
+    {
+      "id": 5,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_left_near_p5.xml",
+      "position_m": [
+        0.3276152414356614,
+        0.0773328892107576,
+        0.11000000000000006
+      ],
+      "left_m": 0.04627978342760619,
+      "back_m": 0.08268660984243092,
+      "reference_wrist_uv": [
+        324.5366154069038,
+        381.6737395876049
+      ],
+      "plate_footprint_gap_m": 0.08320719298843382,
+      "offset_distance_m": 0.09100883970461372
+    }
+  ],
+  "model": "smolvla_004000",
+  "round_seeds": [
+    101
+  ],
+  "steps": 900,
+  "fps": 30,
+  "execution_horizon": 50,
+  "jitter_m": 0,
+  "box_height_m": 0.15,
+  "reference_pose": "Previous actual wrist pose at frame60 for direction only; rollout reset unchanged",
+  "direction": "Left=negative image u; back/near=positive image v, toward wrist/robot; user confirmed",
+  "anchor_position_m": [
+    0.4109157047879,
+    0.04067717056165148,
+    0.11000000000000006
+  ],
+  "world_left_xy": [
+    -0.025369640525710318,
+    0.9996781388725055
+  ],
+  "world_back_near_xy": [
+    -0.9932244415338102,
+    -0.11621191307198667
+  ]
+}
