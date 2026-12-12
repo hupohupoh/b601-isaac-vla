@@ -18,3 +18,6 @@ sources/
 reports/*.lock
 datasets/
 outputs/
+
+# 本地备份快照（脚本改动手工留存，不入库）
+*.bak-*
