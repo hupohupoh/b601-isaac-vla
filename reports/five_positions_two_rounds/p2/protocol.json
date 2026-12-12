@@ -1,0 +1,19 @@
+{
+  "reference_limit": 1,
+  "position": {
+    "id": 2,
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p2.xml",
+    "position_m": [
+      0.4274306327071106,
+      0.05592471748540975,
+      0.11000000000000006
+    ],
+    "left_m": 0.013280077182554115,
+    "back_m": 0.016966798236924027,
+    "reference_wrist_uv": [
+      398.5203429829802,
+      231.39637140642185
+    ]
+  },
+  "jitter_m": 0
+}

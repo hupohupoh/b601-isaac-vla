@@ -1,0 +1,21 @@
+{
+  "reference_limit": 1,
+  "position": {
+    "id": 2,
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_left_near_p2.xml",
+    "position_m": [
+      0.3543247260254979,
+      0.12880978881339736,
+      0.11000000000000006
+    ],
+    "left_m": 0.09450392273676175,
+    "back_m": 0.05456314398648048,
+    "reference_wrist_uv": [
+      245.046820704882,
+      328.7290717531931
+    ],
+    "plate_footprint_gap_m": 0.042549376147574564,
+    "offset_distance_m": 0.10473727740014352
+  },
+  "jitter_m": 0
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "model": "smolvla_004000",
+    "seed": 101,
+    "jitter_m": 0.0,
+    "camera_profile": "dataset",
+    "execution_horizon": 50,
+    "inference_device": "cuda",
+    "inference_threads": 2,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.02731854913907493,
+    "grasped": false,
+    "sustained_grasp_s": 0.0,
+    "stable_release_s": 0.0,
+    "steps": 900,
+    "sim_time": 29.99999999999425,
+    "box_position": [
+      0.49732153747022234,
+      0.15622424405244242,
+      0.1235755361696316
+    ],
+    "plate_distance_m": 0.11164805323596115,
+    "actuation_profile": "seeed_official",
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p1.xml",
+    "reference_position": [
+      0.01315726906758743,
+      -0.08991606196401672,
+      -0.0990125101553002,
+      0.2419599154066405,
+      0.05489486624553467,
+      -0.058307086053366826,
+      0.004595748977099189
+    ],
+    "reference_velocity": [
+      0.05105058917030763,
+      0.23598289587922683,
+      0.19676266984160917,
+      -0.0567016742024552,
+      -0.11414005215937167,
+      -0.0288908168416152,
+      -0.0007352089989370529
+    ],
+    "reference_acceleration": [
+      -0.15419905582169013,
+      1.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_joint_velocity": [
+      -0.017447463333208495,
+      0.22217741571837735,
+      0.14149674978639165,
+      -0.04360733528499623,
+      -0.00977507458896323,
+      -0.010348207369374147
+    ],
+    "total_joint_torque": [
+      0.02169980050535164,
+      -0.857196212121095,
+      -7.465071268070265,
+      -2.209489679048256,
+      -0.0059355763266155295,
+      -0.008468419496524472
+    ],
+    "max_reference_velocity_rad_s": 0.8000083770684993,
+    "max_reference_acceleration_rad_s2": 1.0,
+    "max_actual_velocity_rad_s": 0.7815160735647261,
+    "max_actual_acceleration_rad_s2": 138.92321014755035,
+    "max_total_joint_torque_nm": [
+      1.306941601665896,
+      10.97817048779103,
+      8.013949666758348,
+      2.263460444644172,
+      0.40482272586693807,
+      0.11815428916653814
+    ],
+    "max_servo_tracking_error_rad": 0.1548121318652722,
+    "clipped_action_steps": 55,
+    "max_tracking_error_rad": 0.7646292775907566,
+    "max_penetration_m": 0.0066473346752598935,
+    "wall_s": 40.88630589982495,
+    "requests": 18,
+    "mean_request_s": 1.3911187666494191
+  },
+  {
+    "model": "smolvla_004000",
+    "seed": 202,
+    "jitter_m": 0.0,
+    "camera_profile": "dataset",
+    "execution_horizon": 50,
+    "inference_device": "cuda",
+    "inference_threads": 2,
+    "success": false,
+    "lifted": false,
+    "lift_m": 0.020429281338073438,
+    "grasped": false,
+    "sustained_grasp_s": 0.0,
+    "stable_release_s": 0.0,
+    "steps": 900,
+    "sim_time": 29.99999999999425,
+    "box_position": [
+      0.4154743086326146,
+      0.043008012388322664,
+      0.10951460165004709
+    ],
+    "plate_distance_m": 0.2427134667983486,
+    "actuation_profile": "seeed_official",
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_p1.xml",
+    "reference_position": [
+      0.2028128761713238,
+      -1.7832095994709851,
+      -1.3473855115190296,
+      0.2490465267694707,
+      0.2725494573527947,
+      -0.43977334249007377,
+      0.037596168175705075
+    ],
+    "reference_velocity": [
+      -0.02263083761126141,
+      -0.0805121292317256,
+      0.34230430965471587,
+      -0.06789224793566934,
+      -0.0999511314961247,
+      0.07967649632040767,
+      -0.005417521514330221
+    ],
+    "reference_acceleration": [
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_joint_velocity": [
+      -0.06611876188520713,
+      -0.3957415716736408,
+      0.27322096439129573,
+      -0.06656184949344657,
+      -0.06848034609308737,
+      0.011217740926672493
+    ],
+    "total_joint_torque": [
+      0.014278694604781705,
+      8.680366470152828,
+      -7.221266694751819,
+      -1.9571517488860455,
+      0.07013979656879407,
+      0.010689771744876071
+    ],
+    "max_reference_velocity_rad_s": 0.8920092945640304,
+    "max_reference_acceleration_rad_s2": 1.0,
+    "max_actual_velocity_rad_s": 0.7948389718442435,
+    "max_actual_acceleration_rad_s2": 138.9232101923535,
+    "max_total_joint_torque_nm": [
+      0.38670581078986377,
+      11.181638484525388,
+      7.980438439987329,
+      2.2412899122493366,
+      0.16317455850259005,
+      0.16478984493080037
+    ],
+    "max_servo_tracking_error_rad": 0.1714328646078036,
+    "clipped_action_steps": 3,
+    "max_tracking_error_rad": 0.9761700930507312,
+    "max_penetration_m": 0.011742721461812248,
+    "wall_s": 22.479859999846667,
+    "requests": 18,
+    "mean_request_s": 0.33788359445881927
+  }
+]

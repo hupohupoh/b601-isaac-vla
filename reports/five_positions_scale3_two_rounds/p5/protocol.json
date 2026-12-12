@@ -1,0 +1,16 @@
+{
+  "reference_limit": 1,
+  "position": {
+    "id": 5,
+    "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_scale3_p5.xml",
+    "position_m": [
+      0.4967175755675551,
+      0.09244317195419754,
+      0.11000000000000006
+    ],
+    "left_m": 0.04161664183729645,
+    "back_m": 0.08745019392477138,
+    "initial_plate_overlap": true
+  },
+  "jitter_m": 0
+}

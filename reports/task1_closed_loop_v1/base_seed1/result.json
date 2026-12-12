@@ -1,0 +1,23 @@
+{
+  "model": "base",
+  "seed": 1,
+  "jitter_m": 0.005,
+  "success": false,
+  "lifted": true,
+  "lift_m": 0.05902365763153272,
+  "stable_release_s": 0.0,
+  "steps": 600,
+  "sim_time": 19.999999999999794,
+  "box_position": [
+    0.7187970465841148,
+    0.0490235456613877,
+    0.05720911726632207
+  ],
+  "plate_distance_m": 0.12927233723440207,
+  "clipped_action_steps": 494,
+  "max_tracking_error_rad": 0.6559395313731784,
+  "max_penetration_m": 0.050033038024754534,
+  "wall_s": 11.2114056001883,
+  "requests": 12,
+  "mean_request_s": 0.2906571333296597
+}

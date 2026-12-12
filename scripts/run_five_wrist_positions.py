@@ -1,5 +1,5 @@
 """Ten fresh SmolVLA episodes, then two ten-view review videos."""
-import os,sys,json,subprocess
+import os,sys,json,subprocess,argparse
 from pathlib import Path
 import av,cv2,numpy as np
 from package_task1_eval_media import Video,label
@@ -7,12 +7,16 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'reports/five_positions_two_rounds'
 
 def main():
+    global OUT
+    parser=argparse.ArgumentParser();parser.add_argument('--out',type=Path,default=OUT);parser.add_argument('--server-url',default='http://127.0.0.1:18125');args=parser.parse_args();OUT=args.out.resolve()
     protocol=json.loads((OUT/'protocol.json').read_text());env=os.environ.copy();env['B601_REFERENCE_LIMIT']='1'
     for position in protocol['positions']:
         directory=OUT/f'p{position["id"]}';directory.mkdir(exist_ok=True)
         (directory/'protocol.json').write_text(json.dumps({'reference_limit':1,'position':position,'jitter_m':0},indent=2))
+        if all((directory/f'{protocol["model"]}_seed{seed}/result.json').is_file() for seed in protocol['round_seeds']):
+            continue
         subprocess.run([sys.executable,str(ROOT/'scripts/eval_task1_closed_loop.py'),
-            '--server-url','http://127.0.0.1:18125','--scene',position['scene_path'],
+            '--server-url',args.server_url,'--scene',position['scene_path'],
             '--models',protocol['model'],'--seeds',*map(str,protocol['round_seeds']),
             '--steps','900','--execution-horizon','50','--jitter','0','--out',str(directory)],
             env=env,check=True,stdout=subprocess.PIPE,text=True)
@@ -39,7 +43,7 @@ def main():
                         x=col*640;y=40 if row==0 else 560
                         panel[y:y+480,x:x+640]=im
                         label(panel,f'Round {round_id} | P{p["id"]} | {cam} | t={(i+1)/30:.1f}s',x+10,y-12,.62)
-                    label(panel,f'L {p["left_m"]*1000:.0f}mm / Back {p["back_m"]*1000:.0f}mm | SmolVLA 4000',col*640+10,1068,.58)
+                    label(panel,f'L {p["left_m"]*1000:.0f}mm / Back {p["back_m"]*1000:.0f}mm'+(' | initial plate overlap' if p.get('initial_plate_overlap') else ' | SmolVLA 4000'),col*640+10,1068,.58)
                 writer.write(panel)
                 if i in [0,180,899]:cv2.imwrite(str(OUT/f'round_{round_id}_preview_{i}.jpg'),panel)
         finally:

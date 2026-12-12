@@ -1,0 +1,95 @@
+{
+  "reference_limit": 1,
+  "box_height_m": 0.15,
+  "reference_pose": "previous SmolVLA actual state frame60 (t=2.03s), preview kinematics only; rollout initial state unchanged",
+  "direction_definition": "left = negative image u; back = negative image v (away from fingers) at fixed reference wrist pose",
+  "anchor_previous_seed": 0,
+  "anchor_previous_jitter_m": 0.005,
+  "reference_wrist_uv": [
+    421.61782693944014,
+    253.2460461089227
+  ],
+  "world_left_xy": [
+    -0.025369640525710318,
+    0.9996781388725055
+  ],
+  "world_back_xy": [
+    0.9932244415338102,
+    0.11621191307198667
+  ],
+  "positions": [
+    {
+      "id": 1,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_scale3_p1.xml",
+      "position_m": [
+        0.4109157047879,
+        0.04067717056165148,
+        0.11000000000000006
+      ],
+      "left_m": 0.0,
+      "back_m": 0.0,
+      "initial_plate_overlap": false
+    },
+    {
+      "id": 2,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_scale3_p2.xml",
+      "position_m": [
+        0.46046048854553184,
+        0.0864198113329263,
+        0.11000000000000006
+      ],
+      "left_m": 0.03984023154766235,
+      "back_m": 0.05090039471077208,
+      "initial_plate_overlap": true
+    },
+    {
+      "id": 3,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_scale3_p3.xml",
+      "position_m": [
+        0.4334682823143901,
+        0.09899731237284291,
+        0.11000000000000006
+      ],
+      "left_m": 0.05553441244055503,
+      "back_m": 0.024124925449790995,
+      "initial_plate_overlap": true
+    },
+    {
+      "id": 4,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_scale3_p4.xml",
+      "position_m": [
+        0.44353280183053073,
+        0.13739287005097528,
+        0.11000000000000006
+      ],
+      "left_m": 0.0926541366207554,
+      "back_m": 0.03520624112705051,
+      "initial_plate_overlap": true
+    },
+    {
+      "id": 5,
+      "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_five_positions_scale3_p5.xml",
+      "position_m": [
+        0.4967175755675551,
+        0.09244317195419754,
+        0.11000000000000006
+      ],
+      "left_m": 0.04161664183729645,
+      "back_m": 0.08745019392477138,
+      "initial_plate_overlap": true
+    }
+  ],
+  "round_seeds": [
+    301,
+    402
+  ],
+  "model": "smolvla_004000",
+  "steps": 900,
+  "fps": 30,
+  "execution_horizon": 50,
+  "jitter_m": 0,
+  "note": "Exact previous four offsets multiplied by three around unchanged P1. New independent model runs. Placement directions defined in fixed reference wrist camera, not during robot motion.",
+  "offset_scale": 3,
+  "reference_original_protocol": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\reports\\five_positions_two_rounds\\protocol.json",
+  "initial_contact_note": "Exact scaled offsets retained per instruction; P2-P5 initially overlap plate. Initial contact may move the object; not a clean tabletop placement benchmark."
+}

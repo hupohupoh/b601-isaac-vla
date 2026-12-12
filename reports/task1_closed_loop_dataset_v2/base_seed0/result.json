@@ -1,0 +1,26 @@
+{
+  "model": "base",
+  "seed": 0,
+  "jitter_m": 0.005,
+  "camera_profile": "dataset",
+  "success": false,
+  "lifted": true,
+  "lift_m": 0.27353760860721216,
+  "grasped": true,
+  "sustained_grasp_s": 1.700000000000002,
+  "stable_release_s": 0.0,
+  "steps": 600,
+  "sim_time": 19.999999999999794,
+  "box_position": [
+    0.2699276073964478,
+    0.042693724728929995,
+    0.05899210754977244
+  ],
+  "plate_distance_m": 0.3350101394651767,
+  "clipped_action_steps": 259,
+  "max_tracking_error_rad": 0.6299886776523057,
+  "max_penetration_m": 0.05060235737603545,
+  "wall_s": 29.927198400022462,
+  "requests": 12,
+  "mean_request_s": 1.718347324989736
+}

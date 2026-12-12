@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "run": "smolvla_b601_v1_resume_20261114T032711Z_2506628",
+  "final_step": 5000,
+  "best_validation_step": 4000,
+  "best_eval_loss": 0.1109,
+  "final_eval_loss": 0.1149,
+  "evaluations": [
+    {
+      "step": 2500,
+      "eval_loss": 0.1501
+    },
+    {
+      "step": 3000,
+      "eval_loss": 0.1356
+    },
+    {
+      "step": 3500,
+      "eval_loss": 0.125
+    },
+    {
+      "step": 4000,
+      "eval_loss": 0.1109
+    },
+    {
+      "step": 4500,
+      "eval_loss": 0.125
+    },
+    {
+      "step": 5000,
+      "eval_loss": 0.1149
+    }
+  ],
+  "checkpoint_checks": [
+    {
+      "step": 4000,
+      "status": "passed",
+      "finite_tensor_count": 560,
+      "model_bytes": 1197789256,
+      "checkpoint": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/smolvla_b601_v1_resume_20261114T032711Z_2506628/checkpoints/004000"
+    },
+    {
+      "step": 5000,
+      "status": "passed",
+      "finite_tensor_count": 560,
+      "model_bytes": 1197789256,
+      "checkpoint": "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/smolvla_b601_v1_resume_20261114T032711Z_2506628/checkpoints/005000"
+    }
+  ],
+  "guard": {
+    "status": "passed",
+    "samples": [
+      {
+        "index": 4,
+        "uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+        "name": "NVIDIA A800 80GB PCIe",
+        "total_mib": 81920,
+        "used_mib": 8270,
+        "utilization": 0
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+        "name": "NVIDIA A800 80GB PCIe",
+        "total_mib": 81920,
+        "used_mib": 8270,
+        "utilization": 0
+      },
+      {
+        "index": 4,
+        "uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+        "name": "NVIDIA A800 80GB PCIe",
+        "total_mib": 81920,
+        "used_mib": 8270,
+        "utilization": 0
+      }
+    ],
+    "command": [
+      "/data/user/wangminghang/sirui_pj/b601_isaac_vla/environments/smolvla-train-py312/bin/python",
+      "/data/user/wangminghang/sirui_pj/b601_isaac_vla/scripts/train_b601_v1.py",
+      "--project-root",
+      "/data/user/wangminghang/sirui_pj/b601_isaac_vla",
+      "--run-name",
+      "smolvla_b601_v1_resume_20261114T032711Z_2506628",
+      "--steps",
+      "5000",
+      "--batch-size",
+      "8",
+      "--eval-freq",
+      "500",
+      "--save-freq",
+      "500",
+      "--resume-checkpoint",
+      "/data/user/wangminghang/sirui_pj/b601_isaac_vla/outputs/train/smolvla_b601_v1_train_20261114T015637Z_1042714/checkpoints/002000"
+    ],
+    "advisory_lock_only": true,
+    "external_jobs_can_start": true,
+    "allow_existing_zero_util": true,
+    "no_occupancy_stop": true,
+    "gpu_uuid": "GPU-7b752a3c-f3ce-5a6a-ce21-e884d218280d",
+    "preflight_process_sm_utilization": {
+      "4050": 0,
+      "758706": 0,
+      "2493558": 0,
+      "2501693": 0
+    },
+    "baseline_resident_pids": [
+      758706,
+      2493558
+    ],
+    "memory_fraction": 1.0,
+    "pid": 2506826,
+    "returncode": 0,
+    "elapsed_s": 5139.263
+  },
+  "physical_task_success_evaluated": false,
+  "validation_scope": "fixed160frames,77heldoutepisodes,source-balanced; no closed-loop rollouts",
+  "checked_at_beijing": "2026-11-14T13:28:19.020186+08:00"
+}

@@ -1,0 +1,87 @@
+{
+  "model": "smolvla_004000",
+  "seed": 101,
+  "jitter_m": 0.0,
+  "camera_profile": "dataset",
+  "execution_horizon": 50,
+  "inference_device": "cuda",
+  "inference_threads": 2,
+  "success": false,
+  "lifted": false,
+  "lift_m": 0.012896929635704352,
+  "grasped": false,
+  "sustained_grasp_s": 0.0,
+  "stable_release_s": 0.0,
+  "steps": 900,
+  "sim_time": 29.99999999999425,
+  "box_position": [
+    0.34439303851521674,
+    0.09981176949418,
+    0.10948941112302378
+  ],
+  "plate_distance_m": 0.27452126567995394,
+  "actuation_profile": "seeed_official",
+  "scene_path": "D:\\sirui_pj\\b601_isaac_vla\\worktrees\\dataset30hz\\assets\\b601_dm\\mjcf\\scene_left_near_p1.xml",
+  "reference_position": [
+    0.19673855274186997,
+    -1.425664516155563,
+    -1.2654523723968818,
+    0.3503596933666542,
+    0.31996965038543046,
+    -0.35248285204630164,
+    0.04165896678429301
+  ],
+  "reference_velocity": [
+    -0.0009440387639528518,
+    0.6693447483905539,
+    0.563009821953564,
+    -0.07620485029318264,
+    -0.06457578057593381,
+    -0.0191554409026216,
+    -0.007154964385374446
+  ],
+  "reference_acceleration": [
+    0.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "actual_joint_velocity": [
+    -0.052033120584556024,
+    0.41939624241778284,
+    0.41390886946449723,
+    -0.002384573424771026,
+    0.006570688180833015,
+    0.0311486115765384
+  ],
+  "total_joint_torque": [
+    -0.0027104002101321356,
+    8.306412370424749,
+    -7.402265853538184,
+    -1.9640801020446352,
+    0.15579942428469135,
+    0.024272276692068898
+  ],
+  "max_reference_velocity_rad_s": 0.8401069083656282,
+  "max_reference_acceleration_rad_s2": 1.0,
+  "max_actual_velocity_rad_s": 0.6558121819863628,
+  "max_actual_acceleration_rad_s2": 138.92320990227805,
+  "max_total_joint_torque_nm": [
+    0.3875494535754591,
+    10.874880634525704,
+    8.07342933590505,
+    2.2992184373018336,
+    0.19669937997527756,
+    0.13455039016724693
+  ],
+  "max_servo_tracking_error_rad": 0.1585563998507713,
+  "clipped_action_steps": 6,
+  "max_tracking_error_rad": 0.8958231715323506,
+  "max_penetration_m": 0.006015523345205817,
+  "wall_s": 39.80470610014163,
+  "requests": 18,
+  "mean_request_s": 1.3882915666714932
+}
