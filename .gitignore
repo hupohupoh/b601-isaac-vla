@@ -16,3 +16,5 @@ sources/
 *.pem
 *.key
 reports/*.lock
+datasets/
+outputs/
