@@ -97,5 +97,6 @@ bash sh/b601_real_smolvla.sh check
 - [R2 · B2](docs/mainline/02-R2-B2.md) — 示教台当前在用
 - [R3 · A3/B2/C1](docs/mainline/03-R3-A3B2C1.md) — 含无效结果说明
 - [Checkpoint 保留清单](docs/mainline/04-checkpoint保留清单.md)
+- [磁盘与归档说明](docs/mainline/05-磁盘与归档说明.md)
 - [实机训练操作指南](docs/mainline/实机训练操作指南.md)
 - [Agent 规范](AGENTS.md) · [执行约定与 GPU 调度](docs/specs/执行约定与GPU调度.md)
