@@ -24,14 +24,36 @@ def save(data):
     REGISTRY.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def eval_of(entry, step):
+    """当前 step 的 eval_loss，查 step_eval；旧格式回落到顶层 eval_loss。"""
+    table = entry.get("step_eval") or {}
+    if str(step) in table:
+        return table[str(step)]
+    if entry.get("step") == step:
+        return entry.get("eval_loss")
+    return None
+
+
+def fmt(value):
+    return "未记录" if value is None else f"{value:.4f}"
+
+
 def show(data):
     for model, entry in data.items():
-        mark = [s for s in entry["available_steps"] if s == entry["step"]]
-        current = f"step {entry['step']}" + (f"（eval_loss {entry['eval_loss']}）" if mark else "（该 step 不在清单内）")
+        table = entry.get("step_eval") or {}
+        current = entry["step"]
+        best = min(table.items(), key=lambda kv: kv[1]) if table else None
         print(f"{model}  {entry['label']}")
-        print(f"  当前：{current}")
+        print(f"  当前：step {current}（eval_loss {fmt(eval_of(entry, current))}）")
+        if best:
+            flag = "  ← 已存检查点中最低" if int(best[0]) == current else ""
+            print(f"  最低：step {best[0]}（eval_loss {best[1]:.4f}）{flag}")
         print(f"  可选：{entry['available_steps']}")
+        if table:
+            detail = ", ".join(f"{s}:{table[str(s)]:.4f}" for s in entry["available_steps"] if str(s) in table)
+            print(f"  各步 eval：{detail}")
         print(f"  说明：{entry['note']}")
+        print()
 
 
 def main():
@@ -43,7 +65,7 @@ def main():
         raise SystemExit(__doc__)
     model, step = sys.argv[1], sys.argv[2]
     if model not in data:
-        raise SystemExit(f"未登记该模型：{model}")
+        raise SystemExit(f"未登记该模型：{model}，可选：{list(data)}")
     if not step.isdigit():
         raise SystemExit(f"step 必须是整数：{step}")
     step = int(step)
@@ -53,12 +75,20 @@ def main():
     checkpoint = ROOT / entry["run"] / "checkpoints" / f"{step:06d}" / "pretrained_model"
     if not checkpoint.is_dir():
         raise SystemExit(f"检查点不存在：{checkpoint}")
+
+    previous = entry["step"]
     entry["step"] = step
-    entry["eval_loss"] = None
-    entry["note"] = entry["note"] + f"（已手动切到 step {step}）"
+    entry["eval_loss"] = eval_of(entry, step)
     save(data)
-    print(f"{model} 已切到 step {step}：{checkpoint}")
-    print("重启该模型服务后生效。")
+
+    print(f"{model} 已切到 step {step}（eval_loss {fmt(entry['eval_loss'])}），原为 step {previous}。")
+    print(f"  路径：{checkpoint}")
+    print("  重启该模型服务后生效。")
+    table = entry.get("step_eval") or {}
+    if table:
+        best_step, best_value = min(table.items(), key=lambda kv: kv[1])
+        if int(best_step) != step:
+            print(f"  注意：已存检查点中最低是 step {best_step}（eval_loss {best_value:.4f}）。")
 
 
 if __name__ == "__main__":
