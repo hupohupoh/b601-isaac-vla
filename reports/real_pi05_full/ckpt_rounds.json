@@ -1,0 +1,18 @@
+{
+  "pi05_v4a": {
+    "label": "real_v4 实验A · 1:1:1 配比",
+    "run": "outputs/train/pi05_b601_real_full_v4_eq_bs32_val4_gpu0_20261212T114647Z",
+    "step": 3400,
+    "eval_loss": 0.0437,
+    "available_steps": [200, 400, 600, 800, 1000, 1200, 1400, 1600, 1800, 2000, 2200, 2400, 2600, 2800, 3000, 3200, 3400, 3600, 3800, 4000],
+    "note": "全局最低 eval_loss 就在 step 3400；3600 之后回升 16%，属过拟合。"
+  },
+  "pi05_v4b": {
+    "label": "real_v4 实验B · 原始配比",
+    "run": "outputs/train/pi05_b601_real_full_v4_rawratio_bs32_val4_20261211T164931Z",
+    "step": 2000,
+    "eval_loss": 0.0428,
+    "available_steps": [400, 800, 1200, 1600, 2000, 2400, 2800, 3200, 3600, 4000],
+    "note": "该 run 当时 save-freq=400，全局最低的 step 3400（0.0413）从未落盘。已存检查点里 step 2000 最低（0.0428），step 3600 为 0.0429，两者只差 0.0001，等同噪声。"
+  }
+}
